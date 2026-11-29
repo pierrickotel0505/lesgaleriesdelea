@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-atelier-couleurs-coup-de-pinceau-turquoise",
+"img": "lea-01-atelier-couleurs-coup-de-pinceau-turquoise",
+"title": "Coup de pinceau turquoise",
+"shoot": "Léa 01 — Atelier Couleurs",
+"shootSlug": "lea-01-atelier-couleurs",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, longs cheveux roux bouclés, trace une grande vague turquoise sur la toile, en crop top blanc éclaboussé de peinture et short en jean.",
+"aff": "",
+"date": "2026-11-29T22:30:00.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-atelier-couleurs-la-danse-du-pinceau",
+"img": "lea-01-atelier-couleurs-la-danse-du-pinceau",
+"title": "La danse du pinceau",
+"shoot": "Léa 01 — Atelier Couleurs",
+"shootSlug": "lea-01-atelier-couleurs",
+"models": [
+"Léa 01"
+],
+"desc": "Élan, cheveux au vent et éclaboussures de couleurs : Léa peint en mouvement dans un atelier d'artiste blanc, rose et jaune.",
+"aff": "",
+"date": "2026-11-29T22:30:00.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-atelier-couleurs-pause-sur-le-tabouret",
+"img": "lea-01-atelier-couleurs-pause-sur-le-tabouret",
+"title": "Pause sur le tabouret",
+"shoot": "Léa 01 — Atelier Couleurs",
+"shootSlug": "lea-01-atelier-couleurs",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un tabouret constellé de peinture, Léa termine sa toile, pot turquoise à la main, sourire complice.",
+"aff": "",
+"date": "2026-11-29T22:30:00.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-atelier-couleurs-le-trait-de-precision",
+"img": "lea-01-atelier-couleurs-le-trait-de-precision",
+"title": "Le trait de précision",
+"shoot": "Léa 01 — Atelier Couleurs",
+"shootSlug": "lea-01-atelier-couleurs",
+"models": [
+"Léa 01"
+],
+"desc": "Concentrée, Léa souligne la vague turquoise d'un fin trait rose, couteau à peindre dans l'autre main.",
+"aff": "",
+"date": "2026-11-29T22:30:00.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-atelier-couleurs-sourire-et-palette",
+"img": "lea-01-atelier-couleurs-sourire-et-palette",
+"title": "Sourire et palette",
+"shoot": "Léa 01 — Atelier Couleurs",
+"shootSlug": "lea-01-atelier-couleurs",
+"models": [
+"Léa 01"
+],
+"desc": "Palette de couleurs à la main, Léa ajoute les derniers points jaunes à sa toile et sourit à l'objectif.",
+"aff": "",
+"date": "2026-11-29T22:30:00.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
 "slug": "venus-wild-camping-forest-sunset",
 "title": "Forest Sunset",
 "shoot": "Vénus — Wild Camping",
@@ -9995,6 +10075,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-atelier-couleurs",
+"name": "Léa 01 — Atelier Couleurs",
+"photos": [
+"lea-01-atelier-couleurs-coup-de-pinceau-turquoise",
+"lea-01-atelier-couleurs-la-danse-du-pinceau",
+"lea-01-atelier-couleurs-pause-sur-le-tabouret",
+"lea-01-atelier-couleurs-le-trait-de-precision",
+"lea-01-atelier-couleurs-sourire-et-palette"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-11-29T22:30:00.000Z",
+"count": 5,
+"cover": "lea-01-atelier-couleurs-coup-de-pinceau-turquoise"
+},
+{
 "slug": "venus-wild-camping",
 "name": "Vénus — Wild Camping",
 "photos": [
@@ -11297,7 +11394,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 318
+"count": 323
 },
 {
 "name": "Vénus",
