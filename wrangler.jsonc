@@ -2,6 +2,11 @@
   // Site statique Les Galeries de Léa, servi par Cloudflare Workers (fichiers statiques)
   "name": "lesgaleriesdelea",
   "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "lesgaleriesdelea.fr", "custom_domain": true },
+    { "pattern": "www.lesgaleriesdelea.fr", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page",
