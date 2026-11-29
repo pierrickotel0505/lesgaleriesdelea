@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import { shoots, photoBySlug, thumb, photos } from '../../lib/data.js';
+---
+<Base title="Tous les shootings" description={`Les ${shoots.length} shootings des Galeries de Léa : ${photos.length} photos éditoriales de mode, de Marseille à Bruxelles, d'Ibiza aux Calanques.`} current="shootings">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <span aria-current="page">Shootings</span></nav>
+    <header style="display: flex; flex-direction: column; gap: 14px; padding-bottom: 36px">
+      <p class="kicker">{shoots.length} shootings · {photos.length} photos</p>
+      <h1 class="page-title">Les shootings</h1>
+      <p class="lead">Chaque série raconte un lieu, une lumière et une tenue. Du plus récent au plus ancien.</p>
+    </header>
+    <div class="shoots" style="padding-bottom: 80px">
+      {shoots.map((s) => {
+        const c = photoBySlug[s.cover];
+        return (
+          <a class="shoot" href={`/shootings/${s.slug}/`}>
+            <img src={thumb(c)} alt={c.title} loading="lazy" width="480" height="720">
+            <div class="cap"><small>{s.models.join(' & ') || 'Collection'} · {s.count} photos</small><span>{s.name}</span></div>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</Base>

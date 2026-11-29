@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { models, photos, thumb } from '../../lib/data.js';
+const cover = (name) => photos.find((p) => p.models.includes(name) && p.models.length === 1) || photos.find((p) => p.models.includes(name));
+---
+<Base title="Les modèles" description="Léa, Vénus, Athena, Nova Vex, Danaé : découvrez les personnages des Galeries de Léa et tous leurs shootings." current="modeles">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <span aria-current="page">Modèles</span></nav>
+    <header style="display: flex; flex-direction: column; gap: 14px; padding-bottom: 36px">
+      <p class="kicker">{models.length} personnages</p>
+      <h1 class="page-title">Les modèles</h1>
+    </header>
+    <div class="shoots" style="padding-bottom: 80px">
+      {models.map((m) => { const c = cover(m.name); return (
+        <a class="shoot" href={`/modeles/${m.slug}/`}>
+          <img src={thumb(c)} alt={m.name} loading="lazy" width="480" height="720">
+          <div class="cap"><small>{m.count} photos</small><span>{m.name}</span></div>
+        </a>
+      ); })}
+    </div>
+  </div>
+</Base>

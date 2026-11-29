@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import PhotoCard from '../../components/PhotoCard.astro';
+import { shoots, photoBySlug, full, modelSlug, privateAlbums } from '../../lib/data.js';
+export function getStaticPaths() { return shoots.map((s) => ({ params: { slug: s.slug }, props: { s } })); }
+const { s } = Astro.props;
+const list = s.photos.map((x) => photoBySlug[x]);
+const cover = photoBySlug[s.cover];
+const privSlugs = [...new Set(list.map((p) => p.priv).filter(Boolean))];
+const privs = privateAlbums.filter((a) => privSlugs.includes(a.slug));
+const shop = list.filter((p) => p.aff).length;
+const who = s.models.length ? s.models.join(' et ') : 'nos modèles';
+---
+<Base title={`${s.name} — shooting`} description={`Shooting « ${s.name} » avec ${who} : ${s.count} photos éditoriales de mode${shop ? ', tenues à shopper' : ''}.`} image={full(cover)}>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <a href="/shootings/">Shootings</a> / <span aria-current="page">{s.name}</span></nav>
+    <header style="display: flex; flex-direction: column; gap: 14px; padding-bottom: 32px">
+      <p class="kicker">{s.count} photos{shop ? ` · ${shop} tenues à shopper` : ''}</p>
+      <h1 class="page-title">{s.name}</h1>
+      {s.models.length > 0 && <p class="lead">Avec {s.models.map((m, i) => <>{i > 0 && ' et '}<a href={`/modeles/${modelSlug(m)}/`} style="border-bottom: 1px solid currentColor">{m}</a></>)}.</p>}
+      {privs.map((a) => <p style="margin: 6px 0 0"><a class="btn btn-dark" href={`/galeries-privees/${a.slug}/`}>Série complète en galerie privée : {a.name}</a></p>)}
+    </header>
+    <div class="grid" style="padding-bottom: 80px">
+      {list.map((p, i) => <PhotoCard p={p} eager={i < 8} />)}
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,79 @@
+---
+import '../styles/global.css';
+import { SITE_NAME, SITE_URL, tipeee } from '../lib/data.js';
+const { title, description, image, type = 'website', noindex = false, current = '', jsonld = null } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE_URL).href;
+const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — Éditorial mode et shootings IA`;
+const ogImage = image ? new URL(image, SITE_URL).href : `${SITE_URL}/img/og-default.jpg`;
+const nav = [
+  ['/', 'Galerie', 'home'],
+  ['/shootings/', 'Shootings', 'shootings'],
+  ['/modeles/', 'Modèles', 'modeles'],
+  ['/galeries-privees/', 'Galeries privées', 'privees'],
+];
+---
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{fullTitle}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={canonical}>
+  {noindex && <meta name="robots" content="noindex,nofollow">}
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="sitemap" href="/sitemap-index.xml">
+  <meta property="og:site_name" content={SITE_NAME}>
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:type" content={type}>
+  <meta property="og:title" content={title || SITE_NAME}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:image" content={ogImage}>
+  <meta name="twitter:card" content="summary_large_image">
+  {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+  <slot name="head" />
+</head>
+<body>
+  <a href="#contenu" class="visually-hidden">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" class="logo">Les Galeries <em>de Léa</em></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        {nav.map(([href, label, key]) => <a href={href} aria-current={current === key ? 'page' : undefined}>{label}</a>)}
+        <a class="btn btn-dark" href={tipeee} target="_blank" rel="noopener">Soutenir sur Tipeee</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <slot />
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div style="flex: 1 1 360px; max-width: 560px">
+        <a href="/" class="logo">Les Galeries de Léa</a>
+        Les images de ce site sont des créations générées par intelligence artificielle. Certains liens vers les tenues sont des liens affiliés&nbsp;: ils peuvent nous rapporter une commission, sans surcoût pour vous. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises.
+      </div>
+      <nav aria-label="Liens du pied de page">
+        <a href="/shootings/">Shootings</a>
+        <a href="/galeries-privees/">Galeries privées</a>
+        <a href={tipeee} target="_blank" rel="noopener">Tipeee</a>
+        <a href="/mentions-legales/">Mentions légales</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    const t = document.querySelector('.nav-toggle');
+    const n = document.getElementById('nav');
+    t?.addEventListener('click', () => {
+      const open = n.classList.toggle('open');
+      t.setAttribute('aria-expanded', String(open));
+      t.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    });
+  </script>
+</body>
+</html>

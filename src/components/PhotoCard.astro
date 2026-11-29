@@ -1,0 +1,12 @@
+---
+import { thumb, photoUrl } from '../lib/data.js';
+const { p, eager = false } = Astro.props;
+---
+<a href={photoUrl(p.slug)} class="card" data-models={p.models.join('|')} data-shoot={p.shootSlug}>
+  <div class="ph">
+    <img src={thumb(p)} alt={p.title} width="480" height="720" loading={eager ? 'eager' : 'lazy'} decoding="async">
+    {p.aff && <span class="tag">Tenue à shopper</span>}
+  </div>
+  <span class="t">{p.title}</span>
+  <span class="m">{p.models.length ? p.models.join(' & ') + ' · ' : ''}{p.shoot}</span>
+</a>

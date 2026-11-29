@@ -1,0 +1,117 @@
+---
+import Base from '../../layouts/Base.astro';
+import PhotoCard from '../../components/PhotoCard.astro';
+import { photos, shootBySlug, photoBySlug, full, describe, affLabel, modelSlug, SITE_URL, privateAlbums } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return photos.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const shoot = shootBySlug[p.shootSlug];
+const idx = shoot.photos.indexOf(p.slug);
+const prev = idx > 0 ? photoBySlug[shoot.photos[idx - 1]] : null;
+const next = idx < shoot.photos.length - 1 ? photoBySlug[shoot.photos[idx + 1]] : null;
+const related = shoot.photos.filter((s) => s !== p.slug).slice(Math.max(0, idx - 2), Math.max(0, idx - 2) + 10).map((s) => photoBySlug[s]);
+const desc = describe(p);
+const pageUrl = `${SITE_URL}/photo/${p.slug}/`;
+const img = full(p);
+const pinDesc = `${p.title} — ${p.shoot}. ${desc}`.slice(0, 480);
+const pinUrl = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(pageUrl)}&media=${encodeURIComponent(SITE_URL + img)}&description=${encodeURIComponent(pinDesc)}`;
+const priv = p.priv ? privateAlbums.find((a) => a.slug === p.priv) : null;
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'ImageObject', name: p.title, description: desc,
+  contentUrl: SITE_URL + img, url: pageUrl, width: p.w, height: p.h, datePublished: p.date,
+  creator: { '@type': 'Organization', name: 'Les Galeries de Léa' }, isPartOf: { '@type': 'CollectionPage', name: shoot.name, url: `${SITE_URL}/shootings/${shoot.slug}/` },
+};
+---
+<Base title={`${p.title} — ${p.shoot}`} description={desc.slice(0, 158)} image={img} type="article" jsonld={jsonld}>
+  <Fragment slot="head">
+    <meta property="article:published_time" content={p.date}>
+    <meta property="og:image:width" content={String(p.w)}>
+    <meta property="og:image:height" content={String(p.h)}>
+    <meta property="og:image:alt" content={p.title}>
+  </Fragment>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <a href={`/shootings/${shoot.slug}/`}>{shoot.name}</a> / <span aria-current="page">{p.title}</span></nav>
+    <div class="photo-layout">
+      <figure class="photo-main">
+        <img src={img} alt={p.title} width={p.w} height={p.h} fetchpriority="high">
+        <div class="pager">
+          {prev ? <a href={`/photo/${prev.slug}/`} rel="prev">← Précédente</a> : <span></span>}
+          <span class="pos">{idx + 1} / {shoot.count}</span>
+          {next ? <a href={`/photo/${next.slug}/`} rel="next">Suivante →</a> : <span></span>}
+        </div>
+      </figure>
+      <div class="photo-side">
+        <div class="head">
+          <p class="kicker">{shoot.name} · Photo {String(idx + 1).padStart(2, '0')} / {shoot.count}</p>
+          <h1 class="serif">{p.title}</h1>
+          <p class="desc">{desc}</p>
+        </div>
+        <div class="tags">
+          {p.models.map((m) => <a href={`/modeles/${modelSlug(m)}/`}>{m}</a>)}
+          <a href={`/shootings/${shoot.slug}/`}>{shoot.name}</a>
+        </div>
+        {p.aff && (
+          <div class="shop">
+            <h2 class="serif">Shopper la tenue</h2>
+            <div class="shop-row">
+              <div><div class="shop-name">La pièce de ce look</div><div class="shop-sub">Disponible sur {affLabel(p.aff)}</div></div>
+              <a class="btn btn-accent" href={p.aff} target="_blank" rel="sponsored noopener">Voir l'article</a>
+            </div>
+            <p class="small">Lien affilié&nbsp;: une commission peut nous être versée, sans surcoût pour vous.</p>
+          </div>
+        )}
+        {priv && (
+          <a class="priv" href={`/galeries-privees/${priv.slug}/`}>
+            <span class="kicker" style="color: var(--accent-soft)">Galerie privée</span>
+            <span class="serif">Voir la série complète « {priv.name} »</span>
+          </a>
+        )}
+        <div class="share">
+          <a class="btn btn-dark" href={pinUrl} target="_blank" rel="noopener">Épingler sur Pinterest</a>
+          <button class="btn btn-line" type="button" id="copy" data-url={pageUrl}>Copier le lien</button>
+        </div>
+      </div>
+    </div>
+    {related.length > 0 && (
+      <section class="section">
+        <div class="section-head">
+          <h2>Dans le même shooting</h2>
+          <a class="link-underline" href={`/shootings/${shoot.slug}/`}>Tout le shooting ({shoot.count})</a>
+        </div>
+        <div class="grid">{related.map((r) => <PhotoCard p={r} />)}</div>
+      </section>
+    )}
+  </div>
+</Base>
+<style>
+  .photo-layout { display: flex; flex-wrap: wrap; gap: clamp(28px, 4vw, 56px); align-items: flex-start; padding-bottom: 40px; }
+  .photo-main { flex: 1 1 480px; min-width: 0; margin: 0; }
+  .photo-main img { width: auto; max-width: 100%; height: auto; max-height: 86vh; margin: 0 auto; border-radius: 4px; }
+  .pager { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; font-size: 14px; font-weight: 600; }
+  .pager .pos { color: var(--muted); font-weight: 400; }
+  .photo-side { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 24px; position: sticky; top: 92px; }
+  .head { display: flex; flex-direction: column; gap: 12px; }
+  .head h1 { margin: 0; font-size: clamp(36px, 4.5vw, 54px); line-height: 1.05; }
+  .desc { margin: 0; font-size: 17px; line-height: 1.65; color: var(--ink-2); }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags a { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 13px; }
+  .shop { padding: 22px; border-radius: 6px; background: #fff; border: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; }
+  .shop h2 { margin: 0; font-size: 24px; }
+  .shop-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; border-top: 1px solid var(--ground-2); }
+  .shop-name { font-weight: 600; } .shop-sub { font-size: 13px; color: var(--muted); }
+  .small { margin: 0; font-size: 12px; color: var(--muted); }
+  .priv { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px; border-radius: 6px; background: var(--ink); color: var(--ground); }
+  .priv .serif { font-size: 20px; } .priv:hover { color: var(--accent-soft); }
+  .share { display: flex; flex-wrap: wrap; gap: 10px; }
+  @media (max-width: 860px) { .photo-side { position: static; } }
+</style>
+<script>
+  const b = document.getElementById('copy');
+  b?.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.url); b.textContent = 'Lien copié ✓'; }
+    catch { b.textContent = b.dataset.url; }
+    setTimeout(() => { b.textContent = 'Copier le lien'; }, 2500);
+  });
+</script>

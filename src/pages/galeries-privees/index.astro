@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { privateAlbums, tipeee } from '../../lib/data.js';
+---
+<Base title="Galeries privées" description="Les albums complets réservés aux soutiens Tipeee des Galeries de Léa, accessibles par code." current="privees" noindex>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <span aria-current="page">Galeries privées</span></nav>
+    <header style="display: flex; flex-direction: column; gap: 14px; padding-bottom: 36px">
+      <p class="kicker">Réservé aux soutiens Tipeee</p>
+      <h1 class="page-title">Galeries privées</h1>
+      <p class="lead">{privateAlbums.length} albums complets, accessibles avec le code reçu en contrepartie sur Tipeee.</p>
+      <p><a class="btn btn-dark" href={tipeee} target="_blank" rel="noopener">Devenir soutien sur Tipeee ↗</a></p>
+    </header>
+    <ul class="albums">
+      {privateAlbums.map((a) => (
+        <li><a href={`/galeries-privees/${a.slug}/`}><span class="serif">{a.name}</span><span class="go">Accès par code →</span></a></li>
+      ))}
+    </ul>
+  </div>
+</Base>
+<style>
+  .albums { list-style: none; margin: 0; padding: 0 0 80px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0 32px; }
+  .albums a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .albums .serif { font-size: 20px; }
+  .albums .go { flex: none; font-size: 13px; font-weight: 600; color: var(--accent); }
+</style>

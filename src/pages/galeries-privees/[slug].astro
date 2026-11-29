@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { privateAlbums, tipeee, oldSite } from '../../lib/data.js';
+export function getStaticPaths() { return privateAlbums.map((a) => ({ params: { slug: a.slug }, props: { a } })); }
+const { a } = Astro.props;
+// Transition : tant que les albums privés ne sont pas migrés, l'accès par code se fait sur l'ancienne galerie.
+const accessUrl = `${oldSite}/galeries-privees/${a.slug}`;
+---
+<Base title={`${a.name} — galerie privée`} description={`Galerie privée « ${a.name} », réservée aux soutiens Tipeee.`} noindex current="privees">
+  <div class="wrap" style="max-width: 760px; padding-bottom: 96px">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <a href="/galeries-privees/">Galeries privées</a> / <span aria-current="page">{a.name}</span></nav>
+    <div style="display: flex; flex-direction: column; gap: 18px; padding-top: 24px">
+      <p class="kicker">Collection privée · accès réservé</p>
+      <h1 class="page-title">{a.name}</h1>
+      <p class="lead">Saisis le code reçu avec ta contrepartie Tipeee pour ouvrir la galerie.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+        <a class="btn btn-accent" href={accessUrl} rel="noopener">Ouvrir avec mon code</a>
+        <a class="btn btn-line" href={tipeee} target="_blank" rel="noopener">Obtenir un code sur Tipeee ↗</a>
+      </div>
+    </div>
+  </div>
+</Base>

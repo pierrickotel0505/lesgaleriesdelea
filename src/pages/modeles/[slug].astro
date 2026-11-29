@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import PhotoCard from '../../components/PhotoCard.astro';
+import { models, photos, shoots, full, photoBySlug, thumb } from '../../lib/data.js';
+export function getStaticPaths() { return models.map((m) => ({ params: { slug: m.slug }, props: { m } })); }
+const { m } = Astro.props;
+const list = photos.filter((p) => p.models.includes(m.name));
+const sh = shoots.filter((s) => s.models.includes(m.name));
+---
+<Base title={`${m.name} — tous ses shootings`} description={`${m.name} dans ${sh.length} shootings et ${list.length} photos éditoriales de mode sur Les Galeries de Léa.`} image={full(list[0])} current="modeles">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <a href="/modeles/">Modèles</a> / <span aria-current="page">{m.name}</span></nav>
+    <header style="display: flex; flex-direction: column; gap: 14px; padding-bottom: 32px">
+      <p class="kicker">{sh.length} shootings · {list.length} photos</p>
+      <h1 class="page-title">{m.name}</h1>
+    </header>
+    <section style="padding-bottom: 56px">
+      <div class="section-head"><h2>Ses shootings</h2></div>
+      <div class="shoots">
+        {sh.map((s) => { const c = photoBySlug[s.cover]; return (
+          <a class="shoot" href={`/shootings/${s.slug}/`}><img src={thumb(c)} alt={c.title} loading="lazy" width="480" height="720"><div class="cap"><small>{s.count} photos</small><span>{s.name}</span></div></a>
+        ); })}
+      </div>
+    </section>
+    <section style="padding-bottom: 80px">
+      <div class="section-head"><h2>Dernières photos</h2></div>
+      <div class="grid">{list.slice(0, 24).map((p) => <PhotoCard p={p} />)}</div>
+    </section>
+  </div>
+</Base>
