@@ -14,7 +14,7 @@
 "date": "2026-11-29T22:30:00.000Z",
 "w": 1024,
 "h": 1536,
-"priv": ""
+"priv": "lea-01-atelier-couleurs-collection-privee"
 },
 {
 "slug": "lea-01-atelier-couleurs-la-danse-du-pinceau",
@@ -30,7 +30,7 @@
 "date": "2026-11-29T22:30:00.000Z",
 "w": 1024,
 "h": 1536,
-"priv": ""
+"priv": "lea-01-atelier-couleurs-collection-privee"
 },
 {
 "slug": "lea-01-atelier-couleurs-pause-sur-le-tabouret",
@@ -46,7 +46,7 @@
 "date": "2026-11-29T22:30:00.000Z",
 "w": 1024,
 "h": 1536,
-"priv": ""
+"priv": "lea-01-atelier-couleurs-collection-privee"
 },
 {
 "slug": "lea-01-atelier-couleurs-le-trait-de-precision",
@@ -62,7 +62,7 @@
 "date": "2026-11-29T22:30:00.000Z",
 "w": 1024,
 "h": 1536,
-"priv": ""
+"priv": "lea-01-atelier-couleurs-collection-privee"
 },
 {
 "slug": "lea-01-atelier-couleurs-sourire-et-palette",
@@ -78,7 +78,7 @@
 "date": "2026-11-29T22:30:00.000Z",
 "w": 1024,
 "h": 1536,
-"priv": ""
+"priv": "lea-01-atelier-couleurs-collection-privee"
 },
 {
 "slug": "venus-wild-camping-forest-sunset",
@@ -11423,6 +11423,10 @@
 }
 ],
 "private": [
+{
+"slug": "lea-01-atelier-couleurs-collection-privee",
+"name": "Léa 01 — Atelier Couleurs · Collection privée"
+},
 {
 "slug": "athena-01-black-gloss",
 "name": "Athena 01 — Black Gloss"

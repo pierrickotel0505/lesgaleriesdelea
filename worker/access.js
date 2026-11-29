@@ -1,5 +1,6 @@
 // Empreintes SHA-256 des codes d'accès (jamais les codes en clair).
 export const CODE_HASHES = {
+ "lea-01-atelier-couleurs-collection-privee": "26b4e75a54732bdbc4f17394aabe684c43c1fa7a6ca36bc8f472766a9405482b",
  "athena-01-black-gloss": "c3a8be2f9fb13f5ebf91ed22f4efb096b126ea892d5680aeb96f406cef537e22",
  "athena-01-the-white-shirt": "75c22b5e7835f6b6e3f7dd523dbfa79f1c3003fbcd0395c15323d3e7f2c61918",
  "golden-empress": "01620c7353a203924876d2f3f732b8716d3dbf478ed3c9b89576074736b0cb44",
