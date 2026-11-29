@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /galeries-privees/
+Disallow: /prive/
+Disallow: /api/
 
 Sitemap: https://lesgaleriesdelea.fr/sitemap-index.xml

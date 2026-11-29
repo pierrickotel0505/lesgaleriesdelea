@@ -1,22 +1,45 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { privateAlbums, tipeee, oldSite } from '../../lib/data.js';
+import { privateAlbums, tipeee, oldSite, isMigrated, privatePhotos } from '../../lib/data.js';
 export function getStaticPaths() { return privateAlbums.map((a) => ({ params: { slug: a.slug }, props: { a } })); }
 const { a } = Astro.props;
-// Transition : tant que les albums privés ne sont pas migrés, l'accès par code se fait sur l'ancienne galerie.
-const accessUrl = `${oldSite}/galeries-privees/${a.slug}`;
+const migrated = isMigrated(a.slug);
+const count = migrated ? privatePhotos[a.slug].length : 0;
+const oldUrl = `${oldSite}/galeries-privees/${a.slug}`;
 ---
 <Base title={`${a.name} — galerie privée`} description={`Galerie privée « ${a.name} », réservée aux soutiens Tipeee.`} noindex current="privees">
   <div class="wrap" style="max-width: 760px; padding-bottom: 96px">
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <a href="/galeries-privees/">Galeries privées</a> / <span aria-current="page">{a.name}</span></nav>
     <div style="display: flex; flex-direction: column; gap: 18px; padding-top: 24px">
-      <p class="kicker">Collection privée · accès réservé</p>
+      <p class="kicker">Collection privée · accès réservé{migrated ? ` · ${count} photos` : ''}</p>
       <h1 class="page-title">{a.name}</h1>
       <p class="lead">Saisis le code reçu avec ta contrepartie Tipeee pour ouvrir la galerie.</p>
-      <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
-        <a class="btn btn-accent" href={accessUrl} rel="noopener">Ouvrir avec mon code</a>
-        <a class="btn btn-line" href={tipeee} target="_blank" rel="noopener">Obtenir un code sur Tipeee ↗</a>
-      </div>
+      {migrated ? (
+        <form method="post" action="/api/acces" class="code-form">
+          <input type="hidden" name="album" value={a.slug}>
+          <label for="code">Code d'accès</label>
+          <div class="row">
+            <input id="code" name="code" type="text" required autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Colle ton code ici">
+            <button class="btn btn-accent" type="submit">Ouvrir la galerie</button>
+          </div>
+          <p class="err" id="err" role="alert" hidden>Ce code ne correspond pas à cet album. Vérifie-le et réessaie.</p>
+        </form>
+      ) : (
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+          <a class="btn btn-accent" href={oldUrl} rel="noopener">Ouvrir avec mon code</a>
+        </div>
+      )}
+      <p><a class="link-underline" href={tipeee} target="_blank" rel="noopener">Obtenir un code sur Tipeee ↗</a></p>
     </div>
   </div>
 </Base>
+<style>
+  .code-form { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+  .code-form label { font-size: 14px; font-weight: 600; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .row input { flex: 1 1 260px; min-height: 50px; padding: 0 18px; border: 1px solid var(--line-2); border-radius: 999px; background: #fff; font: inherit; font-size: 16px; color: var(--ink); }
+  .err { margin: 0; color: #a3261b; font-size: 14px; font-weight: 500; }
+</style>
+<script>
+  if (new URLSearchParams(location.search).get('erreur')) document.getElementById('err')?.removeAttribute('hidden');
+</script>

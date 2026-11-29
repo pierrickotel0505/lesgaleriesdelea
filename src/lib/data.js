@@ -26,3 +26,7 @@ export const affLabel = (url) => {
     return h.split('.')[0].replace(/^./, (c) => c.toUpperCase());
   } catch { return 'la boutique'; }
 };
+
+import privatePhotosData from '../data/private_photos.json';
+export const privatePhotos = privatePhotosData;
+export const isMigrated = (slug) => Object.prototype.hasOwnProperty.call(privatePhotosData, slug);

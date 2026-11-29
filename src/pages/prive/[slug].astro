@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import { privateAlbums, privatePhotos } from '../../lib/data.js';
+export function getStaticPaths() {
+  return privateAlbums.filter((a) => privatePhotos[a.slug]).map((a) => ({ params: { slug: a.slug }, props: { a, list: privatePhotos[a.slug] } }));
+}
+const { a, list } = Astro.props;
+---
+<Base title={`${a.name} — galerie privée`} description={`Galerie privée « ${a.name} ».`} noindex current="privees">
+  <div class="wrap" style="padding-bottom: 80px">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <a href="/galeries-privees/">Galeries privées</a> / <span aria-current="page">{a.name}</span></nav>
+    <header style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 28px">
+      <p class="kicker">Collection privée · {list.length} photos · merci pour ton soutien</p>
+      <h1 class="page-title">{a.name}</h1>
+    </header>
+    <div class="pgrid">
+      {list.map((p, i) => (
+        <button type="button" class="pitem" data-i={i} aria-label={`Agrandir la photo ${i + 1}`}>
+          <img src={`/prive/${a.slug}/thumb/${p.f}`} alt={`${a.name} — photo ${i + 1}`} width="480" height={Math.round(480 * p.h / p.w)} loading={i < 8 ? 'eager' : 'lazy'} decoding="async">
+        </button>
+      ))}
+    </div>
+  </div>
+  <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo agrandie">
+    <img id="lbimg" alt="">
+    <button type="button" class="lbb lbx" id="lbx" aria-label="Fermer">×</button>
+    <button type="button" class="lbb lbp" id="lbp" aria-label="Photo précédente">‹</button>
+    <button type="button" class="lbb lbn" id="lbn" aria-label="Photo suivante">›</button>
+    <span class="lbc" id="lbc"></span>
+  </div>
+  <script type="application/json" id="plist" set:html={JSON.stringify(list.map((p) => `/prive/${a.slug}/full/${p.f}`))}></script>
+</Base>
+<style>
+  .pgrid { columns: 4 240px; column-gap: 16px; }
+  .pitem { display: block; width: 100%; padding: 0; margin: 0 0 16px; border: 0; background: var(--ground-2); border-radius: 3px; overflow: hidden; cursor: zoom-in; break-inside: avoid; }
+  .pitem img { width: 100%; height: auto; transition: transform .5s; }
+  .pitem:hover img { transform: scale(1.03); }
+  @media (max-width: 520px) { .pgrid { columns: 2; column-gap: 10px; } .pitem { margin-bottom: 10px; } }
+  .lb { position: fixed; inset: 0; z-index: 100; background: rgba(15,13,11,.95); display: flex; align-items: center; justify-content: center; }
+  .lb img { max-width: 94vw; max-height: 90vh; object-fit: contain; }
+  .lbb { position: absolute; width: 52px; height: 52px; border-radius: 999px; border: 1px solid rgba(255,255,255,.5); background: rgba(0,0,0,.3); color: #fff; font-size: 30px; line-height: 1; cursor: pointer; }
+  .lbx { top: 16px; right: 16px; } .lbp { left: 16px; top: 50%; transform: translateY(-50%); } .lbn { right: 16px; top: 50%; transform: translateY(-50%); }
+  .lbc { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); color: #fff; font-size: 14px; }
+</style>
+<script>
+  const urls = JSON.parse(document.getElementById('plist').textContent);
+  const lb = document.getElementById('lb'), img = document.getElementById('lbimg'), c = document.getElementById('lbc');
+  let cur = 0;
+  const show = (i) => { cur = (i + urls.length) % urls.length; img.src = urls[cur]; c.textContent = `${cur + 1} / ${urls.length}`; lb.hidden = false; document.body.style.overflow = 'hidden'; };
+  const close = () => { lb.hidden = true; document.body.style.overflow = ''; };
+  document.querySelectorAll('.pitem').forEach((b) => b.addEventListener('click', () => show(+b.dataset.i)));
+  document.getElementById('lbx').onclick = close;
+  document.getElementById('lbp').onclick = () => show(cur - 1);
+  document.getElementById('lbn').onclick = () => show(cur + 1);
+  lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', (e) => { if (lb.hidden) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); });
+  let x0 = null;
+  lb.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+</script>

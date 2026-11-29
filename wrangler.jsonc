@@ -1,6 +1,7 @@
 {
-  // Site statique Les Galeries de Léa, servi par Cloudflare Workers (fichiers statiques)
+  // Les Galeries de Léa : site statique + Worker qui protège les galeries privées (/prive/*)
   "name": "lesgaleriesdelea",
+  "main": "worker/index.js",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "routes": [
@@ -9,7 +10,9 @@
   ],
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "html_handling": "auto-trailing-slash"
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/prive/*", "/api/*"]
   }
 }
