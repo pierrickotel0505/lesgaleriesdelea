@@ -78,6 +78,19 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Le
     </div>
   </section>
 
+  <section class="shop-promo" aria-label="Boutique">
+    <div class="wrap shop-promo-in">
+      <div>
+        <p class="kicker">Nouveau · Boutique</p>
+        <p class="shop-promo-t serif">Pack Série Ibiza — <em>la méthode et les prompts du shooting</em></p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-accent" href="https://payhip.com/b/2nWME" target="_blank" rel="noopener">Acheter · 9 € ↗</a>
+        <a class="btn btn-line" href="/boutique/">Voir la boutique</a>
+      </div>
+    </div>
+  </section>
+
   <section id="galerie" class="wrap section">
     <div class="section-head gal-head">
       <h2>La galerie</h2>
@@ -183,6 +196,12 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Le
   .stats { display: flex; gap: 40px; }
   .stats b { display: block; font-size: 30px; font-weight: 400; }
   .stats span { font-size: 13px; color: var(--muted); }
+
+  .shop-promo { background: var(--ground-2); border-bottom: 1px solid var(--line); }
+  .shop-promo-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; padding-block: 26px; }
+  .shop-promo .kicker { margin: 0 0 6px; color: var(--accent); }
+  .shop-promo-t { margin: 0; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.2; }
+  .shop-promo-t em { color: var(--accent); }
 
   .gal-head { border-bottom: 1px solid var(--line); padding-bottom: 22px; margin-bottom: 0; }
   .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }

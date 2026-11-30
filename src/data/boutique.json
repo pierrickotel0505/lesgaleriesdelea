@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "pack-serie-ibiza",
+    "name": "Pack Série Ibiza",
+    "tagline": "Créer une série mode IA cohérente : méthode et prompts",
+    "price": "9 €",
+    "url": "https://payhip.com/b/2nWME",
+    "cover": "venus-ibiza-01-regard-sur-la-mer",
+    "shootSlug": "venus-ibiza",
+    "format": "Guide PDF",
+    "intro": "La méthode utilisée pour le shooting Vénus — Ibiza : 16 à 24 images avec le même personnage, la même tenue et la même lumière, du début à la fin de la série.",
+    "includes": [
+      "Méthode de cohérence en 4 étapes",
+      "Fiches personnage et tenue",
+      "Un prompt maître réutilisable",
+      "12 prompts prêts à l'emploi, versions jour et nuit",
+      "Planche de 16 poses éditoriales",
+      "Un prompt vidéo pour animer une image",
+      "Kit de publication Pinterest et Instagram",
+      "Les erreurs courantes à éviter"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
+  }
+]
