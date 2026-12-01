@@ -39,6 +39,7 @@ export const CODE_HASHES = {
  "venus-midnight-rider": "184b8fe28401734c73f17e1bd0e0e8e0a620ccd70440b88c3f6c71286f07711d",
  "venus-red-stroke": "101caa9339de0d23e441f1c0487fd078e33c618a275e4650ad02e5fcdd026575",
  "venus-wild-camping": "498d66e9967c3b8b5ed36a5da7a62f177e75f31bc9a6348c7ac2e3745989d29b",
- "venus-yellow-cutout": "e8a177748581e4ce2da228764f57ddd22697cb459775dceea3dac1a0cdfa2544"
+ "venus-yellow-cutout": "e8a177748581e4ce2da228764f57ddd22697cb459775dceea3dac1a0cdfa2544",
+ "lea-01-tokyo-nights": "627b535812a8607a02aad877e7c1e8393fb19a98b375bd9661b59ce7faffd999"
 };
 export const PEPPER = 'acd587e6c54cbef876d11f10c787064f7c235a3f751b383a';
