@@ -10071,6 +10071,86 @@
 "h": 1536,
 "priv": "",
 "img": "autumn-emerald-autumn-emerald-elegance-automnale-en-robe-vert-emeraude"
+},
+{
+"slug": "lea-01-villa-golden-hour-regard-par-dessus-lepaule",
+"img": "lea-01-villa-golden-hour-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Villa Golden Hour",
+"shootSlug": "lea-01-villa-golden-hour",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, longs cheveux roux bouclés, se retourne par-dessus l'épaule sur la terrasse d'une villa méditerranéenne : dos nu, robe midi taupe lacée au centre du dos.",
+"aff": "",
+"date": "2026-12-01T06:30:00.000Z",
+"w": 1080,
+"h": 1350,
+"priv": "lea-01-villa-golden-hour-collection-privee"
+},
+{
+"slug": "lea-01-villa-golden-hour-portrait-sous-larche",
+"img": "lea-01-villa-golden-hour-portrait-sous-larche",
+"title": "Portrait sous l'arche",
+"shoot": "Léa 01 — Villa Golden Hour",
+"shootSlug": "lea-01-villa-golden-hour",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa en contre-jour sous une arche en pierre claire, boucles cuivrées illuminées par le soleil couchant, robe dos nu gris taupe.",
+"aff": "",
+"date": "2026-12-01T06:30:00.000Z",
+"w": 1080,
+"h": 1350,
+"priv": "lea-01-villa-golden-hour-collection-privee"
+},
+{
+"slug": "lea-01-villa-golden-hour-sous-les-bougainvilliers",
+"img": "lea-01-villa-golden-hour-sous-les-bougainvilliers",
+"title": "Sous les bougainvilliers",
+"shoot": "Léa 01 — Villa Golden Hour",
+"shootSlug": "lea-01-villa-golden-hour",
+"models": [
+"Léa 01"
+],
+"desc": "Léa écarte une branche de bougainvillier fuchsia, lumière tachetée sur le visage et les taches de rousseur, robe moulante gris taupe.",
+"aff": "",
+"date": "2026-12-01T06:30:00.000Z",
+"w": 1080,
+"h": 1350,
+"priv": "lea-01-villa-golden-hour-collection-privee"
+},
+{
+"slug": "lea-01-villa-golden-hour-marche-vers-le-soleil",
+"img": "lea-01-villa-golden-hour-marche-vers-le-soleil",
+"title": "Marche vers le soleil",
+"shoot": "Léa 01 — Villa Golden Hour",
+"shootSlug": "lea-01-villa-golden-hour",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa marche vers la balustrade face au soleil couchant, le long d'une piscine à débordement ; laçage croisé et découpes ovales de la robe.",
+"aff": "",
+"date": "2026-12-01T06:30:00.000Z",
+"w": 1080,
+"h": 1350,
+"priv": "lea-01-villa-golden-hour-collection-privee"
+},
+{
+"slug": "lea-01-villa-golden-hour-reflet-a-lheure-bleue",
+"img": "lea-01-villa-golden-hour-reflet-a-lheure-bleue",
+"title": "Reflet à l'heure bleue",
+"shoot": "Léa 01 — Villa Golden Hour",
+"shootSlug": "lea-01-villa-golden-hour",
+"models": [
+"Léa 01"
+],
+"desc": "À l'heure bleue, Léa se tient au bord d'une piscine éclairée en turquoise, son reflet dans l'eau, la baie et les voiliers en arrière-plan.",
+"aff": "",
+"date": "2026-12-01T06:30:00.000Z",
+"w": 1080,
+"h": 1350,
+"priv": "lea-01-villa-golden-hour-collection-privee"
 }
 ],
 "shoots": [
@@ -11388,13 +11468,30 @@
 "date": "2026-11-05T17:50:59.916Z",
 "count": 17,
 "cover": "autumn-emerald-photo-1"
+},
+{
+"slug": "lea-01-villa-golden-hour",
+"name": "Léa 01 — Villa Golden Hour",
+"photos": [
+"lea-01-villa-golden-hour-regard-par-dessus-lepaule",
+"lea-01-villa-golden-hour-portrait-sous-larche",
+"lea-01-villa-golden-hour-sous-les-bougainvilliers",
+"lea-01-villa-golden-hour-marche-vers-le-soleil",
+"lea-01-villa-golden-hour-reflet-a-lheure-bleue"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-01T06:30:00.000Z",
+"count": 5,
+"cover": "lea-01-villa-golden-hour-regard-par-dessus-lepaule"
 }
 ],
 "models": [
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 323
+"count": 328
 },
 {
 "name": "Vénus",
@@ -11423,6 +11520,10 @@
 }
 ],
 "private": [
+{
+"slug": "lea-01-villa-golden-hour-collection-privee",
+"name": "Léa 01 — Villa Golden Hour · Collection privée"
+},
 {
 "slug": "lea-01-atelier-couleurs-collection-privee",
 "name": "Léa 01 — Atelier Couleurs · Collection privée"
