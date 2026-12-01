@@ -10151,6 +10151,102 @@
 "w": 1080,
 "h": 1350,
 "priv": "lea-01-villa-golden-hour-collection-privee"
+},
+{
+"slug": "lea-01-cristaux-bleus-face-a-la-baie",
+"img": "lea-01-cristaux-bleus-face-a-la-baie",
+"title": "Face à la baie",
+"shoot": "Léa 01 — Cristaux bleus",
+"shootSlug": "lea-01-cristaux-bleus",
+"models": [
+"Léa 01"
+],
+"desc": "Sur une terrasse en pierre, Léa pose en top bijou de cristaux bleus et jean, la baie et la ville en contrebas.",
+"aff": "",
+"date": "2026-12-01T20:00:00.000Z",
+"w": 1080,
+"h": 1080,
+"priv": "lea-01-cristaux-bleus-collection-privee"
+},
+{
+"slug": "lea-01-cristaux-bleus-la-fleur-de-bougainvillier",
+"img": "lea-01-cristaux-bleus-la-fleur-de-bougainvillier",
+"title": "La fleur de bougainvillier",
+"shoot": "Léa 01 — Cristaux bleus",
+"shootSlug": "lea-01-cristaux-bleus",
+"models": [
+"Léa 01"
+],
+"desc": "Léa respire une fleur de bougainvillier rose, boucles rousses dans la lumière dorée, la mer en arrière-plan.",
+"aff": "",
+"date": "2026-12-01T20:00:00.000Z",
+"w": 1080,
+"h": 1080,
+"priv": "lea-01-cristaux-bleus-collection-privee"
+},
+{
+"slug": "lea-01-cristaux-bleus-eclat-de-rire-au-soleil",
+"img": "lea-01-cristaux-bleus-eclat-de-rire-au-soleil",
+"title": "Éclat de rire au soleil",
+"shoot": "Léa 01 — Cristaux bleus",
+"shootSlug": "lea-01-cristaux-bleus",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans ses boucles, Léa rit en plein soleil sur la terrasse, les cristaux bleus de son top scintillent.",
+"aff": "",
+"date": "2026-12-01T20:00:00.000Z",
+"w": 1080,
+"h": 1080,
+"priv": "lea-01-cristaux-bleus-collection-privee"
+},
+{
+"slug": "lea-01-cristaux-bleus-portrait-aux-cristaux",
+"img": "lea-01-cristaux-bleus-portrait-aux-cristaux",
+"title": "Portrait aux cristaux",
+"shoot": "Léa 01 — Cristaux bleus",
+"shootSlug": "lea-01-cristaux-bleus",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa dans un salon blanc lumineux : taches de rousseur, boucles cuivrées et éclats de cristal bleu.",
+"aff": "",
+"date": "2026-12-01T20:00:00.000Z",
+"w": 1080,
+"h": 1080,
+"priv": "lea-01-cristaux-bleus-collection-privee"
+},
+{
+"slug": "lea-01-cristaux-bleus-lumiere-du-salon",
+"img": "lea-01-cristaux-bleus-lumiere-du-salon",
+"title": "Lumière du salon",
+"shoot": "Léa 01 — Cristaux bleus",
+"shootSlug": "lea-01-cristaux-bleus",
+"models": [
+"Léa 01"
+],
+"desc": "Les mains dans les cheveux, Léa sourit dans un intérieur blanc baigné de lumière, en top bijou bleu et jean.",
+"aff": "",
+"date": "2026-12-01T20:00:00.000Z",
+"w": 1080,
+"h": 1080,
+"priv": "lea-01-cristaux-bleus-collection-privee"
+},
+{
+"slug": "lea-01-cristaux-bleus-dos-nu-sur-la-riviera",
+"img": "lea-01-cristaux-bleus-dos-nu-sur-la-riviera",
+"title": "Dos nu sur la Riviera",
+"shoot": "Léa 01 — Cristaux bleus",
+"shootSlug": "lea-01-cristaux-bleus",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, accoudée à la balustrade, Léa se retourne en riant face à la baie et aux yachts.",
+"aff": "",
+"date": "2026-12-01T20:00:00.000Z",
+"w": 1080,
+"h": 1080,
+"priv": "lea-01-cristaux-bleus-collection-privee"
 }
 ],
 "shoots": [
@@ -11485,13 +11581,31 @@
 "date": "2026-12-01T06:30:00.000Z",
 "count": 5,
 "cover": "lea-01-villa-golden-hour-regard-par-dessus-lepaule"
+},
+{
+"slug": "lea-01-cristaux-bleus",
+"name": "Léa 01 — Cristaux bleus",
+"photos": [
+"lea-01-cristaux-bleus-face-a-la-baie",
+"lea-01-cristaux-bleus-la-fleur-de-bougainvillier",
+"lea-01-cristaux-bleus-eclat-de-rire-au-soleil",
+"lea-01-cristaux-bleus-portrait-aux-cristaux",
+"lea-01-cristaux-bleus-lumiere-du-salon",
+"lea-01-cristaux-bleus-dos-nu-sur-la-riviera"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-01T20:00:00.000Z",
+"count": 6,
+"cover": "lea-01-cristaux-bleus-face-a-la-baie"
 }
 ],
 "models": [
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 328
+"count": 334
 },
 {
 "name": "Vénus",
@@ -11635,6 +11749,10 @@
 {
 "slug": "venus-wild-camping",
 "name": "Vénus — Wild Camping"
+},
+{
+"slug": "lea-01-cristaux-bleus-collection-privee",
+"name": "Léa 01 — Cristaux bleus · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
