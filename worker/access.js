@@ -41,6 +41,7 @@ export const CODE_HASHES = {
  "venus-wild-camping": "498d66e9967c3b8b5ed36a5da7a62f177e75f31bc9a6348c7ac2e3745989d29b",
  "venus-yellow-cutout": "e8a177748581e4ce2da228764f57ddd22697cb459775dceea3dac1a0cdfa2544",
  "lea-01-tokyo-nights": "627b535812a8607a02aad877e7c1e8393fb19a98b375bd9661b59ce7faffd999",
- "lea-01-satin-nights-collection-privee": "0f9b5c02f7d3a7f6a3c9265b21424a4a6455c57907482b6b8f74a7d7ed75560e"
+ "lea-01-satin-nights-collection-privee": "0f9b5c02f7d3a7f6a3c9265b21424a4a6455c57907482b6b8f74a7d7ed75560e",
+ "lea-01-linen-morning-collection-privee": "33c55da43ae99742b0295842c7241e94dda23aed91602d3239e8b0d317ac0c4e"
 };
 export const PEPPER = 'acd587e6c54cbef876d11f10c787064f7c235a3f751b383a';

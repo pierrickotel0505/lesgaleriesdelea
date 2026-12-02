@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-linen-morning-bras-croises-regard-doux",
+"img": "lea-01-linen-morning-bras-croises-regard-doux",
+"title": "Bras croisés, regard doux",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise en tailleur sur le lit, bras croisés sur la poitrine, soutien-gorge blanc et drap de lin, lumière dorée de la lampe de chevet.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-sourire-du-matin",
+"img": "lea-01-linen-morning-sourire-du-matin",
+"title": "Sourire du matin",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit à l’objectif, bras enlacés, enveloppée d’un drap de lin blanc dans une chambre baignée de lumière chaude.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-les-yeux-fermes",
+"img": "lea-01-linen-morning-les-yeux-fermes",
+"title": "Les yeux fermés",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, yeux clos, bras croisés sur les épaules, assise en tailleur dans les draps blancs, instant de calme.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-profil-a-la-fenetre",
+"img": "lea-01-linen-morning-profil-a-la-fenetre",
+"title": "Profil à la fenêtre",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil au bord du lit, mains posées sur le drap, regard tourné vers la fenêtre voilée.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-main-dans-les-boucles",
+"img": "lea-01-linen-morning-main-dans-les-boucles",
+"title": "Main dans les boucles",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise dans les draps, une main dans ses boucles rousses, regard franc vers l’objectif.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-epaules-enlacees",
+"img": "lea-01-linen-morning-epaules-enlacees",
+"title": "Épaules enlacées",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa replie les mains sur son épaule, drap de lin sur les jambes, lampe allumée en arrière-plan.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-douceur-en-tailleur",
+"img": "lea-01-linen-morning-douceur-en-tailleur",
+"title": "Douceur en tailleur",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, tête inclinée, bras croisés sur la poitrine, assise en tailleur sur le lit blanc.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-lumiere-de-fenetre",
+"img": "lea-01-linen-morning-lumiere-de-fenetre",
+"title": "Lumière de fenêtre",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le côté, mains sur le genou, le regard perdu vers la lumière du matin.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 623,
+"h": 624,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-reverie-au-genou",
+"img": "lea-01-linen-morning-reverie-au-genou",
+"title": "Rêverie au genou",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à son genou sous le drap, regard tourné vers la fenêtre, lumière tamisée.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 617,
+"h": 617,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-silhouette-au-matin",
+"img": "lea-01-linen-morning-silhouette-au-matin",
+"title": "Silhouette au matin",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa appuyée sur une main, de profil, drap de lin drapé sur les jambes près de la fenêtre.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 623,
+"h": 622,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-etirement-au-soleil",
+"img": "lea-01-linen-morning-etirement-au-soleil",
+"title": "Étirement au soleil",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s’étire, un bras levé vers la fenêtre, yeux fermés et sourire, drap blanc sur les jambes.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 624,
+"h": 623,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
+"slug": "lea-01-linen-morning-pause-au-pied-du-lit",
+"img": "lea-01-linen-morning-pause-au-pied-du-lit",
+"title": "Pause au pied du lit",
+"shoot": "Léa 01 — Linen Morning",
+"shootSlug": "lea-01-linen-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le tapis au pied du lit, bras posé sur la couette, drap de lin autour des jambes.",
+"aff": "",
+"date": "2026-12-02T09:21:50.000Z",
+"w": 619,
+"h": 619,
+"priv": "lea-01-linen-morning-collection-privee"
+},
+{
 "slug": "lea-01-satin-nights-vue-sur-la-ville",
 "img": "lea-01-satin-nights-vue-sur-la-ville",
 "title": "Vue sur la ville",
@@ -10619,6 +10811,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-linen-morning",
+"name": "Léa 01 — Linen Morning",
+"photos": [
+"lea-01-linen-morning-bras-croises-regard-doux",
+"lea-01-linen-morning-sourire-du-matin",
+"lea-01-linen-morning-les-yeux-fermes",
+"lea-01-linen-morning-profil-a-la-fenetre",
+"lea-01-linen-morning-main-dans-les-boucles",
+"lea-01-linen-morning-epaules-enlacees",
+"lea-01-linen-morning-douceur-en-tailleur",
+"lea-01-linen-morning-lumiere-de-fenetre",
+"lea-01-linen-morning-reverie-au-genou",
+"lea-01-linen-morning-silhouette-au-matin",
+"lea-01-linen-morning-etirement-au-soleil",
+"lea-01-linen-morning-pause-au-pied-du-lit"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-02T09:21:50.000Z",
+"count": 12,
+"cover": "lea-01-linen-morning-bras-croises-regard-doux"
+},
+{
 "slug": "lea-01-satin-nights",
 "name": "Léa 01 — Satin Nights",
 "photos": [
@@ -12021,7 +12237,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 358
+"count": 370
 },
 {
 "name": "Vénus",
@@ -12177,6 +12393,10 @@
 {
 "slug": "lea-01-satin-nights-collection-privee",
 "name": "Léa 01 — Satin Nights · Collection privée"
+},
+{
+"slug": "lea-01-linen-morning-collection-privee",
+"name": "Léa 01 — Linen Morning · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
