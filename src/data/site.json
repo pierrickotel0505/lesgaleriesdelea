@@ -10247,6 +10247,246 @@
 "w": 1080,
 "h": 1080,
 "priv": "lea-01-cristaux-bleus-collection-privee"
+},
+{
+"slug": "lea-01-elegance-parisienne-face-a-la-fenetre",
+"img": "lea-01-elegance-parisienne-face-a-la-fenetre",
+"title": "Face à la fenêtre",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près d'une grande fenêtre parisienne, Léa pose de face en col roulé sans manches et pantalon ivoire, dans une lumière douce de fin de matinée.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-appuyee-au-mur",
+"img": "lea-01-elegance-parisienne-appuyee-au-mur",
+"title": "Appuyée au mur",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée au mur blanc, jambes croisées, Léa glisse une main dans sa poche ; voilages et balcon en fer forgé en arrière-plan.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-la-main-sur-la-fenetre",
+"img": "lea-01-elegance-parisienne-la-main-sur-la-fenetre",
+"title": "La main sur la fenêtre",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, une main posée sur le montant de la fenêtre, Léa regarde les toits de Paris.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-regard-par-dessus-lepaule",
+"img": "lea-01-elegance-parisienne-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l’épaule",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa se retourne vers l'objectif ; la coupe droite du pantalon ivoire et ses boucles rousses dans la lumière.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-un-pas-vers-la-lumiere",
+"img": "lea-01-elegance-parisienne-un-pas-vers-la-lumiere",
+"title": "Un pas vers la lumière",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance vers l'objectif sur le parquet ensoleillé, silhouette ton sur ton crème et ivoire.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-la-main-contre-le-mur",
+"img": "lea-01-elegance-parisienne-la-main-contre-le-mur",
+"title": "La main contre le mur",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Trois-quarts dos, une main sur le mur, Léa jette un regard par-dessus l'épaule près de la fenêtre.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-contre-le-voilage",
+"img": "lea-01-elegance-parisienne-contre-le-voilage",
+"title": "Contre le voilage",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "La main sur l'encadrement, Léa détourne le regard vers la fenêtre, entre voilages blancs et ombres du balcon.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-mains-dans-les-poches",
+"img": "lea-01-elegance-parisienne-mains-dans-les-poches",
+"title": "Mains dans les poches",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée au mur, les mains dans les poches et les chevilles croisées, Léa fixe l'objectif avec assurance.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-assise-sur-la-banquette",
+"img": "lea-01-elegance-parisienne-assise-sur-la-banquette",
+"title": "Assise sur la banquette",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une banquette capitonnée, coudes sur les genoux, Léa pose de face dans l'appartement baigné de lumière.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-le-pied-pose",
+"img": "lea-01-elegance-parisienne-le-pied-pose",
+"title": "Le pied posé",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée au mur, un pied posé contre la plinthe, Léa regarde l'objectif, sandales à talons fines aux pieds.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-profil-a-la-fenetre",
+"img": "lea-01-elegance-parisienne-profil-a-la-fenetre",
+"title": "Profil à la fenêtre",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, une main dans la poche, Léa observe la rue à travers la grande fenêtre haussmannienne.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-pause-sur-la-banquette",
+"img": "lea-01-elegance-parisienne-pause-sur-la-banquette",
+"title": "Pause sur la banquette",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de côté sur la banquette, appuyée sur une main, Léa se retourne vers l'objectif, jambes croisées.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-silhouette-ivoire",
+"img": "lea-01-elegance-parisienne-silhouette-ivoire",
+"title": "Silhouette ivoire",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout au centre de la pièce, Léa pose de face : col roulé sans manches, pantalon ivoire et sandales nude.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-la-main-sur-la-hanche",
+"img": "lea-01-elegance-parisienne-la-main-sur-la-hanche",
+"title": "La main sur la hanche",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la hanche, Léa sourit légèrement dans la lumière de la fenêtre.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-de-dos-dans-la-lumiere",
+"img": "lea-01-elegance-parisienne-de-dos-dans-la-lumiere",
+"title": "De dos dans la lumière",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "De dos face au mur, Léa se retourne à peine ; les rayons du soleil dessinent le parquet.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
+},
+{
+"slug": "lea-01-elegance-parisienne-le-pas-decide",
+"img": "lea-01-elegance-parisienne-le-pas-decide",
+"title": "Le pas décidé",
+"shoot": "Léa 01 — Élégance parisienne",
+"shootSlug": "lea-01-elegance-parisienne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse la pièce d'un pas décidé, boucles rousses en mouvement, tenue monochrome ivoire.",
+"aff": "",
+"date": "2026-12-02T05:00:00.000Z",
+"w": 1024,
+"h": 1536
 }
 ],
 "shoots": [
@@ -11599,13 +11839,41 @@
 "date": "2026-12-01T20:00:00.000Z",
 "count": 6,
 "cover": "lea-01-cristaux-bleus-face-a-la-baie"
+},
+{
+"slug": "lea-01-elegance-parisienne",
+"name": "Léa 01 — Élégance parisienne",
+"photos": [
+"lea-01-elegance-parisienne-face-a-la-fenetre",
+"lea-01-elegance-parisienne-appuyee-au-mur",
+"lea-01-elegance-parisienne-la-main-sur-la-fenetre",
+"lea-01-elegance-parisienne-regard-par-dessus-lepaule",
+"lea-01-elegance-parisienne-un-pas-vers-la-lumiere",
+"lea-01-elegance-parisienne-la-main-contre-le-mur",
+"lea-01-elegance-parisienne-contre-le-voilage",
+"lea-01-elegance-parisienne-mains-dans-les-poches",
+"lea-01-elegance-parisienne-assise-sur-la-banquette",
+"lea-01-elegance-parisienne-le-pied-pose",
+"lea-01-elegance-parisienne-profil-a-la-fenetre",
+"lea-01-elegance-parisienne-pause-sur-la-banquette",
+"lea-01-elegance-parisienne-silhouette-ivoire",
+"lea-01-elegance-parisienne-la-main-sur-la-hanche",
+"lea-01-elegance-parisienne-de-dos-dans-la-lumiere",
+"lea-01-elegance-parisienne-le-pas-decide"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-02T05:00:00.000Z",
+"count": 16,
+"cover": "lea-01-elegance-parisienne-face-a-la-fenetre"
 }
 ],
 "models": [
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 334
+"count": 350
 },
 {
 "name": "Vénus",
