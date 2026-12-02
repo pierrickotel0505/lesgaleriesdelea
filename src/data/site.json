@@ -1,6 +1,134 @@
 {
 "photos": [
 {
+"slug": "lea-01-satin-nights-vue-sur-la-ville",
+"img": "lea-01-satin-nights-vue-sur-la-ville",
+"title": "Vue sur la ville",
+"shoot": "Léa 01 — Satin Nights",
+"shootSlug": "lea-01-satin-nights",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée à la baie vitrée, top satiné argent et gilet gris tombant des épaules, la ville illuminée derrière elle.",
+"aff": "",
+"date": "2026-12-02T06:50:01.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-satin-nights-collection-privee"
+},
+{
+"slug": "lea-01-satin-nights-satin-et-lumiere-tamisee",
+"img": "lea-01-satin-nights-satin-et-lumiere-tamisee",
+"title": "Satin et lumière tamisée",
+"shoot": "Léa 01 — Satin Nights",
+"shootSlug": "lea-01-satin-nights",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout près de la fenêtre, top satiné argent et short anthracite, la lampe de chevet adoucissant la scène.",
+"aff": "",
+"date": "2026-12-02T06:50:01.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-satin-nights-collection-privee"
+},
+{
+"slug": "lea-01-satin-nights-regard-de-nuit",
+"img": "lea-01-satin-nights-regard-de-nuit",
+"title": "Regard de nuit",
+"shoot": "Léa 01 — Satin Nights",
+"shootSlug": "lea-01-satin-nights",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, boucles rousses et taches de rousseur, bretelle de satin sous la lumière bleue de la ville.",
+"aff": "",
+"date": "2026-12-02T06:50:01.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-satin-nights-collection-privee"
+},
+{
+"slug": "lea-01-satin-nights-genoux-contre-elle",
+"img": "lea-01-satin-nights-genoux-contre-elle",
+"title": "Genoux contre elle",
+"shoot": "Léa 01 — Satin Nights",
+"shootSlug": "lea-01-satin-nights",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le rebord de la fenêtre, genoux ramenés contre elle, gilet gris sur les épaules face aux tours éclairées.",
+"aff": "",
+"date": "2026-12-02T06:50:01.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-satin-nights-collection-privee"
+},
+{
+"slug": "lea-01-satin-nights-par-dessus-lepaule",
+"img": "lea-01-satin-nights-par-dessus-lepaule",
+"title": "Par-dessus l'épaule",
+"shoot": "Léa 01 — Satin Nights",
+"shootSlug": "lea-01-satin-nights",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se retourne par-dessus l'épaule, boucles cuivrées et sourire discret dans la chambre d'hôtel de nuit.",
+"aff": "",
+"date": "2026-12-02T06:50:01.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-satin-nights-collection-privee"
+},
+{
+"slug": "lea-01-satin-nights-assise-sur-le-tapis",
+"img": "lea-01-satin-nights-assise-sur-le-tapis",
+"title": "Assise sur le tapis",
+"shoot": "Léa 01 — Satin Nights",
+"shootSlug": "lea-01-satin-nights",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol sur un tapis, main dans les cheveux, top satiné argent et gilet gris, rideaux sombres en arrière-plan.",
+"aff": "",
+"date": "2026-12-02T06:50:01.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-satin-nights-collection-privee"
+},
+{
+"slug": "lea-01-satin-nights-pieds-nus-dans-la-suite",
+"img": "lea-01-satin-nights-pieds-nus-dans-la-suite",
+"title": "Pieds nus dans la suite",
+"shoot": "Léa 01 — Satin Nights",
+"shootSlug": "lea-01-satin-nights",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse la chambre pieds nus le long des baies vitrées, la nuit urbaine en toile de fond.",
+"aff": "",
+"date": "2026-12-02T06:50:01.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-satin-nights-collection-privee"
+},
+{
+"slug": "lea-01-satin-nights-eclat-de-rire",
+"img": "lea-01-satin-nights-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Satin Nights",
+"shootSlug": "lea-01-satin-nights",
+"models": [
+"Léa 01"
+],
+"desc": "Léa rit à pleines dents près de la fenêtre, gilet gris ouvert sur son top satiné, ambiance chaleureuse et nocturne.",
+"aff": "",
+"date": "2026-12-02T06:50:01.000Z",
+"w": 624,
+"h": 624,
+"priv": "lea-01-satin-nights-collection-privee"
+},
+{
 "slug": "lea-01-atelier-couleurs-coup-de-pinceau-turquoise",
 "img": "lea-01-atelier-couleurs-coup-de-pinceau-turquoise",
 "title": "Coup de pinceau turquoise",
@@ -10491,6 +10619,26 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-satin-nights",
+"name": "Léa 01 — Satin Nights",
+"photos": [
+"lea-01-satin-nights-vue-sur-la-ville",
+"lea-01-satin-nights-satin-et-lumiere-tamisee",
+"lea-01-satin-nights-regard-de-nuit",
+"lea-01-satin-nights-genoux-contre-elle",
+"lea-01-satin-nights-par-dessus-lepaule",
+"lea-01-satin-nights-assise-sur-le-tapis",
+"lea-01-satin-nights-pieds-nus-dans-la-suite",
+"lea-01-satin-nights-eclat-de-rire"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-02T06:50:01.000Z",
+"count": 8,
+"cover": "lea-01-satin-nights-vue-sur-la-ville"
+},
+{
 "slug": "lea-01-atelier-couleurs",
 "name": "Léa 01 — Atelier Couleurs",
 "photos": [
@@ -11873,7 +12021,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 350
+"count": 358
 },
 {
 "name": "Vénus",
@@ -12025,6 +12173,10 @@
 {
 "slug": "lea-01-tokyo-nights",
 "name": "Léa 01 — Tokyo Nights · Collection privée"
+},
+{
+"slug": "lea-01-satin-nights-collection-privee",
+"name": "Léa 01 — Satin Nights · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
