@@ -44,6 +44,7 @@ export const CODE_HASHES = {
  "lea-01-satin-nights-collection-privee": "0f9b5c02f7d3a7f6a3c9265b21424a4a6455c57907482b6b8f74a7d7ed75560e",
  "lea-01-linen-morning-collection-privee": "33c55da43ae99742b0295842c7241e94dda23aed91602d3239e8b0d317ac0c4e",
  "lea-01-plage-volcanique-collection-privee": "b1e0bdb19b6b88558a52caf47e77c3e863a75955ca34b860e852227b9740782a",
- "lea-01-jardin-emeraude-collection-privee": "d684d30921825b88d4540f332bf5cd84e249d3fd6237acfb80634628e3951681"
+ "lea-01-jardin-emeraude-collection-privee": "d684d30921825b88d4540f332bf5cd84e249d3fd6237acfb80634628e3951681",
+ "lea-01-pink-pool-collection-privee": "b7fd1b6b6f9a68c79cc7fec86b5d5f101002870a9b6cef191770d1a683a37f9b"
 };
 export const PEPPER = 'acd587e6c54cbef876d11f10c787064f7c235a3f751b383a';

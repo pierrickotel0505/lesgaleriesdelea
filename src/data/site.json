@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-pink-pool-une-piece-rose-au-bord-du-bassin",
+"img": "lea-01-pink-pool-une-piece-rose-au-bord-du-bassin",
+"title": "Une-pièce rose au bord du bassin",
+"shoot": "Léa 01 — Pink Pool",
+"shootSlug": "lea-01-pink-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la margelle en maillot une-pièce rose perlé, regard par-dessus l'épaule, cactus et palmiers en toile de fond.",
+"aff": "",
+"date": "2026-12-03T07:20:41.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-pool-collection-privee"
+},
+{
+"slug": "lea-01-pink-pool-regard-par-dessus-lepaule",
+"img": "lea-01-pink-pool-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l’épaule",
+"shoot": "Léa 01 — Pink Pool",
+"shootSlug": "lea-01-pink-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie au bord de la piscine en bikini rose à coquillage, Léa se retourne vers l'objectif devant l'eau turquoise.",
+"aff": "",
+"date": "2026-12-03T07:20:41.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-pool-collection-privee"
+},
+{
+"slug": "lea-01-pink-pool-accroupie-face-a-leau",
+"img": "lea-01-pink-pool-accroupie-face-a-leau",
+"title": "Accroupie face à l’eau",
+"shoot": "Léa 01 — Pink Pool",
+"shootSlug": "lea-01-pink-pool",
+"models": [
+"Léa 01"
+],
+"desc": "De dos sur la margelle, bikini rose noué de perles, Léa contemple le bassin de la villa.",
+"aff": "",
+"date": "2026-12-03T07:20:41.000Z",
+"w": 1024,
+"h": 1535,
+"priv": "lea-01-pink-pool-collection-privee"
+},
+{
+"slug": "lea-01-pink-pool-sourire-sous-les-bougainvilliers",
+"img": "lea-01-pink-pool-sourire-sous-les-bougainvilliers",
+"title": "Sourire sous les bougainvilliers",
+"shoot": "Léa 01 — Pink Pool",
+"shootSlug": "lea-01-pink-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie au bord du bassin, sourire complice, entre cactus et bougainvilliers en fleurs.",
+"aff": "",
+"date": "2026-12-03T07:20:41.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-pool-collection-privee"
+},
+{
+"slug": "lea-01-pink-pool-bras-leves-au-soleil",
+"img": "lea-01-pink-pool-bras-leves-au-soleil",
+"title": "Bras levés au soleil",
+"shoot": "Léa 01 — Pink Pool",
+"shootSlug": "lea-01-pink-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près de la piscine, bras relevés dans ses boucles rousses, en bikini rose triangle sous les feuillages tropicaux.",
+"aff": "",
+"date": "2026-12-03T07:20:41.000Z",
+"w": 558,
+"h": 697,
+"priv": "lea-01-pink-pool-collection-privee"
+},
+{
 "slug": "lea-01-jardin-emeraude-allure-emeraude",
 "img": "lea-01-jardin-emeraude-allure-emeraude",
 "title": "Allure émeraude",
@@ -10971,6 +11051,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-pink-pool",
+"name": "Léa 01 — Pink Pool",
+"photos": [
+"lea-01-pink-pool-une-piece-rose-au-bord-du-bassin",
+"lea-01-pink-pool-regard-par-dessus-lepaule",
+"lea-01-pink-pool-accroupie-face-a-leau",
+"lea-01-pink-pool-sourire-sous-les-bougainvilliers",
+"lea-01-pink-pool-bras-leves-au-soleil"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-03T07:20:41.000Z",
+"count": 5,
+"cover": "lea-01-pink-pool-une-piece-rose-au-bord-du-bassin"
+},
+{
 "slug": "lea-01-jardin-emeraude",
 "name": "Léa 01 — Jardin Émeraude",
 "photos": [
@@ -12431,7 +12528,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 380
+"count": 385
 },
 {
 "name": "Vénus",
@@ -12599,6 +12696,10 @@
 {
 "slug": "lea-01-jardin-emeraude-collection-privee",
 "name": "Léa 01 — Jardin Émeraude · Collection privée"
+},
+{
+"slug": "lea-01-pink-pool-collection-privee",
+"name": "Léa 01 — Pink Pool · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
