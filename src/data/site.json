@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-body-caramel-assise-dans-la-lumiere",
+"img": "lea-01-body-caramel-assise-dans-la-lumiere",
+"title": "Assise dans la lumière",
+"shoot": "Léa 01 — Body Caramel",
+"shootSlug": "lea-01-body-caramel",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en body caramel bustier, assise au sol sur le marbre beige, bras posé sur le genou, baignée de lumière dorée.",
+"aff": "",
+"date": "2026-12-03T17:16:37.000Z",
+"w": 561,
+"h": 701,
+"priv": "lea-01-body-caramel-collection-privee"
+},
+{
+"slug": "lea-01-body-caramel-sur-le-canape-bouclette",
+"img": "lea-01-body-caramel-sur-le-canape-bouclette",
+"title": "Sur le canapé bouclette",
+"shoot": "Léa 01 — Body Caramel",
+"shootSlug": "lea-01-body-caramel",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en body caramel, assise de face au bord d'un canapé bouclette crème dans un salon minimaliste aux tons sable.",
+"aff": "",
+"date": "2026-12-03T17:16:37.000Z",
+"w": 561,
+"h": 701,
+"priv": "lea-01-body-caramel-collection-privee"
+},
+{
+"slug": "lea-01-body-caramel-lovee-dans-le-fauteuil",
+"img": "lea-01-body-caramel-lovee-dans-le-fauteuil",
+"title": "Lovée dans le fauteuil",
+"shoot": "Léa 01 — Body Caramel",
+"shootSlug": "lea-01-body-caramel",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en body caramel, lovée dans un fauteuil arrondi en bouclette, main dans ses boucles rousses.",
+"aff": "",
+"date": "2026-12-03T17:16:37.000Z",
+"w": 561,
+"h": 701,
+"priv": "lea-01-body-caramel-collection-privee"
+},
+{
+"slug": "lea-01-body-caramel-contre-le-mur-ensoleille",
+"img": "lea-01-body-caramel-contre-le-mur-ensoleille",
+"title": "Contre le mur ensoleillé",
+"shoot": "Léa 01 — Body Caramel",
+"shootSlug": "lea-01-body-caramel",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en body caramel, adossée à un mur enduit beige, bras levé, jambes croisées dans un rayon de soleil.",
+"aff": "",
+"date": "2026-12-03T17:16:37.000Z",
+"w": 561,
+"h": 701,
+"priv": "lea-01-body-caramel-collection-privee"
+},
+{
+"slug": "lea-01-body-caramel-mains-sur-les-hanches",
+"img": "lea-01-body-caramel-mains-sur-les-hanches",
+"title": "Mains sur les hanches",
+"shoot": "Léa 01 — Body Caramel",
+"shootSlug": "lea-01-body-caramel",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en body caramel, debout de face, mains sur les hanches, au milieu d'un salon épuré aux reflets dorés.",
+"aff": "",
+"date": "2026-12-03T17:16:37.000Z",
+"w": 561,
+"h": 701,
+"priv": "lea-01-body-caramel-collection-privee"
+},
+{
 "slug": "lea-01-cobalt-pool-lumiere-sur-le-transat",
 "img": "lea-01-cobalt-pool-lumiere-sur-le-transat",
 "title": "Lumière sur le transat",
@@ -11131,6 +11211,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-body-caramel",
+"name": "Léa 01 — Body Caramel",
+"photos": [
+"lea-01-body-caramel-assise-dans-la-lumiere",
+"lea-01-body-caramel-sur-le-canape-bouclette",
+"lea-01-body-caramel-lovee-dans-le-fauteuil",
+"lea-01-body-caramel-contre-le-mur-ensoleille",
+"lea-01-body-caramel-mains-sur-les-hanches"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-03T17:16:37.000Z",
+"count": 5,
+"cover": "lea-01-body-caramel-assise-dans-la-lumiere"
+},
+{
 "slug": "lea-01-cobalt-pool",
 "name": "Léa 01 — Cobalt Pool",
 "photos": [
@@ -12625,7 +12722,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 390
+"count": 395
 },
 {
 "name": "Vénus",
@@ -12801,6 +12898,10 @@
 {
 "slug": "lea-01-cobalt-pool-collection-privee",
 "name": "Léa 01 — Cobalt Pool · Collection privée"
+},
+{
+"slug": "lea-01-body-caramel-collection-privee",
+"name": "Léa 01 — Body Caramel · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
