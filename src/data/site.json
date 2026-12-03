@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-cobalt-pool-lumiere-sur-le-transat",
+"img": "lea-01-cobalt-pool-lumiere-sur-le-transat",
+"title": "Lumière sur le transat",
+"shoot": "Léa 01 — Cobalt Pool",
+"shootSlug": "lea-01-cobalt-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en bikini bleu cobalt, allongée sur un transat drapé de blanc au bord d'une piscine de villa méditerranéenne.",
+"aff": "",
+"date": "2026-12-03T14:51:26.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-cobalt-pool-collection-privee"
+},
+{
+"slug": "lea-01-cobalt-pool-silhouette-sous-le-ciel",
+"img": "lea-01-cobalt-pool-silhouette-sous-le-ciel",
+"title": "Silhouette sous le ciel",
+"shoot": "Léa 01 — Cobalt Pool",
+"shootSlug": "lea-01-cobalt-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout au bord de la piscine, bikini bleu, sur fond de ciel limpide et d'oliviers.",
+"aff": "",
+"date": "2026-12-03T14:51:26.000Z",
+"w": 593,
+"h": 705,
+"priv": "lea-01-cobalt-pool-collection-privee"
+},
+{
+"slug": "lea-01-cobalt-pool-promenade-au-bord-de-leau",
+"img": "lea-01-cobalt-pool-promenade-au-bord-de-leau",
+"title": "Promenade au bord de l'eau",
+"shoot": "Léa 01 — Cobalt Pool",
+"shootSlug": "lea-01-cobalt-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche pieds nus sur la pierre claire le long de la piscine, en bikini bleu cobalt.",
+"aff": "",
+"date": "2026-12-03T14:51:26.000Z",
+"w": 592,
+"h": 629,
+"priv": "lea-01-cobalt-pool-collection-privee"
+},
+{
+"slug": "lea-01-cobalt-pool-pieds-dans-leau",
+"img": "lea-01-cobalt-pool-pieds-dans-leau",
+"title": "Pieds dans l'eau",
+"shoot": "Léa 01 — Cobalt Pool",
+"shootSlug": "lea-01-cobalt-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la margelle, les pieds dans l'eau turquoise, regard tourné vers le soleil.",
+"aff": "",
+"date": "2026-12-03T14:51:26.000Z",
+"w": 592,
+"h": 629,
+"priv": "lea-01-cobalt-pool-collection-privee"
+},
+{
+"slug": "lea-01-cobalt-pool-sortie-de-piscine",
+"img": "lea-01-cobalt-pool-sortie-de-piscine",
+"title": "Sortie de piscine",
+"shoot": "Léa 01 — Cobalt Pool",
+"shootSlug": "lea-01-cobalt-pool",
+"models": [
+"Léa 01"
+],
+"desc": "Léa remonte l'échelle de la piscine, bikini bleu et cheveux roux bouclés au soleil.",
+"aff": "",
+"date": "2026-12-03T14:51:26.000Z",
+"w": 592,
+"h": 624,
+"priv": "lea-01-cobalt-pool-collection-privee"
+},
+{
 "slug": "lea-01-pink-pool-une-piece-rose-au-bord-du-bassin",
 "img": "lea-01-pink-pool-une-piece-rose-au-bord-du-bassin",
 "title": "Une-pièce rose au bord du bassin",
@@ -11051,6 +11131,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-cobalt-pool",
+"name": "Léa 01 — Cobalt Pool",
+"photos": [
+"lea-01-cobalt-pool-lumiere-sur-le-transat",
+"lea-01-cobalt-pool-silhouette-sous-le-ciel",
+"lea-01-cobalt-pool-promenade-au-bord-de-leau",
+"lea-01-cobalt-pool-pieds-dans-leau",
+"lea-01-cobalt-pool-sortie-de-piscine"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-03T14:51:26.000Z",
+"count": 5,
+"cover": "lea-01-cobalt-pool-lumiere-sur-le-transat"
+},
+{
 "slug": "lea-01-pink-pool",
 "name": "Léa 01 — Pink Pool",
 "photos": [
@@ -12528,7 +12625,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 385
+"count": 390
 },
 {
 "name": "Vénus",
@@ -12700,6 +12797,10 @@
 {
 "slug": "lea-01-pink-pool-collection-privee",
 "name": "Léa 01 — Pink Pool · Collection privée"
+},
+{
+"slug": "lea-01-cobalt-pool-collection-privee",
+"name": "Léa 01 — Cobalt Pool · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
