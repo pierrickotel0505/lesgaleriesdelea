@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-jardin-emeraude-allure-emeraude",
+"img": "lea-01-jardin-emeraude-allure-emeraude",
+"title": "Allure émeraude",
+"shoot": "Léa 01 — Jardin Émeraude",
+"shootSlug": "lea-01-jardin-emeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout pieds nus sur la pelouse, maillot vert émeraude échancré et longue traîne de satin, lumière dorée du jardin.",
+"aff": "",
+"date": "2026-12-03T06:35:25.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-jardin-emeraude-collection-privee"
+},
+{
+"slug": "lea-01-jardin-emeraude-pause-sur-le-banc-de-pierre",
+"img": "lea-01-jardin-emeraude-pause-sur-le-banc-de-pierre",
+"title": "Pause sur le banc de pierre",
+"shoot": "Léa 01 — Jardin Émeraude",
+"shootSlug": "lea-01-jardin-emeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un banc de pierre sculpté, jambes croisées, Léa pose la main sous le menton entre les hortensias blancs.",
+"aff": "",
+"date": "2026-12-03T06:35:25.000Z",
+"w": 502,
+"h": 758,
+"priv": "lea-01-jardin-emeraude-collection-privee"
+},
+{
+"slug": "lea-01-jardin-emeraude-traine-au-vent",
+"img": "lea-01-jardin-emeraude-traine-au-vent",
+"title": "Traîne au vent",
+"shoot": "Léa 01 — Jardin Émeraude",
+"shootSlug": "lea-01-jardin-emeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en mouvement sur la pelouse, la traîne de satin vert soulevée par le vent dans la lumière du soir.",
+"aff": "",
+"date": "2026-12-03T06:35:25.000Z",
+"w": 501,
+"h": 761,
+"priv": "lea-01-jardin-emeraude-collection-privee"
+},
+{
+"slug": "lea-01-jardin-emeraude-lescalier-du-jardin",
+"img": "lea-01-jardin-emeraude-lescalier-du-jardin",
+"title": "L'escalier du jardin",
+"shoot": "Léa 01 — Jardin Émeraude",
+"shootSlug": "lea-01-jardin-emeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Sur les marches d'un escalier à balustres, Léa lève les yeux vers le ciel, la traîne émeraude coulant sur la pierre.",
+"aff": "",
+"date": "2026-12-03T06:35:25.000Z",
+"w": 501,
+"h": 760,
+"priv": "lea-01-jardin-emeraude-collection-privee"
+},
+{
+"slug": "lea-01-jardin-emeraude-reverie-dans-lherbe",
+"img": "lea-01-jardin-emeraude-reverie-dans-lherbe",
+"title": "Rêverie dans l'herbe",
+"shoot": "Léa 01 — Jardin Émeraude",
+"shootSlug": "lea-01-jardin-emeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée dans l'herbe, la tête posée sur la main, Léa étend sa traîne de satin vert autour d'elle.",
+"aff": "",
+"date": "2026-12-03T06:35:25.000Z",
+"w": 502,
+"h": 756,
+"priv": "lea-01-jardin-emeraude-collection-privee"
+},
+{
 "slug": "lea-01-plage-volcanique-regard-par-dessus-lepaule",
 "img": "lea-01-plage-volcanique-regard-par-dessus-lepaule",
 "title": "Regard par-dessus l'épaule",
@@ -10891,6 +10971,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-jardin-emeraude",
+"name": "Léa 01 — Jardin Émeraude",
+"photos": [
+"lea-01-jardin-emeraude-allure-emeraude",
+"lea-01-jardin-emeraude-pause-sur-le-banc-de-pierre",
+"lea-01-jardin-emeraude-traine-au-vent",
+"lea-01-jardin-emeraude-lescalier-du-jardin",
+"lea-01-jardin-emeraude-reverie-dans-lherbe"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-03T06:35:25.000Z",
+"count": 5,
+"cover": "lea-01-jardin-emeraude-allure-emeraude"
+},
+{
 "slug": "lea-01-plage-volcanique",
 "name": "Léa 01 — Plage volcanique",
 "photos": [
@@ -12334,7 +12431,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 375
+"count": 380
 },
 {
 "name": "Vénus",
@@ -12498,6 +12595,10 @@
 {
 "slug": "lea-01-plage-volcanique-collection-privee",
 "name": "Léa 01 — Plage volcanique · Collection privée"
+},
+{
+"slug": "lea-01-jardin-emeraude-collection-privee",
+"name": "Léa 01 — Jardin Émeraude · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
