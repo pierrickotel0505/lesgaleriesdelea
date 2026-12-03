@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-plage-volcanique-regard-par-dessus-lepaule",
+"img": "lea-01-plage-volcanique-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Plage volcanique",
+"shootSlug": "lea-01-plage-volcanique",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois quarts, boucles rousses au vent et regard complice par-dessus l'épaule, bikini triangle noir, vagues grises et rochers volcaniques derrière elle.",
+"aff": "",
+"date": "2026-12-03T04:40:44.000Z",
+"w": 551,
+"h": 691,
+"priv": "lea-01-plage-volcanique-collection-privee"
+},
+{
+"slug": "lea-01-plage-volcanique-seule-face-aux-falaises",
+"img": "lea-01-plage-volcanique-seule-face-aux-falaises",
+"title": "Seule face aux falaises",
+"shoot": "Léa 01 — Plage volcanique",
+"shootSlug": "lea-01-plage-volcanique",
+"models": [
+"Léa 01"
+],
+"desc": "Léa toute petite au bord de l'eau sur une plage de sable noir, sous d'immenses falaises vertes noyées dans la brume.",
+"aff": "",
+"date": "2026-12-03T04:40:44.000Z",
+"w": 551,
+"h": 691,
+"priv": "lea-01-plage-volcanique-collection-privee"
+},
+{
+"slug": "lea-01-plage-volcanique-marche-dans-le-ressac",
+"img": "lea-01-plage-volcanique-marche-dans-le-ressac",
+"title": "Marche dans le ressac",
+"shoot": "Léa 01 — Plage volcanique",
+"shootSlug": "lea-01-plage-volcanique",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil marchant pieds nus dans l'écume, bikini noir à nouer, falaise couverte de végétation en arrière-plan.",
+"aff": "",
+"date": "2026-12-03T04:40:44.000Z",
+"w": 550,
+"h": 689,
+"priv": "lea-01-plage-volcanique-collection-privee"
+},
+{
+"slug": "lea-01-plage-volcanique-les-yeux-vers-le-large",
+"img": "lea-01-plage-volcanique-les-yeux-vers-le-large",
+"title": "Les yeux vers le large",
+"shoot": "Léa 01 — Plage volcanique",
+"shootSlug": "lea-01-plage-volcanique",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout sur le sable noir mouillé, cheveux roux soulevés par le vent, regard tourné vers l'océan agité.",
+"aff": "",
+"date": "2026-12-03T04:40:44.000Z",
+"w": 551,
+"h": 690,
+"priv": "lea-01-plage-volcanique-collection-privee"
+},
+{
+"slug": "lea-01-plage-volcanique-main-dans-les-boucles",
+"img": "lea-01-plage-volcanique-main-dans-les-boucles",
+"title": "Main dans les boucles",
+"shoot": "Léa 01 — Plage volcanique",
+"shootSlug": "lea-01-plage-volcanique",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil, yeux fermés, une main glissée dans ses boucles rousses, bikini noir et vagues qui roulent sur la plage volcanique.",
+"aff": "",
+"date": "2026-12-03T04:40:44.000Z",
+"w": 551,
+"h": 691,
+"priv": "lea-01-plage-volcanique-collection-privee"
+},
+{
 "slug": "lea-01-linen-morning-bras-croises-regard-doux",
 "img": "lea-01-linen-morning-bras-croises-regard-doux",
 "title": "Bras croisés, regard doux",
@@ -10811,6 +10891,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-plage-volcanique",
+"name": "Léa 01 — Plage volcanique",
+"photos": [
+"lea-01-plage-volcanique-regard-par-dessus-lepaule",
+"lea-01-plage-volcanique-seule-face-aux-falaises",
+"lea-01-plage-volcanique-marche-dans-le-ressac",
+"lea-01-plage-volcanique-les-yeux-vers-le-large",
+"lea-01-plage-volcanique-main-dans-les-boucles"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-03T04:40:44.000Z",
+"count": 5,
+"cover": "lea-01-plage-volcanique-regard-par-dessus-lepaule"
+},
+{
 "slug": "lea-01-linen-morning",
 "name": "Léa 01 — Linen Morning",
 "photos": [
@@ -12237,7 +12334,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 370
+"count": 375
 },
 {
 "name": "Vénus",
@@ -12397,6 +12494,10 @@
 {
 "slug": "lea-01-linen-morning-collection-privee",
 "name": "Léa 01 — Linen Morning · Collection privée"
+},
+{
+"slug": "lea-01-plage-volcanique-collection-privee",
+"name": "Léa 01 — Plage volcanique · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
