@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-desert-queen-eclaboussures-a-loasis",
+"img": "lea-01-desert-queen-eclaboussures-a-loasis",
+"title": "Éclaboussures à l'oasis",
+"shoot": "Léa 01 — Desert Queen",
+"shootSlug": "lea-01-desert-queen",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance dans l'eau turquoise de l'oasis, chemise blanche mouillée, bras écartés dans les éclaboussures devant la cascade.",
+"aff": "",
+"date": "2026-12-04T11:26:06.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-desert-queen-collection-privee"
+},
+{
+"slug": "lea-01-desert-queen-traces-dans-les-dunes",
+"img": "lea-01-desert-queen-traces-dans-les-dunes",
+"title": "Traces dans les dunes",
+"shoot": "Léa 01 — Desert Queen",
+"shootSlug": "lea-01-desert-queen",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa marche pieds nus sur une dune dorée, chemise blanche oversize soulevée par le vent sous un ciel bleu intense.",
+"aff": "",
+"date": "2026-12-04T11:26:06.000Z",
+"w": 543,
+"h": 721,
+"priv": "lea-01-desert-queen-collection-privee"
+},
+{
+"slug": "lea-01-desert-queen-pause-sur-le-rocher",
+"img": "lea-01-desert-queen-pause-sur-le-rocher",
+"title": "Pause sur le rocher",
+"shoot": "Léa 01 — Desert Queen",
+"shootSlug": "lea-01-desert-queen",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un rocher au bord du bassin, Léa effleure l'eau du bout des doigts, chemise blanche transparente et boucles rousses sur l'épaule.",
+"aff": "",
+"date": "2026-12-04T11:26:06.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-desert-queen-collection-privee"
+},
+{
+"slug": "lea-01-desert-queen-regard-pres-de-la-cascade",
+"img": "lea-01-desert-queen-regard-pres-de-la-cascade",
+"title": "Regard près de la cascade",
+"shoot": "Léa 01 — Desert Queen",
+"shootSlug": "lea-01-desert-queen",
+"models": [
+"Léa 01"
+],
+"desc": "Main posée sur la roche, Léa lance un regard par-dessus l'épaule devant la cascade, longue chemise blanche et chevelure rousse en cascade.",
+"aff": "",
+"date": "2026-12-04T11:26:06.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-desert-queen-collection-privee"
+},
+{
+"slug": "lea-01-desert-queen-lumiere-sur-loasis",
+"img": "lea-01-desert-queen-lumiere-sur-loasis",
+"title": "Lumière sur l'oasis",
+"shoot": "Léa 01 — Desert Queen",
+"shootSlug": "lea-01-desert-queen",
+"models": [
+"Léa 01"
+],
+"desc": "Plan large : Léa entre dans le bassin turquoise, soleil rasant entre les palmiers et cascade en arrière-plan.",
+"aff": "",
+"date": "2026-12-04T11:26:06.000Z",
+"w": 1080,
+"h": 608,
+"priv": "lea-01-desert-queen-collection-privee"
+},
+{
 "slug": "lea-01-blue-sunday-morning-regard-sous-la-capuche",
 "img": "lea-01-blue-sunday-morning-regard-sous-la-capuche",
 "title": "Regard sous la capuche",
@@ -11291,6 +11371,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-desert-queen",
+"name": "Léa 01 — Desert Queen",
+"photos": [
+"lea-01-desert-queen-eclaboussures-a-loasis",
+"lea-01-desert-queen-traces-dans-les-dunes",
+"lea-01-desert-queen-pause-sur-le-rocher",
+"lea-01-desert-queen-regard-pres-de-la-cascade",
+"lea-01-desert-queen-lumiere-sur-loasis"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-04T11:26:06.000Z",
+"count": 5,
+"cover": "lea-01-desert-queen-eclaboussures-a-loasis"
+},
+{
 "slug": "lea-01-blue-sunday-morning",
 "name": "Léa 01 — Blue Sunday Morning",
 "photos": [
@@ -12819,7 +12916,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 400
+"count": 405
 },
 {
 "name": "Vénus",
@@ -13003,6 +13100,10 @@
 {
 "slug": "lea-01-blue-sunday-morning-collection-privee",
 "name": "Léa 01 — Blue Sunday Morning · Collection privée"
+},
+{
+"slug": "lea-01-desert-queen-collection-privee",
+"name": "Léa 01 — Desert Queen · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
