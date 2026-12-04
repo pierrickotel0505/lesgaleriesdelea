@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-blue-sunday-morning-regard-sous-la-capuche",
+"img": "lea-01-blue-sunday-morning-regard-sous-la-capuche",
+"title": "Regard sous la capuche",
+"shoot": "Léa 01 — Blue Sunday Morning",
+"shootSlug": "lea-01-blue-sunday-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan sur Léa, capuche bleue en polaire sur ses boucles rousses, joue posée dans la main, taches de rousseur en pleine lumière.",
+"aff": "",
+"date": "2026-12-04T09:03:44.000Z",
+"w": 512,
+"h": 768,
+"priv": "lea-01-blue-sunday-morning-collection-privee"
+},
+{
+"slug": "lea-01-blue-sunday-morning-contre-loreiller",
+"img": "lea-01-blue-sunday-morning-contre-loreiller",
+"title": "Contre l'oreiller",
+"shoot": "Léa 01 — Blue Sunday Morning",
+"shootSlug": "lea-01-blue-sunday-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa allongée contre un oreiller blanc, sweat zippé bleu entrouvert, regard calme dans la douce lumière du matin.",
+"aff": "",
+"date": "2026-12-04T09:03:44.000Z",
+"w": 543,
+"h": 724,
+"priv": "lea-01-blue-sunday-morning-collection-privee"
+},
+{
+"slug": "lea-01-blue-sunday-morning-dimanche-en-tailleur",
+"img": "lea-01-blue-sunday-morning-dimanche-en-tailleur",
+"title": "Dimanche en tailleur",
+"shoot": "Léa 01 — Blue Sunday Morning",
+"shootSlug": "lea-01-blue-sunday-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise en tailleur au milieu du lit défait, capuche bleue sur la tête, fenêtre ouverte sur les arbres.",
+"aff": "",
+"date": "2026-12-04T09:03:44.000Z",
+"w": 543,
+"h": 724,
+"priv": "lea-01-blue-sunday-morning-collection-privee"
+},
+{
+"slug": "lea-01-blue-sunday-morning-un-regard-par-dessus-lepaule",
+"img": "lea-01-blue-sunday-morning-un-regard-par-dessus-lepaule",
+"title": "Un regard par-dessus l'épaule",
+"shoot": "Léa 01 — Blue Sunday Morning",
+"shootSlug": "lea-01-blue-sunday-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise de dos sur les draps blancs, se retournant vers l'objectif, sweat bleu oversize et boucles cuivrées.",
+"aff": "",
+"date": "2026-12-04T09:03:44.000Z",
+"w": 543,
+"h": 724,
+"priv": "lea-01-blue-sunday-morning-collection-privee"
+},
+{
+"slug": "lea-01-blue-sunday-morning-la-chambre-au-reveil",
+"img": "lea-01-blue-sunday-morning-la-chambre-au-reveil",
+"title": "La chambre au réveil",
+"shoot": "Léa 01 — Blue Sunday Morning",
+"shootSlug": "lea-01-blue-sunday-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Vue large de la chambre baignée de soleil : Léa en sweat bleu assise au centre du grand lit blanc, baies vitrées sur la forêt.",
+"aff": "",
+"date": "2026-12-04T09:03:44.000Z",
+"w": 561,
+"h": 701,
+"priv": "lea-01-blue-sunday-morning-collection-privee"
+},
+{
 "slug": "lea-01-body-caramel-assise-dans-la-lumiere",
 "img": "lea-01-body-caramel-assise-dans-la-lumiere",
 "title": "Assise dans la lumière",
@@ -11211,6 +11291,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-blue-sunday-morning",
+"name": "Léa 01 — Blue Sunday Morning",
+"photos": [
+"lea-01-blue-sunday-morning-regard-sous-la-capuche",
+"lea-01-blue-sunday-morning-contre-loreiller",
+"lea-01-blue-sunday-morning-dimanche-en-tailleur",
+"lea-01-blue-sunday-morning-un-regard-par-dessus-lepaule",
+"lea-01-blue-sunday-morning-la-chambre-au-reveil"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-04T09:03:44.000Z",
+"count": 5,
+"cover": "lea-01-blue-sunday-morning-regard-sous-la-capuche"
+},
+{
 "slug": "lea-01-body-caramel",
 "name": "Léa 01 — Body Caramel",
 "photos": [
@@ -12722,7 +12819,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 395
+"count": 400
 },
 {
 "name": "Vénus",
@@ -12902,6 +12999,10 @@
 {
 "slug": "lea-01-body-caramel-collection-privee",
 "name": "Léa 01 — Body Caramel · Collection privée"
+},
+{
+"slug": "lea-01-blue-sunday-morning-collection-privee",
+"name": "Léa 01 — Blue Sunday Morning · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
