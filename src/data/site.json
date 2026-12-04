@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-pink-blossom-morning-sourire-sur-les-paves",
+"img": "lea-01-pink-blossom-morning-sourire-sur-les-paves",
+"title": "Sourire sur les pavés",
+"shoot": "Léa 01 — Pink Blossom Morning",
+"shootSlug": "lea-01-pink-blossom-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche en souriant dans une ruelle pavée bordée de terrasses et d'hortensias roses, crop top blanc et mini-jupe fleurie à volants.",
+"aff": "",
+"date": "2026-12-04T22:06:30.000Z",
+"w": 599,
+"h": 656,
+"priv": "lea-01-pink-blossom-morning-collection-privee"
+},
+{
+"slug": "lea-01-pink-blossom-morning-terrasse-de-cafe",
+"img": "lea-01-pink-blossom-morning-terrasse-de-cafe",
+"title": "Terrasse de café",
+"shoot": "Léa 01 — Pink Blossom Morning",
+"shootSlug": "lea-01-pink-blossom-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient devant une terrasse de café parisienne, crop top blanc en maille ajourée et mini-jupe à fleurs roses.",
+"aff": "",
+"date": "2026-12-04T22:06:30.000Z",
+"w": 543,
+"h": 724,
+"priv": "lea-01-pink-blossom-morning-collection-privee"
+},
+{
+"slug": "lea-01-pink-blossom-morning-rire-au-marche",
+"img": "lea-01-pink-blossom-morning-rire-au-marche",
+"title": "Rire au marché",
+"shoot": "Léa 01 — Pink Blossom Morning",
+"shootSlug": "lea-01-pink-blossom-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa éclate de rire près des étals d'un marché sous les auvents rouges, longues boucles rousses au vent.",
+"aff": "",
+"date": "2026-12-04T22:06:30.000Z",
+"w": 543,
+"h": 724,
+"priv": "lea-01-pink-blossom-morning-collection-privee"
+},
+{
+"slug": "lea-01-pink-blossom-morning-bras-leves-contre-la-pierre",
+"img": "lea-01-pink-blossom-morning-bras-leves-contre-la-pierre",
+"title": "Bras levés contre la pierre",
+"shoot": "Léa 01 — Pink Blossom Morning",
+"shootSlug": "lea-01-pink-blossom-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose les bras au-dessus de la tête devant une façade en pierre aux grilles noires, regard franc et taches de rousseur.",
+"aff": "",
+"date": "2026-12-04T22:06:30.000Z",
+"w": 543,
+"h": 724,
+"priv": "lea-01-pink-blossom-morning-collection-privee"
+},
+{
+"slug": "lea-01-pink-blossom-morning-matin-a-la-fenetre",
+"img": "lea-01-pink-blossom-morning-matin-a-la-fenetre",
+"title": "Matin à la fenêtre",
+"shoot": "Léa 01 — Pink Blossom Morning",
+"shootSlug": "lea-01-pink-blossom-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit près d'une fenêtre baignée de lumière du matin, une main levée, dans sa tenue rose et blanche.",
+"aff": "",
+"date": "2026-12-04T22:06:30.000Z",
+"w": 556,
+"h": 696,
+"priv": "lea-01-pink-blossom-morning-collection-privee"
+},
+{
 "slug": "lea-01-desert-queen-eclaboussures-a-loasis",
 "img": "lea-01-desert-queen-eclaboussures-a-loasis",
 "title": "Éclaboussures à l'oasis",
@@ -11371,6 +11451,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-pink-blossom-morning",
+"name": "Léa 01 — Pink Blossom Morning",
+"photos": [
+"lea-01-pink-blossom-morning-sourire-sur-les-paves",
+"lea-01-pink-blossom-morning-terrasse-de-cafe",
+"lea-01-pink-blossom-morning-rire-au-marche",
+"lea-01-pink-blossom-morning-bras-leves-contre-la-pierre",
+"lea-01-pink-blossom-morning-matin-a-la-fenetre"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-04T22:06:30.000Z",
+"count": 5,
+"cover": "lea-01-pink-blossom-morning-sourire-sur-les-paves"
+},
+{
 "slug": "lea-01-desert-queen",
 "name": "Léa 01 — Desert Queen",
 "photos": [
@@ -12916,7 +13013,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 405
+"count": 410
 },
 {
 "name": "Vénus",
@@ -13104,6 +13201,10 @@
 {
 "slug": "lea-01-desert-queen-collection-privee",
 "name": "Léa 01 — Desert Queen · Collection privée"
+},
+{
+"slug": "lea-01-pink-blossom-morning-collection-privee",
+"name": "Léa 01 — Pink Blossom Morning · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
