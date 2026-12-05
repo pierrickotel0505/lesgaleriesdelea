@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-bohemian-flower-portrait-aux-bougainvilliers",
+"img": "lea-01-bohemian-flower-portrait-aux-bougainvilliers",
+"title": "Portrait aux bougainvilliers",
+"shoot": "Léa 01 — Bohemian Flower",
+"shootSlug": "lea-01-bohemian-flower",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, longues boucles rousses, pose de face dans un kimono fleuri turquoise devant un mur de bougainvilliers roses.",
+"aff": "",
+"date": "2026-12-05T16:18:00.000Z",
+"w": 543,
+"h": 724,
+"priv": "lea-01-bohemian-flower-collection-privee"
+},
+{
+"slug": "lea-01-bohemian-flower-seuil-de-la-vieille-porte",
+"img": "lea-01-bohemian-flower-seuil-de-la-vieille-porte",
+"title": "Seuil de la vieille porte",
+"shoot": "Léa 01 — Bohemian Flower",
+"shootSlug": "lea-01-bohemian-flower",
+"models": [
+"Léa 01"
+],
+"desc": "Debout pieds nus dans l'encadrement d'une porte en bois patiné, Léa porte un kimono court à fleurs noué à la taille.",
+"aff": "",
+"date": "2026-12-05T16:18:00.000Z",
+"w": 543,
+"h": 724,
+"priv": "lea-01-bohemian-flower-collection-privee"
+},
+{
+"slug": "lea-01-bohemian-flower-balcon-sur-les-collines",
+"img": "lea-01-bohemian-flower-balcon-sur-les-collines",
+"title": "Balcon sur les collines",
+"shoot": "Léa 01 — Bohemian Flower",
+"shootSlug": "lea-01-bohemian-flower",
+"models": [
+"Léa 01"
+],
+"desc": "De dos sur un balcon de pierre, le kimono glissé sur l'épaule, Léa regarde par-dessus son épaule face aux collines méditerranéennes.",
+"aff": "",
+"date": "2026-12-05T16:18:00.000Z",
+"w": 512,
+"h": 768,
+"priv": "lea-01-bohemian-flower-collection-privee"
+},
+{
+"slug": "lea-01-bohemian-flower-sur-les-marches-en-terre-cuite",
+"img": "lea-01-bohemian-flower-sur-les-marches-en-terre-cuite",
+"title": "Sur les marches en terre cuite",
+"shoot": "Léa 01 — Bohemian Flower",
+"shootSlug": "lea-01-bohemian-flower",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur des marches en terre cuite, Léa appuie sa tête sur sa main, kimono fleuri ouvert et lumière dorée de fin d'après-midi.",
+"aff": "",
+"date": "2026-12-05T16:18:00.000Z",
+"w": 512,
+"h": 768,
+"priv": "lea-01-bohemian-flower-collection-privee"
+},
+{
+"slug": "lea-01-bohemian-flower-fauteuil-en-rotin",
+"img": "lea-01-bohemian-flower-fauteuil-en-rotin",
+"title": "Fauteuil en rotin",
+"shoot": "Léa 01 — Bohemian Flower",
+"shootSlug": "lea-01-bohemian-flower",
+"models": [
+"Léa 01"
+],
+"desc": "Installée dans un fauteuil en rotin sous les bougainvilliers, Léa pose le coude sur son genou dans son kimono bohème turquoise.",
+"aff": "",
+"date": "2026-12-05T16:18:00.000Z",
+"w": 512,
+"h": 768,
+"priv": "lea-01-bohemian-flower-collection-privee"
+},
+{
 "slug": "lea-01-pink-blossom-morning-sourire-sur-les-paves",
 "img": "lea-01-pink-blossom-morning-sourire-sur-les-paves",
 "title": "Sourire sur les pavés",
@@ -11451,6 +11531,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-bohemian-flower",
+"name": "Léa 01 — Bohemian Flower",
+"photos": [
+"lea-01-bohemian-flower-portrait-aux-bougainvilliers",
+"lea-01-bohemian-flower-seuil-de-la-vieille-porte",
+"lea-01-bohemian-flower-balcon-sur-les-collines",
+"lea-01-bohemian-flower-sur-les-marches-en-terre-cuite",
+"lea-01-bohemian-flower-fauteuil-en-rotin"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-05T16:18:00.000Z",
+"count": 5,
+"cover": "lea-01-bohemian-flower-portrait-aux-bougainvilliers"
+},
+{
 "slug": "lea-01-pink-blossom-morning",
 "name": "Léa 01 — Pink Blossom Morning",
 "photos": [
@@ -13013,7 +13110,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 410
+"count": 415
 },
 {
 "name": "Vénus",
@@ -13205,6 +13302,10 @@
 {
 "slug": "lea-01-pink-blossom-morning-collection-privee",
 "name": "Léa 01 — Pink Blossom Morning · Collection privée"
+},
+{
+"slug": "lea-01-bohemian-flower-collection-privee",
+"name": "Léa 01 — Bohemian Flower · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
