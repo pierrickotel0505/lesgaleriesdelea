@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-white-dress-face-au-miroir-dore",
+"img": "lea-01-white-dress-face-au-miroir-dore",
+"title": "Face au miroir doré",
+"shoot": "Léa 01 — White Dress",
+"shootSlug": "lea-01-white-dress",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, longues boucles rousses, debout dans une robe blanche à décolleté plongeant et jupe volantée, au cœur d'une cabine d'essayage aux reflets dorés.",
+"aff": "",
+"date": "2026-12-06T10:44:24.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-white-dress-collection-privee"
+},
+{
+"slug": "lea-01-white-dress-penchee-vers-lobjectif",
+"img": "lea-01-white-dress-penchee-vers-lobjectif",
+"title": "Penchée vers l'objectif",
+"shoot": "Léa 01 — White Dress",
+"shootSlug": "lea-01-white-dress",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se penche vers l'objectif, mains posées devant elle, robe blanche fluide et taches de rousseur en pleine lumière.",
+"aff": "",
+"date": "2026-12-06T10:44:24.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-white-dress-collection-privee"
+},
+{
+"slug": "lea-01-white-dress-regard-par-dessus-lepaule",
+"img": "lea-01-white-dress-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — White Dress",
+"shootSlug": "lea-01-white-dress",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa jette un regard par-dessus l'épaule, jupe volantée et dos nu, devant les miroirs de la cabine.",
+"aff": "",
+"date": "2026-12-06T10:44:24.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-white-dress-collection-privee"
+},
+{
+"slug": "lea-01-white-dress-abandon-sur-les-coussins",
+"img": "lea-01-white-dress-abandon-sur-les-coussins",
+"title": "Abandon sur les coussins",
+"shoot": "Léa 01 — White Dress",
+"shootSlug": "lea-01-white-dress",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur un lit aux coussins clairs, Léa appuie sa tête sur sa main, robe blanche et boucles rousses en cascade.",
+"aff": "",
+"date": "2026-12-06T10:44:24.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-white-dress-collection-privee"
+},
+{
+"slug": "lea-01-white-dress-assise-sur-le-lit",
+"img": "lea-01-white-dress-assise-sur-le-lit",
+"title": "Assise sur le lit",
+"shoot": "Léa 01 — White Dress",
+"shootSlug": "lea-01-white-dress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un lit en lin, genou relevé et main dans les cheveux, Léa pose dans une chambre aux lampes dorées.",
+"aff": "",
+"date": "2026-12-06T10:44:24.000Z",
+"w": 595,
+"h": 652,
+"priv": "lea-01-white-dress-collection-privee"
+},
+{
 "slug": "lea-01-bohemian-flower-portrait-aux-bougainvilliers",
 "img": "lea-01-bohemian-flower-portrait-aux-bougainvilliers",
 "title": "Portrait aux bougainvilliers",
@@ -11531,6 +11611,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-white-dress",
+"name": "Léa 01 — White Dress",
+"photos": [
+"lea-01-white-dress-face-au-miroir-dore",
+"lea-01-white-dress-penchee-vers-lobjectif",
+"lea-01-white-dress-regard-par-dessus-lepaule",
+"lea-01-white-dress-abandon-sur-les-coussins",
+"lea-01-white-dress-assise-sur-le-lit"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-06T10:44:24.000Z",
+"count": 5,
+"cover": "lea-01-white-dress-face-au-miroir-dore"
+},
+{
 "slug": "lea-01-bohemian-flower",
 "name": "Léa 01 — Bohemian Flower",
 "photos": [
@@ -13110,7 +13207,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 415
+"count": 420
 },
 {
 "name": "Vénus",
@@ -13306,6 +13403,10 @@
 {
 "slug": "lea-01-bohemian-flower-collection-privee",
 "name": "Léa 01 — Bohemian Flower · Collection privée"
+},
+{
+"slug": "lea-01-white-dress-collection-privee",
+"name": "Léa 01 — White Dress · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
