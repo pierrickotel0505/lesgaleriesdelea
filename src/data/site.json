@@ -1,6 +1,150 @@
 {
 "photos": [
 {
+"slug": "lea-01-reveillon-au-chalet-eclat-de-rire-du-reveillon",
+"img": "lea-01-reveillon-au-chalet-eclat-de-rire-du-reveillon",
+"title": "Éclat de rire du réveillon",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa éclate de rire en tailleur pailleté argent devant la cheminée, la main dans la poche, sous les lumières du sapin.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
+"slug": "lea-01-reveillon-au-chalet-accoudee-a-la-cheminee",
+"img": "lea-01-reveillon-au-chalet-accoudee-a-la-cheminee",
+"title": "Accoudée à la cheminée",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée au manteau de pierre, Léa tourne le regard vers la fenêtre enneigée, ses sequins argent éclairés par le feu.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
+"slug": "lea-01-reveillon-au-chalet-silhouette-devant-le-feu",
+"img": "lea-01-reveillon-au-chalet-silhouette-devant-le-feu",
+"title": "Silhouette devant le feu",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient face à l'objectif devant le feu de bois, la main dans les boucles rousses, le tailleur pailleté scintillant.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
+"slug": "lea-01-reveillon-au-chalet-regard-vers-la-neige",
+"img": "lea-01-reveillon-au-chalet-regard-vers-la-neige",
+"title": "Regard vers la neige",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "De dos face à la grande baie vitrée, Léa jette un regard par-dessus l'épaule vers les sapins enneigés.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
+"slug": "lea-01-reveillon-au-chalet-assise-pres-du-sapin",
+"img": "lea-01-reveillon-au-chalet-assise-pres-du-sapin",
+"title": "Assise près du sapin",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa est assise sur une peau de mouton au pied du sapin illuminé, en tailleur pailleté argent et escarpins métallisés.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
+"slug": "lea-01-reveillon-au-chalet-sequins-et-champagne",
+"img": "lea-01-reveillon-au-chalet-sequins-et-champagne",
+"title": "Sequins et champagne",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan sur la manche pailletée et la coupe de champagne que Léa tend vers l'objectif, avec le feu en arrière-plan.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
+"slug": "lea-01-reveillon-au-chalet-portrait-au-coin-du-feu",
+"img": "lea-01-reveillon-au-chalet-portrait-au-coin-du-feu",
+"title": "Portrait au coin du feu",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, la joue posée sur la main, taches de rousseur et rouge à lèvres rouge éclairés par la cheminée.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
+"slug": "lea-01-reveillon-au-chalet-une-coupe-pour-le-nouvel-an",
+"img": "lea-01-reveillon-au-chalet-une-coupe-pour-le-nouvel-an",
+"title": "Une coupe pour le Nouvel An",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Souriante, Léa lève une coupe de champagne en tailleur pailleté argent, entre le sapin et le feu de bois.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
+"slug": "lea-01-reveillon-au-chalet-pose-devant-la-cheminee",
+"img": "lea-01-reveillon-au-chalet-pose-devant-la-cheminee",
+"title": "Pose devant la cheminée",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Plan large de Léa debout devant la cheminée en pierre, la main dans la poche de son pantalon large à sequins.",
+"aff": "",
+"date": "2026-12-06T22:37:43.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
 "slug": "lea-01-reveillon-au-chalet-entree-au-coin-du-feu",
 "img": "lea-01-reveillon-au-chalet-entree-au-coin-du-feu",
 "title": "Entrée au coin du feu",
@@ -12414,13 +12558,22 @@
 "slug": "lea-01-reveillon-au-chalet",
 "name": "Léa 01 — Réveillon au chalet",
 "photos": [
+"lea-01-reveillon-au-chalet-eclat-de-rire-du-reveillon",
+"lea-01-reveillon-au-chalet-accoudee-a-la-cheminee",
+"lea-01-reveillon-au-chalet-silhouette-devant-le-feu",
+"lea-01-reveillon-au-chalet-regard-vers-la-neige",
+"lea-01-reveillon-au-chalet-assise-pres-du-sapin",
+"lea-01-reveillon-au-chalet-sequins-et-champagne",
+"lea-01-reveillon-au-chalet-portrait-au-coin-du-feu",
+"lea-01-reveillon-au-chalet-une-coupe-pour-le-nouvel-an",
+"lea-01-reveillon-au-chalet-pose-devant-la-cheminee",
 "lea-01-reveillon-au-chalet-entree-au-coin-du-feu"
 ],
 "models": [
 "Léa 01"
 ],
-"date": "2026-12-06T22:33:24.000Z",
-"count": 1,
+"date": "2026-12-06T22:37:43.000Z",
+"count": 10,
 "cover": "lea-01-reveillon-au-chalet-entree-au-coin-du-feu"
 },
 {
@@ -14093,7 +14246,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 458
+"count": 467
 },
 {
 "name": "Vénus",
