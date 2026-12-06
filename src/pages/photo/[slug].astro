@@ -52,7 +52,19 @@ const jsonld = {
           {p.models.map((m) => <a href={`/modeles/${modelSlug(m)}/`}>{m}</a>)}
           <a href={`/shootings/${shoot.slug}/`}>{shoot.name}</a>
         </div>
-        {p.aff && (
+        {p.shop && p.shop.length > 0 && (
+          <div class="shop">
+            <h2 class="serif">Shopper le look</h2>
+            {p.shop.map((it) => (
+              <div class="shop-row">
+                <div><div class="shop-name">{it.name}</div><div class="shop-sub">Pièces similaires sur {affLabel(it.url)}</div></div>
+                <a class="btn btn-accent" href={it.url} target="_blank" rel="sponsored noopener">Voir</a>
+              </div>
+            ))}
+            <p class="small">Liens affiliés&nbsp;: une commission peut nous être versée, sans surcoût pour vous.</p>
+          </div>
+        )}
+        {p.aff && !(p.shop && p.shop.length) && (
           <div class="shop">
             <h2 class="serif">Shopper la tenue</h2>
             <div class="shop-row">

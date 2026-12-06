@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PhotoCard from '../../components/PhotoCard.astro';
-import { shoots, photoBySlug, full, modelSlug, privateAlbums } from '../../lib/data.js';
+import { shoots, photoBySlug, full, modelSlug, privateAlbums, affLabel } from '../../lib/data.js';
 export function getStaticPaths() { return shoots.map((s) => ({ params: { slug: s.slug }, props: { s } })); }
 const { s } = Astro.props;
 const list = s.photos.map((x) => photoBySlug[x]);
@@ -9,6 +9,7 @@ const cover = photoBySlug[s.cover];
 const privSlugs = [...new Set(list.map((p) => p.priv).filter(Boolean))];
 const privs = privateAlbums.filter((a) => privSlugs.includes(a.slug));
 const shop = list.filter((p) => p.aff).length;
+const lookItems = [...new Map(list.flatMap((p) => p.shop || []).map((it) => [it.url, it])).values()];
 const who = s.models.length ? s.models.join(' et ') : 'nos modèles';
 ---
 <Base title={`${s.name} — shooting`} description={`Shooting « ${s.name} » avec ${who} : ${s.count} photos éditoriales de mode${shop ? ', tenues à shopper' : ''}.`} image={full(cover)}>
@@ -20,8 +21,24 @@ const who = s.models.length ? s.models.join(' et ') : 'nos modèles';
       {s.models.length > 0 && <p class="lead">Avec {s.models.map((m, i) => <>{i > 0 && ' et '}<a href={`/modeles/${modelSlug(m)}/`} style="border-bottom: 1px solid currentColor">{m}</a></>)}.</p>}
       {privs.map((a) => <p style="margin: 6px 0 0"><a class="btn btn-dark" href={`/galeries-privees/${a.slug}/`}>Série complète en galerie privée : {a.name}</a></p>)}
     </header>
+    {lookItems.length > 0 && (
+      <section class="look" aria-label="Shopper le look">
+        <h2 class="serif">Shopper le look</h2>
+        <ul>
+          {lookItems.map((it) => <li><span>{it.name}</span><a class="btn btn-accent" href={it.url} target="_blank" rel="sponsored noopener">Voir sur {affLabel(it.url)}</a></li>)}
+        </ul>
+        <p class="small">Liens affiliés&nbsp;: une commission peut nous être versée, sans surcoût pour vous.</p>
+      </section>
+    )}
     <div class="grid" style="padding-bottom: 80px">
       {list.map((p, i) => <PhotoCard p={p} eager={i < 8} />)}
     </div>
   </div>
 </Base>
+<style>
+  .look { margin: 0 0 40px; padding: 22px; border-radius: 6px; background: #fff; border: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; max-width: 760px; }
+  .look h2 { margin: 0; font-size: 24px; }
+  .look ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+  .look li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--ground-2); font-weight: 600; }
+  .look .small { margin: 0; font-size: 12px; color: var(--muted); }
+</style>
