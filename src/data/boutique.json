@@ -1,5 +1,31 @@
 [
   {
+    "slug": "collection-complete",
+    "name": "La collection complète",
+    "kicker": "Offre groupée",
+    "tagline": "Les 9 packs de séries des Galeries de Léa réunis, à moins de la moitié du prix",
+    "price": "29 €",
+    "oldPrice": "65 €",
+    "url": "https://payhip.com/b/yxAdM",
+    "cover": "",
+    "image": "/img/pin/collection-complete.jpg",
+    "imageW": 1080,
+    "imageH": 1260,
+    "shootSlug": "",
+    "format": "9 packs · accès à vie",
+    "cta": "Acheter la collection ↗",
+    "intro": "Tous les packs de séries en un seul achat : Ibiza, Atelier du sculpteur, Pink Trail, White Dress, Bohemian Flower, Pink Blossom Morning, Desert Queen, Blue Sunday Morning et Country Road. Plage, ville, montagne, désert ou intérieur : une méthode et des prompts prêts à l'emploi pour chaque ambiance.",
+    "includes": [
+      "9 guides PDF, un par série",
+      "10 prompts par série, avec fiches personnage, tenue, décor et lumière",
+      "Planches 4 poses, variantes et prompts vidéo",
+      "Kits de publication Pinterest et Instagram",
+      "Accès à vie à votre espace client Payhip",
+      "65 € si achetés séparément"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
+  },
+  {
     "slug": "luxe-shores",
     "name": "LUXE SHORES",
     "tagline": "50 prompts swimwear éditoriaux de luxe pour un même mannequin",
