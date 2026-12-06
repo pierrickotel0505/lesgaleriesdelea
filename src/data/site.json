@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "venus-atelier-du-sculpteur-accoudee-au-buste",
+"img": "venus-atelier-du-sculpteur-accoudee-au-buste",
+"title": "Accoudée au buste",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus en robe noire à volants brodée d'or, accoudée à un buste de marbre devant les esquisses de l'atelier.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-abandon-sur-le-marbre",
+"img": "venus-atelier-du-sculpteur-abandon-sur-le-marbre",
+"title": "Abandon sur le marbre",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus allongée sur un banc de pierre drapé de lin, la robe noire déployée parmi les sculptures.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-dos-nu-face-au-chevalet",
+"img": "venus-atelier-du-sculpteur-dos-nu-face-au-chevalet",
+"title": "Dos nu face au chevalet",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus de dos, robe noire dos nu brodée d'or, devant un chevalet et une statue baignés de lumière.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 543,
+"h": 724,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-la-main-sur-la-hanche",
+"img": "venus-atelier-du-sculpteur-la-main-sur-la-hanche",
+"title": "La main sur la hanche",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus debout au centre de l'atelier, main sur la hanche, robe fendue aux volants cascadant jusqu'au sol.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 600,
+"h": 656,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-le-fauteuil-du-maitre",
+"img": "venus-atelier-du-sculpteur-le-fauteuil-du-maitre",
+"title": "Le fauteuil du maître",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus assise dans un fauteuil baroque, jambes croisées, les volants noirs répandus sur le sol de l'atelier.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 599,
+"h": 656,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-regard-dambre",
+"img": "venus-atelier-du-sculpteur-regard-dambre",
+"title": "Regard d'ambre",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Portrait serré de Vénus, longues boucles brunes et créoles dorées, dans la lumière chaude de l'atelier.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-parmi-les-geants-de-pierre",
+"img": "venus-atelier-du-sculpteur-parmi-les-geants-de-pierre",
+"title": "Parmi les géants de pierre",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vue plongeante sur Vénus, mains aux hanches, entourée de têtes de statues colossales.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-sous-les-arcades",
+"img": "venus-atelier-du-sculpteur-sous-les-arcades",
+"title": "Sous les arcades",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus bras levés sur un piédestal, robe fendue, encadrée par les colonnes et les statues d'une galerie de marbre.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-corolle-noire",
+"img": "venus-atelier-du-sculpteur-corolle-noire",
+"title": "Corolle noire",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus assise au cœur de sa robe étalée en corolle, vue d'en haut sur le dallage de marbre.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-la-marche-des-statues",
+"img": "venus-atelier-du-sculpteur-la-marche-des-statues",
+"title": "La marche des statues",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus avance dans une galerie aux candélabres, la robe fendue ondulant entre les statues.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-lescalier-de-marbre",
+"img": "venus-atelier-du-sculpteur-lescalier-de-marbre",
+"title": "L'escalier de marbre",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus posée au pied d'un escalier de marbre sculpté, main sur la hanche, la traîne de volants sur les marches.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
+"slug": "venus-atelier-du-sculpteur-repos-sur-la-balustrade",
+"img": "venus-atelier-du-sculpteur-repos-sur-la-balustrade",
+"title": "Repos sur la balustrade",
+"shoot": "Vénus — Atelier du sculpteur",
+"shootSlug": "venus-atelier-du-sculpteur",
+"models": [
+"Vénus"
+],
+"desc": "Vénus accoudée à une balustrade sculptée, regard doux, la broderie dorée de sa robe dans la lumière.",
+"aff": "",
+"date": "2026-12-06T17:31:50.000Z",
+"w": 627,
+"h": 627,
+"priv": "venus-atelier-du-sculpteur-collection-privee"
+},
+{
 "slug": "lea-01-pink-trail-portrait-au-gilet-rose",
 "img": "lea-01-pink-trail-portrait-au-gilet-rose",
 "title": "Portrait au gilet rose",
@@ -12203,6 +12395,30 @@
 ],
 "shoots": [
 {
+"slug": "venus-atelier-du-sculpteur",
+"name": "Vénus — Atelier du sculpteur",
+"photos": [
+"venus-atelier-du-sculpteur-accoudee-au-buste",
+"venus-atelier-du-sculpteur-abandon-sur-le-marbre",
+"venus-atelier-du-sculpteur-dos-nu-face-au-chevalet",
+"venus-atelier-du-sculpteur-la-main-sur-la-hanche",
+"venus-atelier-du-sculpteur-le-fauteuil-du-maitre",
+"venus-atelier-du-sculpteur-regard-dambre",
+"venus-atelier-du-sculpteur-parmi-les-geants-de-pierre",
+"venus-atelier-du-sculpteur-sous-les-arcades",
+"venus-atelier-du-sculpteur-corolle-noire",
+"venus-atelier-du-sculpteur-la-marche-des-statues",
+"venus-atelier-du-sculpteur-lescalier-de-marbre",
+"venus-atelier-du-sculpteur-repos-sur-la-balustrade"
+],
+"models": [
+"Vénus"
+],
+"date": "2026-12-06T17:31:50.000Z",
+"count": 12,
+"cover": "venus-atelier-du-sculpteur-accoudee-au-buste"
+},
+{
 "slug": "lea-01-pink-trail",
 "name": "Léa 01 — Pink Trail",
 "photos": [
@@ -13853,7 +14069,7 @@
 {
 "name": "Vénus",
 "slug": "venus",
-"count": 201
+"count": 213
 },
 {
 "name": "Nova Vex",
@@ -14052,6 +14268,10 @@
 {
 "slug": "lea-01-pink-trail-collection-privee",
 "name": "Léa 01 — Pink Trail · Collection privée"
+},
+{
+"slug": "venus-atelier-du-sculpteur-collection-privee",
+"name": "Vénus — Atelier du sculpteur · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
