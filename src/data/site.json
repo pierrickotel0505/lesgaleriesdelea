@@ -1,6 +1,598 @@
 {
 "photos": [
 {
+"slug": "lea-01-pink-trail-portrait-au-gilet-rose",
+"img": "lea-01-pink-trail-portrait-au-gilet-rose",
+"title": "Portrait au gilet rose",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan de Léa, boucles rousses au vent, lunettes miroir roses, brassière blanche nouée et gilet de trail rose face aux montagnes.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 723,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-face-a-la-vallee",
+"img": "lea-01-pink-trail-face-a-la-vallee",
+"title": "Face à la vallée",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur un rocher, Léa domine la vallée en pantalon cargo kaki, chemise blanche glissée sur les épaules et brassière blanche.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 723,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-pause-sur-les-rochers",
+"img": "lea-01-pink-trail-pause-sur-les-rochers",
+"title": "Pause sur les rochers",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les rochers du sentier, Léa en cargo kaki et chemise blanche ouverte savoure une pause face au panorama.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 722,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-regard-sur-les-cretes",
+"img": "lea-01-pink-trail-regard-sur-les-cretes",
+"title": "Regard sur les crêtes",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, gilet rose sur les épaules, Léa tourne la tête vers les crêtes boisées en plein soleil.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 722,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-croix-et-maille-rose",
+"img": "lea-01-pink-trail-croix-et-maille-rose",
+"title": "Croix et maille rose",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa en haut rose à manches longues, gilet d'hydratation en maille et fine croix dorée au cou.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 722,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-sous-les-falaises",
+"img": "lea-01-pink-trail-sous-les-falaises",
+"title": "Sous les falaises",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Mains dans les poches de son cargo kaki, Léa avance sur le sentier caillouteux au pied des falaises calcaires.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 722,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-baton-de-marche",
+"img": "lea-01-pink-trail-baton-de-marche",
+"title": "Bâton de marche",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied posé sur la roche, bâton de marche en main et sac au dos, Léa marque l'arrêt sous un ciel bleu.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 723,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-main-dans-les-boucles",
+"img": "lea-01-pink-trail-main-dans-les-boucles",
+"title": "Main dans les boucles",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie au bord du chemin, Léa passe une main dans ses boucles rousses, manches roses et cargo kaki.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 723,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-sentier-en-short-blanc",
+"img": "lea-01-pink-trail-sentier-en-short-blanc",
+"title": "Sentier en short blanc",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Debout au milieu des buissons, Léa en haut rose, gilet de trail et short blanc, baskets roses aux pieds.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 541,
+"h": 720,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-batons-roses",
+"img": "lea-01-pink-trail-batons-roses",
+"title": "Bâtons roses",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Bâtons de trail roses en main, Léa avance d'un pas décidé sur le sentier en short blanc et gilet rose.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 541,
+"h": 720,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-lunettes-miroir",
+"img": "lea-01-pink-trail-lunettes-miroir",
+"title": "Lunettes miroir",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan de Léa ajustant ses lunettes miroir roses, la chevelure rousse illuminée par le soleil.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 596,
+"h": 655,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-bras-leves-au-soleil",
+"img": "lea-01-pink-trail-bras-leves-au-soleil",
+"title": "Bras levés au soleil",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Bras relevés derrière la tête, Léa étire sa silhouette en haut rose et gilet d'hydratation face au sentier.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 596,
+"h": 655,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-sac-au-dos",
+"img": "lea-01-pink-trail-sac-au-dos",
+"title": "Sac au dos",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Sac kaki sur l'épaule, Léa regarde au loin devant les falaises, lunettes roses et boucles rousses.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 596,
+"h": 650,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-taches-de-rousseur",
+"img": "lea-01-pink-trail-taches-de-rousseur",
+"title": "Taches de rousseur",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Lunettes relevées dans les cheveux, Léa pose la joue sur son bras et dévoile ses yeux clairs et ses taches de rousseur.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 596,
+"h": 650,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-gilet-dhydratation",
+"img": "lea-01-pink-trail-gilet-dhydratation",
+"title": "Gilet d'hydratation",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa en brassière blanche nouée sous son gilet de trail rose, montagnes floues en arrière-plan.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 597,
+"h": 654,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-brise-de-montagne",
+"img": "lea-01-pink-trail-brise-de-montagne",
+"title": "Brise de montagne",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Le vent soulève les boucles rousses de Léa qui détourne le regard vers la vallée, gilet rose sur les épaules.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 597,
+"h": 654,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-plein-soleil",
+"img": "lea-01-pink-trail-plein-soleil",
+"title": "Plein soleil",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Face à l'objectif, Léa en gilet de trail rose et lunettes miroir s'offre au plein soleil de la garrigue.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 597,
+"h": 632,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-pied-sur-le-rocher",
+"img": "lea-01-pink-trail-pied-sur-le-rocher",
+"title": "Pied sur le rocher",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied sur un rocher du sentier, Léa pose en gilet rose, short blanc et chaussures de trail.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 597,
+"h": 632,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-assise-au-bord-du-chemin",
+"img": "lea-01-pink-trail-assise-au-bord-du-chemin",
+"title": "Assise au bord du chemin",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la roche, montre au poignet, Léa en short blanc et gilet rose fait une pause au bord du chemin.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 597,
+"h": 675,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-portrait-daltitude",
+"img": "lea-01-pink-trail-portrait-daltitude",
+"title": "Portrait d'altitude",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa en brassière blanche et gilet rose, boucles rousses en cascade devant les sommets.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 722,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-en-appui-sur-le-genou",
+"img": "lea-01-pink-trail-en-appui-sur-le-genou",
+"title": "En appui sur le genou",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou en appui, chemise blanche sur les bras et cargo kaki, Léa fixe l'horizon depuis les rochers.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 722,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-reverie-au-sommet",
+"img": "lea-01-pink-trail-reverie-au-sommet",
+"title": "Rêverie au sommet",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Assise, le menton dans la main, Léa rêvasse face à la vallée en chemise blanche et pantalon kaki.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 723,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-profil-sur-fond-de-sommets",
+"img": "lea-01-pink-trail-profil-sur-fond-de-sommets",
+"title": "Profil sur fond de sommets",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts, gilet rose au dos, Léa tourne la tête vers l'objectif devant les sommets boisés.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 542,
+"h": 723,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-montee-en-rose",
+"img": "lea-01-pink-trail-montee-en-rose",
+"title": "Montée en rose",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Léa gravit le sentier caillouteux en haut rose, gilet d'hydratation et short blanc, falaises au loin.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 541,
+"h": 722,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-bras-au-ciel",
+"img": "lea-01-pink-trail-bras-au-ciel",
+"title": "Bras au ciel",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Bras levés sous le ciel bleu, Léa célèbre le sommet en haut rose, gilet de trail et short blanc.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 540,
+"h": 724,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-course-en-sous-bois",
+"img": "lea-01-pink-trail-course-en-sous-bois",
+"title": "Course en sous-bois",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Léa dévale un sentier forestier en courant, gilet de trail rose, short blanc et baskets roses.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-appui-sur-la-pierre",
+"img": "lea-01-pink-trail-appui-sur-la-pierre",
+"title": "Appui sur la pierre",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied sur une grosse pierre, Léa pose en gilet rose ouvert et short blanc face aux montagnes.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-face-aux-cimes-enneigees",
+"img": "lea-01-pink-trail-face-aux-cimes-enneigees",
+"title": "Face aux cimes enneigées",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Jambe fléchie sur un rocher, Léa domine le sentier devant les cimes enneigées, gilet de trail rose.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-fente-sur-le-sentier",
+"img": "lea-01-pink-trail-fente-sur-le-sentier",
+"title": "Fente sur le sentier",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "En fente sur le sentier de crête, Léa en haut rose et gilet de trail s'étire avant la course.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-trail-en-bleu-nuit",
+"img": "lea-01-pink-trail-trail-en-bleu-nuit",
+"title": "Trail en bleu nuit",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "En débardeur bleu nuit et short noir, gilet rose sur le dos, Léa court sur le sentier de montagne.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-foulee-en-descente",
+"img": "lea-01-pink-trail-foulee-en-descente",
+"title": "Foulée en descente",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Léa enchaîne les foulées dans la descente boisée, débardeur bleu nuit et gilet de trail rose.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-cadence-en-foret",
+"img": "lea-01-pink-trail-cadence-en-foret",
+"title": "Cadence en forêt",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Regard concentré, Léa garde la cadence sur un sentier ombragé en tenue de trail bleu nuit.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-pause-en-bleu-nuit",
+"img": "lea-01-pink-trail-pause-en-bleu-nuit",
+"title": "Pause en bleu nuit",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Debout au milieu des rochers, Léa reprend son souffle en débardeur bleu nuit et short de course noir.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-main-sur-le-rocher",
+"img": "lea-01-pink-trail-main-sur-le-rocher",
+"title": "Main sur le rocher",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Une main posée sur un rocher, Léa s'élance dans la pente en tenue de trail bleu nuit.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-sur-la-ligne-de-crete",
+"img": "lea-01-pink-trail-sur-la-ligne-de-crete",
+"title": "Sur la ligne de crête",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Léa progresse sur la ligne de crête, débardeur bleu nuit, lunettes roses et forêt de sapins en contrebas.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-main-sur-la-hanche",
+"img": "lea-01-pink-trail-main-sur-la-hanche",
+"title": "Main sur la hanche",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Main sur la hanche, Léa pose sur le sentier de montagne en débardeur bleu nuit et gilet rose.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
+"slug": "lea-01-pink-trail-course-vers-les-sommets",
+"img": "lea-01-pink-trail-course-vers-les-sommets",
+"title": "Course vers les sommets",
+"shoot": "Léa 01 — Pink Trail",
+"shootSlug": "lea-01-pink-trail",
+"models": [
+"Léa 01"
+],
+"desc": "Léa court vers les sommets enneigés, débardeur bleu nuit, short noir et lunettes miroir roses.",
+"aff": "",
+"date": "2026-12-06T16:43:03.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-trail-collection-privee"
+},
+{
 "slug": "lea-01-white-dress-face-au-miroir-dore",
 "img": "lea-01-white-dress-face-au-miroir-dore",
 "title": "Face au miroir doré",
@@ -11611,6 +12203,55 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-pink-trail",
+"name": "Léa 01 — Pink Trail",
+"photos": [
+"lea-01-pink-trail-portrait-au-gilet-rose",
+"lea-01-pink-trail-face-a-la-vallee",
+"lea-01-pink-trail-pause-sur-les-rochers",
+"lea-01-pink-trail-regard-sur-les-cretes",
+"lea-01-pink-trail-croix-et-maille-rose",
+"lea-01-pink-trail-sous-les-falaises",
+"lea-01-pink-trail-baton-de-marche",
+"lea-01-pink-trail-main-dans-les-boucles",
+"lea-01-pink-trail-sentier-en-short-blanc",
+"lea-01-pink-trail-batons-roses",
+"lea-01-pink-trail-lunettes-miroir",
+"lea-01-pink-trail-bras-leves-au-soleil",
+"lea-01-pink-trail-sac-au-dos",
+"lea-01-pink-trail-taches-de-rousseur",
+"lea-01-pink-trail-gilet-dhydratation",
+"lea-01-pink-trail-brise-de-montagne",
+"lea-01-pink-trail-plein-soleil",
+"lea-01-pink-trail-pied-sur-le-rocher",
+"lea-01-pink-trail-assise-au-bord-du-chemin",
+"lea-01-pink-trail-portrait-daltitude",
+"lea-01-pink-trail-en-appui-sur-le-genou",
+"lea-01-pink-trail-reverie-au-sommet",
+"lea-01-pink-trail-profil-sur-fond-de-sommets",
+"lea-01-pink-trail-montee-en-rose",
+"lea-01-pink-trail-bras-au-ciel",
+"lea-01-pink-trail-course-en-sous-bois",
+"lea-01-pink-trail-appui-sur-la-pierre",
+"lea-01-pink-trail-face-aux-cimes-enneigees",
+"lea-01-pink-trail-fente-sur-le-sentier",
+"lea-01-pink-trail-trail-en-bleu-nuit",
+"lea-01-pink-trail-foulee-en-descente",
+"lea-01-pink-trail-cadence-en-foret",
+"lea-01-pink-trail-pause-en-bleu-nuit",
+"lea-01-pink-trail-main-sur-le-rocher",
+"lea-01-pink-trail-sur-la-ligne-de-crete",
+"lea-01-pink-trail-main-sur-la-hanche",
+"lea-01-pink-trail-course-vers-les-sommets"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-06T16:43:03.000Z",
+"count": 37,
+"cover": "lea-01-pink-trail-portrait-au-gilet-rose"
+},
+{
 "slug": "lea-01-white-dress",
 "name": "Léa 01 — White Dress",
 "photos": [
@@ -13207,7 +13848,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 420
+"count": 457
 },
 {
 "name": "Vénus",
@@ -13407,6 +14048,10 @@
 {
 "slug": "lea-01-white-dress-collection-privee",
 "name": "Léa 01 — White Dress · Collection privée"
+},
+{
+"slug": "lea-01-pink-trail-collection-privee",
+"name": "Léa 01 — Pink Trail · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
