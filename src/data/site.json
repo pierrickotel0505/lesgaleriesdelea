@@ -1,6 +1,22 @@
 {
 "photos": [
 {
+"slug": "lea-01-reveillon-au-chalet-entree-au-coin-du-feu",
+"img": "lea-01-reveillon-au-chalet-entree-au-coin-du-feu",
+"title": "Entrée au coin du feu",
+"shoot": "Léa 01 — Réveillon au chalet",
+"shootSlug": "lea-01-reveillon-au-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance vers l'objectif en tailleur pailleté argent, entre le sapin illuminé et la cheminée en pierre d'un chalet enneigé.",
+"aff": "",
+"date": "2026-12-06T22:33:24.000Z",
+"w": 1080,
+"h": 1350,
+"priv": ""
+},
+{
 "slug": "venus-atelier-du-sculpteur-accoudee-au-buste",
 "img": "venus-atelier-du-sculpteur-accoudee-au-buste",
 "title": "Accoudée au buste",
@@ -12395,6 +12411,19 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-reveillon-au-chalet",
+"name": "Léa 01 — Réveillon au chalet",
+"photos": [
+"lea-01-reveillon-au-chalet-entree-au-coin-du-feu"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-06T22:33:24.000Z",
+"count": 1,
+"cover": "lea-01-reveillon-au-chalet-entree-au-coin-du-feu"
+},
+{
 "slug": "venus-atelier-du-sculpteur",
 "name": "Vénus — Atelier du sculpteur",
 "photos": [
@@ -14064,7 +14093,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 457
+"count": 458
 },
 {
 "name": "Vénus",
