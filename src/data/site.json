@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-paris-camel-winter-camel-et-fourrure",
+"img": "lea-01-paris-camel-winter-camel-et-fourrure",
+"title": "Camel et fourrure",
+"shoot": "Léa 01 — Paris Camel Winter",
+"shootSlug": "lea-01-paris-camel-winter",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose de face sur un trottoir parisien enneigé, en manteau camel ceinturé à col de fourrure, cache-oreilles et collants noirs.",
+"aff": "",
+"date": "2026-12-07T10:17:26.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-paris-camel-winter-collection-privee"
+},
+{
+"slug": "lea-01-paris-camel-winter-cache-oreilles",
+"img": "lea-01-paris-camel-winter-cache-oreilles",
+"title": "Cache-oreilles",
+"shoot": "Léa 01 — Paris Camel Winter",
+"shootSlug": "lea-01-paris-camel-winter",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, mains gantées sur ses cache-oreilles en fourrure, regard doux sous les lumières d'hiver.",
+"aff": "",
+"date": "2026-12-07T10:17:26.000Z",
+"w": 597,
+"h": 697,
+"priv": "lea-01-paris-camel-winter-collection-privee"
+},
+{
+"slug": "lea-01-paris-camel-winter-pas-dans-la-neige",
+"img": "lea-01-paris-camel-winter-pas-dans-la-neige",
+"title": "Pas dans la neige",
+"shoot": "Léa 01 — Paris Camel Winter",
+"shootSlug": "lea-01-paris-camel-winter",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse une cour enneigée d'un grand pas, manteau camel ouvert sur ses jambes en collants noirs et escarpins.",
+"aff": "",
+"date": "2026-12-07T10:17:26.000Z",
+"w": 597,
+"h": 625,
+"priv": "lea-01-paris-camel-winter-collection-privee"
+},
+{
+"slug": "lea-01-paris-camel-winter-banc-de-pierre",
+"img": "lea-01-paris-camel-winter-banc-de-pierre",
+"title": "Banc de pierre",
+"shoot": "Léa 01 — Paris Camel Winter",
+"shootSlug": "lea-01-paris-camel-winter",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées sur un banc de pierre enneigé, Léa savoure le calme d'une avenue parisienne en hiver.",
+"aff": "",
+"date": "2026-12-07T10:17:26.000Z",
+"w": 620,
+"h": 628,
+"priv": "lea-01-paris-camel-winter-collection-privee"
+},
+{
+"slug": "lea-01-paris-camel-winter-flocons",
+"img": "lea-01-paris-camel-winter-flocons",
+"title": "Flocons",
+"shoot": "Léa 01 — Paris Camel Winter",
+"shootSlug": "lea-01-paris-camel-winter",
+"models": [
+"Léa 01"
+],
+"desc": "Tête levée vers le ciel, Léa attrape les premiers flocons le long d'une grille en fer forgé.",
+"aff": "",
+"date": "2026-12-07T10:17:26.000Z",
+"w": 620,
+"h": 628,
+"priv": "lea-01-paris-camel-winter-collection-privee"
+},
+{
 "slug": "lea-01-diner-bordeaux-silhouette-devant-les-bougies",
 "img": "lea-01-diner-bordeaux-silhouette-devant-les-bougies",
 "title": "Silhouette devant les bougies",
@@ -14279,6 +14359,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-paris-camel-winter",
+"name": "Léa 01 — Paris Camel Winter",
+"photos": [
+"lea-01-paris-camel-winter-camel-et-fourrure",
+"lea-01-paris-camel-winter-cache-oreilles",
+"lea-01-paris-camel-winter-pas-dans-la-neige",
+"lea-01-paris-camel-winter-banc-de-pierre",
+"lea-01-paris-camel-winter-flocons"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-07T10:17:26.000Z",
+"count": 5,
+"cover": "lea-01-paris-camel-winter-camel-et-fourrure"
+},
+{
 "slug": "lea-01-diner-bordeaux",
 "name": "Léa 01 — Dîner bordeaux",
 "photos": [
@@ -16057,7 +16154,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 518
+"count": 523
 },
 {
 "name": "Vénus",
@@ -16269,6 +16366,10 @@
 {
 "slug": "lea-01-ivory-divine-goddess-collection-privee",
 "name": "Léa 01 — Ivory Divine Goddess · Collection privée"
+},
+{
+"slug": "lea-01-paris-camel-winter-collection-privee",
+"name": "Léa 01 — Paris Camel Winter · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
