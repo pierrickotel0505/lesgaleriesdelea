@@ -1,6 +1,278 @@
 {
 "photos": [
 {
+"slug": "lea-01-denim-taupe-denim-taupe-en-pied",
+"img": "lea-01-denim-taupe-denim-taupe-en-pied",
+"title": "Denim taupe en pied",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose de face sur fond beige, en blouson en suède taupe, col roulé lilas, jean taille haute boutonné et bottes lacées marron.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-face-a-lobjectif",
+"img": "lea-01-denim-taupe-face-a-lobjectif",
+"title": "Face à l'objectif",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient droite face à l'objectif, bras le long du corps, sac en cuir marron porté à l'épaule.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-main-sur-le-sac",
+"img": "lea-01-denim-taupe-main-sur-le-sac",
+"title": "Main sur le sac",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose une main sur son sac besace, une jambe croisée devant l'autre, bottes lacées en avant.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-pas-decide",
+"img": "lea-01-denim-taupe-pas-decide",
+"title": "Pas décidé",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance vers l'objectif d'un pas assuré, boucles rousses en mouvement, blouson en suède ouvert.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-assise-sur-le-cube",
+"img": "lea-01-denim-taupe-assise-sur-le-cube",
+"title": "Assise sur le cube",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa est assise sur un cube de pierre beige, jambes écartées, bottes lacées bien ancrées au sol.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-vue-de-dos",
+"img": "lea-01-denim-taupe-vue-de-dos",
+"title": "Vue de dos",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos, longue chevelure rousse sur le blouson taupe, jean taille haute et bottes montantes.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-regard-vers-le-ciel",
+"img": "lea-01-denim-taupe-regard-vers-le-ciel",
+"title": "Regard vers le ciel",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil lève le regard, le sac glissé dans le dos, silhouette élancée en jean et bottes.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-regard-par-dessus-lepaule",
+"img": "lea-01-denim-taupe-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois-quarts dos se retourne vers l'objectif, le blouson en suède retombant sur la taille haute du jean.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-contre-plongee",
+"img": "lea-01-denim-taupe-contre-plongee",
+"title": "Contre-plongée",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Vue en contre-plongée de Léa, jambes écartées, jean boutonné et bottes lacées au premier plan.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-adossee-au-mur",
+"img": "lea-01-denim-taupe-adossee-au-mur",
+"title": "Adossée au mur",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'adosse au mur beige, mains dans les poches, une botte croisée devant l'autre.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-botte-sur-la-marche",
+"img": "lea-01-denim-taupe-botte-sur-la-marche",
+"title": "Botte sur la marche",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose une botte sur un bloc de pierre, mains sur les hanches, le regard droit vers l'objectif.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-veste-entrouverte",
+"img": "lea-01-denim-taupe-veste-entrouverte",
+"title": "Veste entrouverte",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tient les pans de son blouson en suède pour dévoiler le col roulé lilas et la taille haute boutonnée.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-pensive-sur-la-marche",
+"img": "lea-01-denim-taupe-pensive-sur-la-marche",
+"title": "Pensive sur la marche",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur une marche de pierre, menton dans la main, l'air songeur, bottes lacées croisées.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-en-marche",
+"img": "lea-01-denim-taupe-en-marche",
+"title": "En marche",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse le studio de profil à grandes enjambées, sac à l'épaule et boucles rousses au vent.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-pose-frontale",
+"img": "lea-01-denim-taupe-pose-frontale",
+"title": "Pose frontale",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de face, posture symétrique, col roulé lilas et rangée de boutons du jean bien visibles.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-dos-et-besace",
+"img": "lea-01-denim-taupe-dos-et-besace",
+"title": "Dos et besace",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos, tête tournée vers l'objectif, la besace marron portée en bandoulière sur le blouson.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-taupe-allure-assuree",
+"img": "lea-01-denim-taupe-allure-assuree",
+"title": "Allure assurée",
+"shoot": "Léa 01 — Denim Taupe",
+"shootSlug": "lea-01-denim-taupe",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient face à l'objectif, épaules légèrement inclinées, look automnal taupe, lilas et denim.",
+"aff": "",
+"date": "2026-12-07T15:54:54.000Z",
+"w": 512,
+"h": 768,
+"priv": ""
+},
+{
 "slug": "lea-01-paris-camel-winter-camel-et-fourrure",
 "img": "lea-01-paris-camel-winter-camel-et-fourrure",
 "title": "Camel et fourrure",
@@ -14359,6 +14631,35 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-denim-taupe",
+"name": "Léa 01 — Denim Taupe",
+"photos": [
+"lea-01-denim-taupe-denim-taupe-en-pied",
+"lea-01-denim-taupe-face-a-lobjectif",
+"lea-01-denim-taupe-main-sur-le-sac",
+"lea-01-denim-taupe-pas-decide",
+"lea-01-denim-taupe-assise-sur-le-cube",
+"lea-01-denim-taupe-vue-de-dos",
+"lea-01-denim-taupe-regard-vers-le-ciel",
+"lea-01-denim-taupe-regard-par-dessus-lepaule",
+"lea-01-denim-taupe-contre-plongee",
+"lea-01-denim-taupe-adossee-au-mur",
+"lea-01-denim-taupe-botte-sur-la-marche",
+"lea-01-denim-taupe-veste-entrouverte",
+"lea-01-denim-taupe-pensive-sur-la-marche",
+"lea-01-denim-taupe-en-marche",
+"lea-01-denim-taupe-pose-frontale",
+"lea-01-denim-taupe-dos-et-besace",
+"lea-01-denim-taupe-allure-assuree"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-07T15:54:54.000Z",
+"count": 17,
+"cover": "lea-01-denim-taupe-denim-taupe-en-pied"
+},
+{
 "slug": "lea-01-paris-camel-winter",
 "name": "Léa 01 — Paris Camel Winter",
 "photos": [
@@ -16154,7 +16455,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 523
+"count": 540
 },
 {
 "name": "Vénus",
