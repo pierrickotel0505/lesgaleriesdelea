@@ -16,7 +16,7 @@ const who = s.models.length ? s.models.join(' et ') : 'nos modèles';
   <div class="wrap">
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Galerie</a> / <a href="/shootings/">Shootings</a> / <span aria-current="page">{s.name}</span></nav>
     <header style="display: flex; flex-direction: column; gap: 14px; padding-bottom: 32px">
-      <p class="kicker">{s.count} photos{shop ? ` · ${shop} tenues à shopper` : ''}</p>
+      <p class="kicker">{s.count} photos{lookItems.length ? ` · ${lookItems.length} pièces à shopper` : shop ? ` · ${shop} tenues à shopper` : ''}</p>
       <h1 class="page-title">{s.name}</h1>
       {s.models.length > 0 && <p class="lead">Avec {s.models.map((m, i) => <>{i > 0 && ' et '}<a href={`/modeles/${modelSlug(m)}/`} style="border-bottom: 1px solid currentColor">{m}</a></>)}.</p>}
       {privs.map((a) => <p style="margin: 6px 0 0"><a class="btn btn-dark" href={`/galeries-privees/${a.slug}/`}>Série complète en galerie privée : {a.name}</a></p>)}
