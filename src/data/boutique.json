@@ -26,6 +26,29 @@
     "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
   },
   {
+    "slug": "pack-automne-a-paris",
+    "name": "Pack Automne à Paris",
+    "kicker": "Pack d'automne",
+    "tagline": "Une série street style d'automne : robe chemise crème, corset en cuir chocolat et feuilles qui tombent",
+    "price": "7 €",
+    "url": "https://payhip.com/b/D9CnJ",
+    "cover": "lea-01-automne-a-paris-devant-la-vigne-vierge",
+    "shootSlug": "lea-01-automne-a-paris",
+    "format": "Guide PDF · 11 pages",
+    "intro": "La méthode utilisée pour le shooting Léa 01 — Automne à Paris : une robe chemise crème à manches bouffantes, un corset bustier en cuir chocolat porté par-dessus, des bottes hautes froncées et un sac assorti, dans une avenue parisienne couverte de feuilles, entre vigne vierge rouge et terrasse de café. Même personnage et même tenue sur toute la série.",
+    "includes": [
+      "Méthode de cohérence en 4 étapes",
+      "Fiches personnage, tenue, décor et lumière",
+      "Un prompt maître réutilisable",
+      "10 prompts prêts à l'emploi, une pose chacun",
+      "Planche 4 poses et variante « soir aux réverbères »",
+      "Un prompt vidéo pour animer une image",
+      "Kit de publication Pinterest et Instagram",
+      "Les erreurs courantes et leurs corrections"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
+  },
+  {
     "slug": "pack-reveillon-au-chalet",
     "name": "Pack Réveillon au chalet",
     "kicker": "Pack de Noël",

@@ -6,6 +6,3 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-/xfer/*
-  Access-Control-Allow-Origin: https://payhip.com
-  Cache-Control: no-store
