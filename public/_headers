@@ -1,7 +1,11 @@
 /img/*
   Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+/xfer/*
+  Access-Control-Allow-Origin: https://payhip.com
+  Cache-Control: no-store
