@@ -26,6 +26,28 @@
     "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
   },
   {
+    "slug": "pack-black-blazer-at-home",
+    "name": "Pack Black Blazer at Home",
+    "tagline": "Une série mode IA en intérieur : blazer noir court, pantalon large et appartement parisien baigné de lumière",
+    "price": "7 €",
+    "url": "https://payhip.com/b/etJXr",
+    "cover": "lea-01-black-blazer-at-home-accoudee-au-balcon",
+    "shootSlug": "lea-01-black-blazer-at-home",
+    "format": "Guide PDF · 12 pages",
+    "intro": "La méthode utilisée pour le shooting Léa 01 — Black Blazer at Home : un blazer noir court à manches évasées, un pantalon large taille haute et un appartement parisien parcouru pièce par pièce, du salon au balcon. Même personnage et même tenue sur toute la série.",
+    "includes": [
+      "Méthode de cohérence en 4 étapes",
+      "Fiches personnage, tenue, décor et lumière",
+      "Un prompt maître réutilisable",
+      "10 prompts prêts à l'emploi, une pose chacun",
+      "Planche 4 poses et variante « soir aux lampes »",
+      "Un prompt vidéo pour animer une image",
+      "Kit de publication Pinterest et Instagram",
+      "Les erreurs courantes et leurs corrections"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
+  },
+  {
     "slug": "pack-automne-a-paris",
     "name": "Pack Automne à Paris",
     "kicker": "Pack d'automne",
