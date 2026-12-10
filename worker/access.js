@@ -57,6 +57,7 @@ export const CODE_HASHES = {
  "venus-atelier-du-sculpteur-collection-privee": "c5fcf4b20d092076301ade33048c1cdb16bce24ad65f165d1b7c9fa7feb6f7bb",
  "lea-01-ivory-divine-goddess-collection-privee": "22a8f615e62166b7d81c90fac190b97a199852c7010bf5381757caa2aab68001",
  "lea-01-paris-camel-winter-collection-privee": "f7e9f6a65caf405e70a937627192982d5896fdf42515f1dbd4c2767778c4cf99",
- "lea-01-foret-enneigee-collection-privee": "0731482b113800cbfde425270d970cb7bdf9d6f8ec00690d9c7abf5b0e03138b"
+ "lea-01-foret-enneigee-collection-privee": "0731482b113800cbfde425270d970cb7bdf9d6f8ec00690d9c7abf5b0e03138b",
+ "lea-01-black-blazer-at-home-collection-privee": "6318cbff04ba95b7e662da317cf504015f7fcc93d2138153dd4eb97d69b07b77"
 };
 export const PEPPER = 'acd587e6c54cbef876d11f10c787064f7c235a3f751b383a';

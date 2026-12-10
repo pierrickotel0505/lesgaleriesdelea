@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-black-blazer-at-home-accoudee-au-balcon",
+"img": "lea-01-black-blazer-at-home-accoudee-au-balcon",
+"title": "Accoudée au balcon",
+"shoot": "Léa 01 — Black Blazer at Home",
+"shootSlug": "lea-01-black-blazer-at-home",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la rambarde du balcon entre la lavande et le basilic, Léa tourne la tête vers l'objectif, blazer noir court et pantalon taille haute.",
+"aff": "",
+"date": "2026-12-10T15:25:46.000Z",
+"w": 614,
+"h": 623,
+"priv": "lea-01-black-blazer-at-home-collection-privee"
+},
+{
+"slug": "lea-01-black-blazer-at-home-lumiere-de-cuisine",
+"img": "lea-01-black-blazer-at-home-lumiere-de-cuisine",
+"title": "Lumière de cuisine",
+"shoot": "Léa 01 — Black Blazer at Home",
+"shootSlug": "lea-01-black-blazer-at-home",
+"models": [
+"Léa 01"
+],
+"desc": "De profil près de la verrière de la cuisine, Léa regarde par-dessus l'épaule de son blazer noir, boucles rousses allumées par le soleil du matin.",
+"aff": "",
+"date": "2026-12-10T15:25:46.000Z",
+"w": 609,
+"h": 619,
+"priv": "lea-01-black-blazer-at-home-collection-privee"
+},
+{
+"slug": "lea-01-black-blazer-at-home-assise-sur-le-pouf",
+"img": "lea-01-black-blazer-at-home-assise-sur-le-pouf",
+"title": "Assise sur le pouf",
+"shoot": "Léa 01 — Black Blazer at Home",
+"shootSlug": "lea-01-black-blazer-at-home",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus dans le coin lecture, Léa est assise sur un pouf en laine bouclée, tailleur noir ample et longues boucles rousses, bibliothèque et feuillage d'automne en fond.",
+"aff": "",
+"date": "2026-12-10T15:25:46.000Z",
+"w": 612,
+"h": 620,
+"priv": "lea-01-black-blazer-at-home-collection-privee"
+},
+{
+"slug": "lea-01-black-blazer-at-home-pres-de-la-fenetre-du-bureau",
+"img": "lea-01-black-blazer-at-home-pres-de-la-fenetre-du-bureau",
+"title": "Près de la fenêtre du bureau",
+"shoot": "Léa 01 — Black Blazer at Home",
+"shootSlug": "lea-01-black-blazer-at-home",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se retourne près de la fenêtre du bureau, blazer noir sur les épaules et bibliothèque en bois sombre derrière elle.",
+"aff": "",
+"date": "2026-12-10T15:25:46.000Z",
+"w": 585,
+"h": 641,
+"priv": "lea-01-black-blazer-at-home-collection-privee"
+},
+{
+"slug": "lea-01-black-blazer-at-home-regard-franc-sur-la-loggia",
+"img": "lea-01-black-blazer-at-home-regard-franc-sur-la-loggia",
+"title": "Regard franc sur la loggia",
+"shoot": "Léa 01 — Black Blazer at Home",
+"shootSlug": "lea-01-black-blazer-at-home",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de face sur la loggia, regard clair et taches de rousseur, blazer noir ouvert sur un haut en voile transparent.",
+"aff": "",
+"date": "2026-12-10T15:25:46.000Z",
+"w": 614,
+"h": 623,
+"priv": "lea-01-black-blazer-at-home-collection-privee"
+},
+{
 "slug": "lea-01-foret-enneigee-face-a-la-foret",
 "img": "lea-01-foret-enneigee-face-a-la-foret",
 "title": "Face à la forêt",
@@ -17069,6 +17149,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-black-blazer-at-home",
+"name": "Léa 01 — Black Blazer at Home",
+"photos": [
+"lea-01-black-blazer-at-home-accoudee-au-balcon",
+"lea-01-black-blazer-at-home-lumiere-de-cuisine",
+"lea-01-black-blazer-at-home-assise-sur-le-pouf",
+"lea-01-black-blazer-at-home-pres-de-la-fenetre-du-bureau",
+"lea-01-black-blazer-at-home-regard-franc-sur-la-loggia"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-10T15:25:46.000Z",
+"count": 5,
+"cover": "lea-01-black-blazer-at-home-accoudee-au-balcon"
+},
+{
 "slug": "lea-01-foret-enneigee",
 "name": "Léa 01 — Forêt enneigée",
 "photos": [
@@ -19036,7 +19133,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 635
+"count": 640
 },
 {
 "name": "Vénus",
@@ -19256,6 +19353,10 @@
 {
 "slug": "lea-01-foret-enneigee-collection-privee",
 "name": "Léa 01 — Forêt enneigée · Collection privée"
+},
+{
+"slug": "lea-01-black-blazer-at-home-collection-privee",
+"name": "Léa 01 — Black Blazer at Home · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
