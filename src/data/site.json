@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-gothic-biker-posture-de-rebelle",
+"img": "lea-01-gothic-biker-posture-de-rebelle",
+"title": "Posture de rebelle",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, debout face à l'objectif, mains sur les hanches, en veste courte en cuir à boucles, mini-short en jean et bottes motardes sur fond gris de studio.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-regard-en-avant",
+"img": "lea-01-gothic-biker-regard-en-avant",
+"title": "Regard en avant",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Penchée vers l'objectif, mains sur les genoux, Léa fixe le spectateur, crinière rousse bouclée sur sa veste en cuir noir.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-par-dessus-lepaule",
+"img": "lea-01-gothic-biker-par-dessus-lepaule",
+"title": "Par-dessus l'épaule",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Vue de dos, Léa se retourne par-dessus l'épaule, veste en cuir lacée et mini-short en jean délavé.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-sur-la-flight-case",
+"img": "lea-01-gothic-biker-sur-la-flight-case",
+"title": "Sur la flight-case",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une flight-case de tournée, une botte relevée, Léa pose la main dans ses boucles rousses.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-en-equilibre",
+"img": "lea-01-gothic-biker-en-equilibre",
+"title": "En équilibre",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Sur une jambe, genou levé et botte à talon en avant, Léa prend une pose de danseuse rock en studio.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 508,
+"h": 764,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-bras-leves",
+"img": "lea-01-gothic-biker-bras-leves",
+"title": "Bras levés",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux sur le sol de béton, bras levés au-dessus de la tête, Léa en tenue gothique biker.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 508,
+"h": 764,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-contre-le-bloc-de-beton",
+"img": "lea-01-gothic-biker-contre-le-bloc-de-beton",
+"title": "Contre le bloc de béton",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à un bloc de béton brut, jambes croisées en bottes à boucles, Léa regarde au loin.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 508,
+"h": 764,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-pouf-capitonne",
+"img": "lea-01-gothic-biker-pouf-capitonne",
+"title": "Pouf capitonné",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un pouf en cuir capitonné, une botte posée sur l'assise, Léa garde un regard assuré.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-pas-de-danse-antique",
+"img": "lea-01-gothic-biker-pas-de-danse-antique",
+"title": "Pas de danse antique",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Bras tendu et genou levé, Léa esquisse un pas de danse à côté d'une statue antique en marbre.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-anneau-et-chaines",
+"img": "lea-01-gothic-biker-anneau-et-chaines",
+"title": "Anneau et chaînes",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Dans un décor industriel enfumé, Léa s'appuie contre un mur à anneau de fer et chaînes, bottes et cuir noir.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-voile-noir",
+"img": "lea-01-gothic-biker-voile-noir",
+"title": "Voile noir",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Debout jambes écartées, Léa tient un long voile noir transparent de chaque côté, sur fond gris clair.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
+"slug": "lea-01-gothic-biker-dans-lanneau-de-beton",
+"img": "lea-01-gothic-biker-dans-lanneau-de-beton",
+"title": "Dans l'anneau de béton",
+"shoot": "Léa 01 — Gothic Biker",
+"shootSlug": "lea-01-gothic-biker",
+"models": [
+"Léa 01"
+],
+"desc": "Agenouillée devant un grand anneau de béton sculptural, Léa se cambre, cheveux roux en cascade.",
+"aff": "",
+"date": "2026-12-11T23:09:34.000Z",
+"w": 539,
+"h": 720,
+"priv": "lea-01-gothic-biker-collection-privee"
+},
+{
 "slug": "lea-01-sunset-veil-danse-au-couchant",
 "img": "lea-01-sunset-veil-danse-au-couchant",
 "title": "Danse au couchant",
@@ -17613,6 +17805,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-gothic-biker",
+"name": "Léa 01 — Gothic Biker",
+"photos": [
+"lea-01-gothic-biker-posture-de-rebelle",
+"lea-01-gothic-biker-regard-en-avant",
+"lea-01-gothic-biker-par-dessus-lepaule",
+"lea-01-gothic-biker-sur-la-flight-case",
+"lea-01-gothic-biker-en-equilibre",
+"lea-01-gothic-biker-bras-leves",
+"lea-01-gothic-biker-contre-le-bloc-de-beton",
+"lea-01-gothic-biker-pouf-capitonne",
+"lea-01-gothic-biker-pas-de-danse-antique",
+"lea-01-gothic-biker-anneau-et-chaines",
+"lea-01-gothic-biker-voile-noir",
+"lea-01-gothic-biker-dans-lanneau-de-beton"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-11T23:09:34.000Z",
+"count": 12,
+"cover": "lea-01-gothic-biker-posture-de-rebelle"
+},
+{
 "slug": "lea-01-sunset-veil",
 "name": "Léa 01 — Sunset Veil",
 "photos": [
@@ -19662,7 +19878,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 669
+"count": 681
 },
 {
 "name": "Vénus",
@@ -19898,6 +20114,10 @@
 {
 "slug": "lea-01-sunset-veil-collection-privee",
 "name": "Léa 01 — Sunset Veil · Collection privée"
+},
+{
+"slug": "lea-01-gothic-biker-collection-privee",
+"name": "Léa 01 — Gothic Biker · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
