@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-sunset-veil-danse-au-couchant",
+"img": "lea-01-sunset-veil-danse-au-couchant",
+"title": "Danse au couchant",
+"shoot": "Léa 01 — Sunset Veil",
+"shootSlug": "lea-01-sunset-veil",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, bras levé et paréo voile blanc flottant, danse pieds nus sur le sable face au soleil couchant.",
+"aff": "",
+"date": "2026-12-11T19:43:48.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-sunset-veil-collection-privee"
+},
+{
+"slug": "lea-01-sunset-veil-face-a-lobjectif",
+"img": "lea-01-sunset-veil-face-a-lobjectif",
+"title": "Face à l'objectif",
+"shoot": "Léa 01 — Sunset Veil",
+"shootSlug": "lea-01-sunset-veil",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose de face au bord de l'eau, maillot une pièce blanc échancré et paréo translucide ouvert sur la jambe.",
+"aff": "",
+"date": "2026-12-11T19:43:48.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-sunset-veil-collection-privee"
+},
+{
+"slug": "lea-01-sunset-veil-pause-sur-le-bois-flotte",
+"img": "lea-01-sunset-veil-pause-sur-le-bois-flotte",
+"title": "Pause sur le bois flotté",
+"shoot": "Léa 01 — Sunset Veil",
+"shootSlug": "lea-01-sunset-veil",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un tronc de bois flotté, Léa sourit, le voile blanc étalé sur le sable dans la lumière rosée du soir.",
+"aff": "",
+"date": "2026-12-11T19:43:48.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-sunset-veil-collection-privee"
+},
+{
+"slug": "lea-01-sunset-veil-marche-doree",
+"img": "lea-01-sunset-veil-marche-doree",
+"title": "Marche dorée",
+"shoot": "Léa 01 — Sunset Veil",
+"shootSlug": "lea-01-sunset-veil",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance vers l'objectif en relevant son paréo voile, le soleil orange posé sur l'horizon derrière elle.",
+"aff": "",
+"date": "2026-12-11T19:43:48.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-sunset-veil-collection-privee"
+},
+{
+"slug": "lea-01-sunset-veil-ciel-rose",
+"img": "lea-01-sunset-veil-ciel-rose",
+"title": "Ciel rose",
+"shoot": "Léa 01 — Sunset Veil",
+"shootSlug": "lea-01-sunset-veil",
+"models": [
+"Léa 01"
+],
+"desc": "De dos face à la mer, Léa contemple un ciel rose et rouge, ses boucles rousses sur le maillot blanc et le voile.",
+"aff": "",
+"date": "2026-12-11T19:43:48.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-sunset-veil-collection-privee"
+},
+{
 "slug": "lea-01-black-harness-atelier-regard-par-dessus-lepaule",
 "img": "lea-01-black-harness-atelier-regard-par-dessus-lepaule",
 "title": "Regard par-dessus l'épaule",
@@ -17533,6 +17613,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-sunset-veil",
+"name": "Léa 01 — Sunset Veil",
+"photos": [
+"lea-01-sunset-veil-danse-au-couchant",
+"lea-01-sunset-veil-face-a-lobjectif",
+"lea-01-sunset-veil-pause-sur-le-bois-flotte",
+"lea-01-sunset-veil-marche-doree",
+"lea-01-sunset-veil-ciel-rose"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-11T19:43:48.000Z",
+"count": 5,
+"cover": "lea-01-sunset-veil-danse-au-couchant"
+},
+{
 "slug": "lea-01-black-harness-atelier",
 "name": "Léa 01 — Black Harness Atelier",
 "photos": [
@@ -19565,7 +19662,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 664
+"count": 669
 },
 {
 "name": "Vénus",
@@ -19797,6 +19894,10 @@
 {
 "slug": "lea-01-black-harness-atelier-collection-privee",
 "name": "Léa 01 — Black Harness Atelier · Collection privée"
+},
+{
+"slug": "lea-01-sunset-veil-collection-privee",
+"name": "Léa 01 — Sunset Veil · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
