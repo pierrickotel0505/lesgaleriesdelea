@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-black-harness-atelier-regard-par-dessus-lepaule",
+"img": "lea-01-black-harness-atelier-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan de Léa, boucles relevées et taches de rousseur, qui se retourne vers l'objectif, une bretelle noire sur l'épaule.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 623,
+"h": 623,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-le-dos-graphique",
+"img": "lea-01-black-harness-atelier-le-dos-graphique",
+"title": "Le dos graphique",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos dans son body noir aux bretelles croisées, regard lancé par-dessus l'épaule devant les boiseries.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-face-a-lobjectif",
+"img": "lea-01-black-harness-atelier-face-a-lobjectif",
+"title": "Face à l'objectif",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de face, bras le long du corps, dans un body noir échancré devant un mur lambrissé.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 620,
+"h": 620,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-appui-sur-la-barre",
+"img": "lea-01-black-harness-atelier-appui-sur-la-barre",
+"title": "Appui sur la barre",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Silhouette en pied de Léa, une main sur la boiserie, jambes croisées, dans la lumière douce du salon.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 623,
+"h": 623,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-lumiere-de-fenetre",
+"img": "lea-01-black-harness-atelier-lumiere-de-fenetre",
+"title": "Lumière de fenêtre",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout près de la fenêtre, body noir montant aux découpes latérales, regard calme.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 587,
+"h": 644,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-assise-sur-la-chaise-medaillon",
+"img": "lea-01-black-harness-atelier-assise-sur-la-chaise-medaillon",
+"title": "Assise sur la chaise médaillon",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise de profil sur une chaise ancienne, jambes croisées, le dos droit dans son body noir.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 585,
+"h": 645,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-pause-sur-le-pouf",
+"img": "lea-01-black-harness-atelier-pause-sur-le-pouf",
+"title": "Pause sur le pouf",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un pouf en velours, un genou relevé, laissant voir le harnais de son body.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 592,
+"h": 648,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-profil-a-la-fenetre",
+"img": "lea-01-black-harness-atelier-profil-a-la-fenetre",
+"title": "Profil à la fenêtre",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Profil de Léa contre la grande fenêtre, le visage tourné vers la lumière du jour.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 620,
+"h": 621,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-main-dans-les-boucles",
+"img": "lea-01-black-harness-atelier-main-dans-les-boucles",
+"title": "Main dans les boucles",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout, une main dans ses cheveux relevés, sanglée de noir contre les boiseries.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 591,
+"h": 648,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-contre-la-boiserie",
+"img": "lea-01-black-harness-atelier-contre-la-boiserie",
+"title": "Contre la boiserie",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en pied, adossée au mur lambrissé, jambes croisées et body noir à sangles.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 592,
+"h": 649,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-le-harnais-en-croix",
+"img": "lea-01-black-harness-atelier-le-harnais-en-croix",
+"title": "Le harnais en croix",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois quarts dos, regard vers l'objectif, le harnais en croix dessiné sur sa peau.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 620,
+"h": 620,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
+"slug": "lea-01-black-harness-atelier-robe-dos-nu",
+"img": "lea-01-black-harness-atelier-robe-dos-nu",
+"title": "Robe dos nu",
+"shoot": "Léa 01 — Black Harness Atelier",
+"shootSlug": "lea-01-black-harness-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa en noir dos nu, les bretelles croisées sur les omoplates, regard intense.",
+"aff": "",
+"date": "2026-12-11T05:32:14.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-harness-atelier-collection-privee"
+},
+{
 "slug": "lea-01-chocolate-vinyl-lounge-portrait-studio-chocolat",
 "img": "lea-01-chocolate-vinyl-lounge-portrait-studio-chocolat",
 "title": "Portrait studio chocolat",
@@ -17341,6 +17533,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-black-harness-atelier",
+"name": "Léa 01 — Black Harness Atelier",
+"photos": [
+"lea-01-black-harness-atelier-regard-par-dessus-lepaule",
+"lea-01-black-harness-atelier-le-dos-graphique",
+"lea-01-black-harness-atelier-face-a-lobjectif",
+"lea-01-black-harness-atelier-appui-sur-la-barre",
+"lea-01-black-harness-atelier-lumiere-de-fenetre",
+"lea-01-black-harness-atelier-assise-sur-la-chaise-medaillon",
+"lea-01-black-harness-atelier-pause-sur-le-pouf",
+"lea-01-black-harness-atelier-profil-a-la-fenetre",
+"lea-01-black-harness-atelier-main-dans-les-boucles",
+"lea-01-black-harness-atelier-contre-la-boiserie",
+"lea-01-black-harness-atelier-le-harnais-en-croix",
+"lea-01-black-harness-atelier-robe-dos-nu"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-11T05:32:14.000Z",
+"count": 12,
+"cover": "lea-01-black-harness-atelier-regard-par-dessus-lepaule"
+},
+{
 "slug": "lea-01-chocolate-vinyl-lounge",
 "name": "Léa 01 — Chocolate Vinyl Lounge",
 "photos": [
@@ -19349,7 +19565,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 652
+"count": 664
 },
 {
 "name": "Vénus",
@@ -19577,6 +19793,10 @@
 {
 "slug": "lea-01-chocolate-vinyl-lounge-collection-privee",
 "name": "Léa 01 — Chocolate Vinyl Lounge · Collection privée"
+},
+{
+"slug": "lea-01-black-harness-atelier-collection-privee",
+"name": "Léa 01 — Black Harness Atelier · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
