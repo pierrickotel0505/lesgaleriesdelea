@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-chocolate-vinyl-lounge-portrait-studio-chocolat",
+"img": "lea-01-chocolate-vinyl-lounge-portrait-studio-chocolat",
+"title": "Portrait studio chocolat",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose de face sur fond chocolat uni, robe vinyle brune à col montant, gants longs et cuissardes en daim.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-main-sur-la-hanche-au-comptoir",
+"img": "lea-01-chocolate-vinyl-lounge-main-sur-la-hanche-au-comptoir",
+"title": "Main sur la hanche au comptoir",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Main sur la hanche, Léa s'appuie contre un meuble Art déco aux filets dorés, sous une lampe champignon en laiton.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-traversee-du-lounge",
+"img": "lea-01-chocolate-vinyl-lounge-traversee-du-lounge",
+"title": "Traversée du lounge",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance d'un pas assuré sur le marbre brillant du salon, entre fauteuils de velours et appliques dorées.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-reverie-au-fauteuil-de-velours",
+"img": "lea-01-chocolate-vinyl-lounge-reverie-au-fauteuil-de-velours",
+"title": "Rêverie au fauteuil de velours",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Lovée dans un fauteuil de velours brun, jambes croisées, Léa appuie la tête sur sa main gantée.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-regard-par-dessus-lepaule",
+"img": "lea-01-chocolate-vinyl-lounge-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "De dos contre une boiserie, Léa se retourne vers l'objectif sous la lueur d'une applique Art déco.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-entree-du-salon",
+"img": "lea-01-chocolate-vinyl-lounge-entree-du-salon",
+"title": "Entrée du salon",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient droite devant les portes vitrées dorées du lounge, cuissardes en daim et robe vinyle chocolat.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-profil-contre-la-boiserie",
+"img": "lea-01-chocolate-vinyl-lounge-profil-contre-la-boiserie",
+"title": "Profil contre la boiserie",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, la tête légèrement relevée, Léa s'adosse à un panneau de bois sombre souligné de laiton.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-colonne-de-marbre",
+"img": "lea-01-chocolate-vinyl-lounge-colonne-de-marbre",
+"title": "Colonne de marbre",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'adosse à une colonne de marbre veiné, éclats dorés du salon Art déco en arrière-plan.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-gros-plan-vinyle-et-cuivre",
+"img": "lea-01-chocolate-vinyl-lounge-gros-plan-vinyle-et-cuivre",
+"title": "Gros plan vinyle et cuivre",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché : chevelure cuivrée, reflets du vinyle chocolat et main gantée posée sur la hanche.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-pied-sur-le-pouf",
+"img": "lea-01-chocolate-vinyl-lounge-pied-sur-le-pouf",
+"title": "Pied sur le pouf",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied posé sur un pouf de velours, main sur la hanche, Léa domine le salon aux lumières chaudes.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-sous-le-lustre",
+"img": "lea-01-chocolate-vinyl-lounge-sous-le-lustre",
+"title": "Sous le lustre",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Mains sur les hanches, Léa fait face à l'objectif sous un lustre de cristal, au centre du lounge.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-tete-renversee-pres-de-la-lampe",
+"img": "lea-01-chocolate-vinyl-lounge-tete-renversee-pres-de-la-lampe",
+"title": "Tête renversée près de la lampe",
+"shoot": "Léa 01 — Chocolate Vinyl Lounge",
+"shootSlug": "lea-01-chocolate-vinyl-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Tête en arrière, une main sur une table dorée, Léa savoure la lumière chaude d'une lampe en laiton.",
+"aff": "",
+"date": "2026-12-11T05:25:38.000Z",
+"w": 506,
+"h": 762,
+"priv": "lea-01-chocolate-vinyl-lounge-collection-privee"
+},
+{
 "slug": "lea-01-black-blazer-at-home-accoudee-au-balcon",
 "img": "lea-01-black-blazer-at-home-accoudee-au-balcon",
 "title": "Accoudée au balcon",
@@ -17149,6 +17341,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-chocolate-vinyl-lounge",
+"name": "Léa 01 — Chocolate Vinyl Lounge",
+"photos": [
+"lea-01-chocolate-vinyl-lounge-portrait-studio-chocolat",
+"lea-01-chocolate-vinyl-lounge-main-sur-la-hanche-au-comptoir",
+"lea-01-chocolate-vinyl-lounge-traversee-du-lounge",
+"lea-01-chocolate-vinyl-lounge-reverie-au-fauteuil-de-velours",
+"lea-01-chocolate-vinyl-lounge-regard-par-dessus-lepaule",
+"lea-01-chocolate-vinyl-lounge-entree-du-salon",
+"lea-01-chocolate-vinyl-lounge-profil-contre-la-boiserie",
+"lea-01-chocolate-vinyl-lounge-colonne-de-marbre",
+"lea-01-chocolate-vinyl-lounge-gros-plan-vinyle-et-cuivre",
+"lea-01-chocolate-vinyl-lounge-pied-sur-le-pouf",
+"lea-01-chocolate-vinyl-lounge-sous-le-lustre",
+"lea-01-chocolate-vinyl-lounge-tete-renversee-pres-de-la-lampe"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-11T05:25:38.000Z",
+"count": 12,
+"cover": "lea-01-chocolate-vinyl-lounge-portrait-studio-chocolat"
+},
+{
 "slug": "lea-01-black-blazer-at-home",
 "name": "Léa 01 — Black Blazer at Home",
 "photos": [
@@ -19133,7 +19349,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 640
+"count": 652
 },
 {
 "name": "Vénus",
@@ -19357,6 +19573,10 @@
 {
 "slug": "lea-01-black-blazer-at-home-collection-privee",
 "name": "Léa 01 — Black Blazer at Home · Collection privée"
+},
+{
+"slug": "lea-01-chocolate-vinyl-lounge-collection-privee",
+"name": "Léa 01 — Chocolate Vinyl Lounge · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
