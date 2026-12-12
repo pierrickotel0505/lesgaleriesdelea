@@ -1,6 +1,134 @@
 {
 "photos": [
 {
+"slug": "lea-01-plum-pavilion-regard-sous-la-pergola",
+"img": "lea-01-plum-pavilion-regard-sous-la-pergola",
+"title": "Regard sous la pergola",
+"shoot": "Léa 01 — Plum Pavilion",
+"shootSlug": "lea-01-plum-pavilion",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, un bras levé dans ses boucles rousses, en robe prune drapée à découpes devant le mur blanc ajouré de la pergola.",
+"aff": "",
+"date": "2026-12-12T08:36:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-plum-pavilion-collection-privee"
+},
+{
+"slug": "lea-01-plum-pavilion-boucles-au-soleil",
+"img": "lea-01-plum-pavilion-boucles-au-soleil",
+"title": "Boucles au soleil",
+"shoot": "Léa 01 — Plum Pavilion",
+"shootSlug": "lea-01-plum-pavilion",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois-quarts, la main dans sa chevelure rousse, robe prune dos nu baignée de la lumière filtrée par la pergola.",
+"aff": "",
+"date": "2026-12-12T08:36:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-plum-pavilion-collection-privee"
+},
+{
+"slug": "lea-01-plum-pavilion-pause-sur-le-banc",
+"img": "lea-01-plum-pavilion-pause-sur-le-banc",
+"title": "Pause sur le banc",
+"shoot": "Léa 01 — Plum Pavilion",
+"shootSlug": "lea-01-plum-pavilion",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le banc de pierre, robe prune voilée tombant jusqu'au sol, jardin tropical derrière la grille.",
+"aff": "",
+"date": "2026-12-12T08:36:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-plum-pavilion-collection-privee"
+},
+{
+"slug": "lea-01-plum-pavilion-dos-nu-prune",
+"img": "lea-01-plum-pavilion-dos-nu-prune",
+"title": "Dos nu prune",
+"shoot": "Léa 01 — Plum Pavilion",
+"shootSlug": "lea-01-plum-pavilion",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos contre le mur ajouré, regard par-dessus l'épaule, dans une longue robe prune dos nu.",
+"aff": "",
+"date": "2026-12-12T08:36:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-plum-pavilion-collection-privee"
+},
+{
+"slug": "lea-01-plum-pavilion-voile-en-mouvement",
+"img": "lea-01-plum-pavilion-voile-en-mouvement",
+"title": "Voile en mouvement",
+"shoot": "Léa 01 — Plum Pavilion",
+"shootSlug": "lea-01-plum-pavilion",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tient le pan de sa robe prune transparente, une main posée contre le mur blanc sculpté.",
+"aff": "",
+"date": "2026-12-12T08:36:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-plum-pavilion-collection-privee"
+},
+{
+"slug": "lea-01-plum-pavilion-robe-en-corolle",
+"img": "lea-01-plum-pavilion-robe-en-corolle",
+"title": "Robe en corolle",
+"shoot": "Léa 01 — Plum Pavilion",
+"shootSlug": "lea-01-plum-pavilion",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord du banc face à l'objectif, sa robe prune étalée en corolle sur la pierre.",
+"aff": "",
+"date": "2026-12-12T08:36:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-plum-pavilion-collection-privee"
+},
+{
+"slug": "lea-01-plum-pavilion-au-coeur-du-jardin",
+"img": "lea-01-plum-pavilion-au-coeur-du-jardin",
+"title": "Au cœur du jardin",
+"shoot": "Léa 01 — Plum Pavilion",
+"shootSlug": "lea-01-plum-pavilion",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un muret au milieu des monsteras et des palmiers, en robe prune légère.",
+"aff": "",
+"date": "2026-12-12T08:36:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-plum-pavilion-collection-privee"
+},
+{
+"slug": "lea-01-plum-pavilion-promenade-tropicale",
+"img": "lea-01-plum-pavilion-promenade-tropicale",
+"title": "Promenade tropicale",
+"shoot": "Léa 01 — Plum Pavilion",
+"shootSlug": "lea-01-plum-pavilion",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos sur l'allée du jardin tropical, soulevant sa robe prune, un regard jeté en arrière.",
+"aff": "",
+"date": "2026-12-12T08:36:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-plum-pavilion-collection-privee"
+},
+{
 "slug": "lea-01-gothic-biker-posture-de-rebelle",
 "img": "lea-01-gothic-biker-posture-de-rebelle",
 "title": "Posture de rebelle",
@@ -17805,6 +17933,26 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-plum-pavilion",
+"name": "Léa 01 — Plum Pavilion",
+"photos": [
+"lea-01-plum-pavilion-regard-sous-la-pergola",
+"lea-01-plum-pavilion-boucles-au-soleil",
+"lea-01-plum-pavilion-pause-sur-le-banc",
+"lea-01-plum-pavilion-dos-nu-prune",
+"lea-01-plum-pavilion-voile-en-mouvement",
+"lea-01-plum-pavilion-robe-en-corolle",
+"lea-01-plum-pavilion-au-coeur-du-jardin",
+"lea-01-plum-pavilion-promenade-tropicale"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-12T08:36:42.000Z",
+"count": 8,
+"cover": "lea-01-plum-pavilion-regard-sous-la-pergola"
+},
+{
 "slug": "lea-01-gothic-biker",
 "name": "Léa 01 — Gothic Biker",
 "photos": [
@@ -19878,7 +20026,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 681
+"count": 689
 },
 {
 "name": "Vénus",
@@ -20118,6 +20266,10 @@
 {
 "slug": "lea-01-gothic-biker-collection-privee",
 "name": "Léa 01 — Gothic Biker · Collection privée"
+},
+{
+"slug": "lea-01-plum-pavilion-collection-privee",
+"name": "Léa 01 — Plum Pavilion · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
