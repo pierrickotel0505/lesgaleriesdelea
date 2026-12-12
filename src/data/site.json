@@ -1,6 +1,86 @@
 {
 "photos": [
 {
+"slug": "lea-01-white-sunset-danse-au-soleil-couchant",
+"img": "lea-01-white-sunset-danse-au-soleil-couchant",
+"title": "Danse au soleil couchant",
+"shoot": "Léa 01 — White Sunset",
+"shootSlug": "lea-01-white-sunset",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, bras levé, fait onduler sa longue robe blanche fendue sur le sable doré face au soleil couchant.",
+"aff": "",
+"date": "2026-12-12T14:34:16.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-white-sunset-collection-privee"
+},
+{
+"slug": "lea-01-white-sunset-pas-vers-lobjectif",
+"img": "lea-01-white-sunset-pas-vers-lobjectif",
+"title": "Pas vers l'objectif",
+"shoot": "Léa 01 — White Sunset",
+"shootSlug": "lea-01-white-sunset",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance pieds nus vers l'objectif au bord de l'eau, robe blanche légère tenue d'une main dans la lumière dorée.",
+"aff": "",
+"date": "2026-12-12T14:34:16.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-white-sunset-collection-privee"
+},
+{
+"slug": "lea-01-white-sunset-pause-sur-le-bois-flotte",
+"img": "lea-01-white-sunset-pause-sur-le-bois-flotte",
+"title": "Pause sur le bois flotté",
+"shoot": "Léa 01 — White Sunset",
+"shootSlug": "lea-01-white-sunset",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un tronc de bois flotté, Léa pose en robe blanche fendue, la mer et le soleil bas derrière elle.",
+"aff": "",
+"date": "2026-12-12T14:34:16.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-white-sunset-collection-privee"
+},
+{
+"slug": "lea-01-white-sunset-regard-sur-le-sable",
+"img": "lea-01-white-sunset-regard-sur-le-sable",
+"title": "Regard sur le sable",
+"shoot": "Léa 01 — White Sunset",
+"shootSlug": "lea-01-white-sunset",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise dans le sable, genoux repliés, regarde l'objectif, sa robe blanche étalée autour d'elle au crépuscule.",
+"aff": "",
+"date": "2026-12-12T14:34:16.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-white-sunset-collection-privee"
+},
+{
+"slug": "lea-01-white-sunset-face-au-soleil",
+"img": "lea-01-white-sunset-face-au-soleil",
+"title": "Face au soleil",
+"shoot": "Léa 01 — White Sunset",
+"shootSlug": "lea-01-white-sunset",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts dos, Léa tourne le regard vers le soleil couchant, robe blanche et boucles rousses dans la lumière.",
+"aff": "",
+"date": "2026-12-12T14:34:16.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-white-sunset-collection-privee"
+},
+{
 "slug": "lea-01-plum-pavilion-regard-sous-la-pergola",
 "img": "lea-01-plum-pavilion-regard-sous-la-pergola",
 "title": "Regard sous la pergola",
@@ -17933,6 +18013,23 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-white-sunset",
+"name": "Léa 01 — White Sunset",
+"photos": [
+"lea-01-white-sunset-danse-au-soleil-couchant",
+"lea-01-white-sunset-pas-vers-lobjectif",
+"lea-01-white-sunset-pause-sur-le-bois-flotte",
+"lea-01-white-sunset-regard-sur-le-sable",
+"lea-01-white-sunset-face-au-soleil"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-12T14:34:16.000Z",
+"count": 5,
+"cover": "lea-01-white-sunset-danse-au-soleil-couchant"
+},
+{
 "slug": "lea-01-plum-pavilion",
 "name": "Léa 01 — Plum Pavilion",
 "photos": [
@@ -20026,7 +20123,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 689
+"count": 694
 },
 {
 "name": "Vénus",
@@ -20270,6 +20367,10 @@
 {
 "slug": "lea-01-plum-pavilion-collection-privee",
 "name": "Léa 01 — Plum Pavilion · Collection privée"
+},
+{
+"slug": "lea-01-white-sunset-collection-privee",
+"name": "Léa 01 — White Sunset · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
