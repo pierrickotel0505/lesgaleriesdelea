@@ -1,6 +1,134 @@
 {
 "photos": [
 {
+"slug": "lea-01-black-white-lounge-sourire-au-salon",
+"img": "lea-01-black-white-lounge-sourire-au-salon",
+"title": "Sourire au salon",
+"shoot": "Léa 01 — Black & White Lounge",
+"shootSlug": "lea-01-black-white-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord du canapé, Léa en body noir sourit face à l’objectif dans la lumière tamisée du salon.",
+"aff": "",
+"date": "2026-12-12T14:42:58.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-white-lounge-collection-privee"
+},
+{
+"slug": "lea-01-black-white-lounge-pose-frontale",
+"img": "lea-01-black-white-lounge-pose-frontale",
+"title": "Pose frontale",
+"shoot": "Léa 01 — Black & White Lounge",
+"shootSlug": "lea-01-black-white-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Debout pieds nus sur le tapis, Léa en body noir pose de face devant les voilages, en noir et blanc.",
+"aff": "",
+"date": "2026-12-12T14:42:58.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-white-lounge-collection-privee"
+},
+{
+"slug": "lea-01-black-white-lounge-jambes-croisees",
+"img": "lea-01-black-white-lounge-jambes-croisees",
+"title": "Jambes croisées",
+"shoot": "Léa 01 — Black & White Lounge",
+"shootSlug": "lea-01-black-white-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s’appuie sur l’accoudoir du canapé, jambes croisées, sous les rayures de lumière des stores.",
+"aff": "",
+"date": "2026-12-12T14:42:58.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-white-lounge-collection-privee"
+},
+{
+"slug": "lea-01-black-white-lounge-alanguie-sur-le-canape",
+"img": "lea-01-black-white-lounge-alanguie-sur-le-canape",
+"title": "Alanguie sur le canapé",
+"shoot": "Léa 01 — Black & White Lounge",
+"shootSlug": "lea-01-black-white-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée en appui sur le dossier, la main dans les cheveux, Léa regarde l’objectif d’un air complice.",
+"aff": "",
+"date": "2026-12-12T14:42:58.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-white-lounge-collection-privee"
+},
+{
+"slug": "lea-01-black-white-lounge-assise-en-majeste",
+"img": "lea-01-black-white-lounge-assise-en-majeste",
+"title": "Assise en majesté",
+"shoot": "Léa 01 — Black & White Lounge",
+"shootSlug": "lea-01-black-white-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Bras posé sur le dossier, jambes croisées, Léa trône sur le canapé gris aux côtés du plaid tricoté.",
+"aff": "",
+"date": "2026-12-12T14:42:58.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-white-lounge-collection-privee"
+},
+{
+"slug": "lea-01-black-white-lounge-main-sur-la-hanche",
+"img": "lea-01-black-white-lounge-main-sur-la-hanche",
+"title": "Main sur la hanche",
+"shoot": "Léa 01 — Black & White Lounge",
+"shootSlug": "lea-01-black-white-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Debout devant le canapé, une main dans ses boucles et l’autre sur la hanche, Léa affirme sa silhouette.",
+"aff": "",
+"date": "2026-12-12T14:42:58.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-white-lounge-collection-privee"
+},
+{
+"slug": "lea-01-black-white-lounge-contre-jour-a-la-fenetre",
+"img": "lea-01-black-white-lounge-contre-jour-a-la-fenetre",
+"title": "Contre-jour à la fenêtre",
+"shoot": "Léa 01 — Black & White Lounge",
+"shootSlug": "lea-01-black-white-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "Main posée sur le voilage, Léa se tourne vers l’objectif dans la lumière douce de la fenêtre.",
+"aff": "",
+"date": "2026-12-12T14:42:58.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-white-lounge-collection-privee"
+},
+{
+"slug": "lea-01-black-white-lounge-rideaux-ouverts",
+"img": "lea-01-black-white-lounge-rideaux-ouverts",
+"title": "Rideaux ouverts",
+"shoot": "Léa 01 — Black & White Lounge",
+"shootSlug": "lea-01-black-white-lounge",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa écarte les rideaux et contemple la lumière du jour, body noir et boucles en cascade.",
+"aff": "",
+"date": "2026-12-12T14:42:58.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-white-lounge-collection-privee"
+},
+{
 "slug": "lea-01-white-sunset-danse-au-soleil-couchant",
 "img": "lea-01-white-sunset-danse-au-soleil-couchant",
 "title": "Danse au soleil couchant",
@@ -18013,6 +18141,26 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-black-white-lounge",
+"name": "Léa 01 — Black & White Lounge",
+"photos": [
+"lea-01-black-white-lounge-sourire-au-salon",
+"lea-01-black-white-lounge-pose-frontale",
+"lea-01-black-white-lounge-jambes-croisees",
+"lea-01-black-white-lounge-alanguie-sur-le-canape",
+"lea-01-black-white-lounge-assise-en-majeste",
+"lea-01-black-white-lounge-main-sur-la-hanche",
+"lea-01-black-white-lounge-contre-jour-a-la-fenetre",
+"lea-01-black-white-lounge-rideaux-ouverts"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-12T14:42:58.000Z",
+"count": 8,
+"cover": "lea-01-black-white-lounge-sourire-au-salon"
+},
+{
 "slug": "lea-01-white-sunset",
 "name": "Léa 01 — White Sunset",
 "photos": [
@@ -20123,7 +20271,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 694
+"count": 702
 },
 {
 "name": "Vénus",
@@ -20371,6 +20519,10 @@
 {
 "slug": "lea-01-white-sunset-collection-privee",
 "name": "Léa 01 — White Sunset · Collection privée"
+},
+{
+"slug": "lea-01-black-white-lounge-collection-privee",
+"name": "Léa 01 — Black & White Lounge · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
