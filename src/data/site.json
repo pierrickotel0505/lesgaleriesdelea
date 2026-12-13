@@ -1,6 +1,262 @@
 {
 "photos": [
 {
+"slug": "lea-01-rust-leather-lumiere-dautomne",
+"img": "lea-01-rust-leather-lumiere-dautomne",
+"title": "Lumière d'automne",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans un hall baigné de soleil, lunettes noires à la main, Léa porte un pull rouille oversize, une mini-jupe en cuir bordée de dentelle et des cuissardes noires.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-regard-cuivre",
+"img": "lea-01-rust-leather-regard-cuivre",
+"title": "Regard cuivré",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, longues boucles cuivrées et créoles dorées, dans son pull en maille rouille sous une lumière dorée.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-entree-au-cafe",
+"img": "lea-01-rust-leather-entree-au-cafe",
+"title": "Entrée au café",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse un café rétro inondé de soleil, en pull rouille, jupe en cuir et dentelle et cuissardes noires froncées.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-les-yeux-baisses",
+"img": "lea-01-rust-leather-les-yeux-baisses",
+"title": "Les yeux baissés",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan de Léa, regard baissé et sourire discret, les boucles cuivrées tombant sur son pull rouille.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-devant-le-miroir",
+"img": "lea-01-rust-leather-devant-le-miroir",
+"title": "Devant le miroir",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Face à un grand miroir doré, Léa ajuste sa manche, en pull rouille, mini-jupe en cuir et cuissardes à talons.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-sourire-dore",
+"img": "lea-01-rust-leather-sourire-dore",
+"title": "Sourire doré",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa au sourire chaleureux, taches de rousseur et créoles dorées, dans la lumière douce d'un intérieur crème.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-douceur-de-fin-dapres-midi",
+"img": "lea-01-rust-leather-douceur-de-fin-dapres-midi",
+"title": "Douceur de fin d'après-midi",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit tête légèrement inclinée, ses longues boucles rousses encadrant le col de son pull en maille.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-pause-sur-les-marches",
+"img": "lea-01-rust-leather-pause-sur-les-marches",
+"title": "Pause sur les marches",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un escalier de pierre à rampe dorée, jambes croisées, Léa pose le menton dans la main en cuissardes noires.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-le-cabas-noir",
+"img": "lea-01-rust-leather-le-cabas-noir",
+"title": "Le cabas noir",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, cabas noir à la main, Léa se retourne vers l'objectif le long d'un mur de pierre strié de soleil.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-contre-la-fenetre",
+"img": "lea-01-rust-leather-contre-la-fenetre",
+"title": "Contre la fenêtre",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée au rebord d'une grande fenêtre ouverte sur les arbres d'automne, Léa tient ses lunettes de soleil du bout des doigts.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-le-canape-creme",
+"img": "lea-01-rust-leather-le-canape-creme",
+"title": "Le canapé crème",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord d'un canapé crème près de la cheminée, Léa étend ses jambes gainées de cuissardes, sac noir à ses côtés.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-un-regard-de-cote",
+"img": "lea-01-rust-leather-un-regard-de-cote",
+"title": "Un regard de côté",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa, regard malicieux tourné sur le côté, lèvres entrouvertes, devant des branches d'automne.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-le-banc-de-pierre",
+"img": "lea-01-rust-leather-le-banc-de-pierre",
+"title": "Le banc de pierre",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées sur un banc de pierre clair, Léa pose une main sur l'assise, en pull rouille et jupe en cuir.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-au-comptoir",
+"img": "lea-01-rust-leather-au-comptoir",
+"title": "Au comptoir",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée au comptoir doré d'un café, une jambe repliée, Léa pose avec son cabas noir et une tasse de café.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-sous-les-arcades",
+"img": "lea-01-rust-leather-sous-les-arcades",
+"title": "Sous les arcades",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche sous des arcades de pierre jonchées de feuilles mortes, cabas noir à la main et lunettes au bout des doigts.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-rust-leather-la-banquette-de-la-fenetre",
+"img": "lea-01-rust-leather-la-banquette-de-la-fenetre",
+"title": "La banquette de la fenêtre",
+"shoot": "Léa 01 — Rust & Leather",
+"shootSlug": "lea-01-rust-leather",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une banquette garnie de coussins près d'une fenêtre, Léa croise les jambes en cuissardes noires, plaid écossais à côté.",
+"aff": "",
+"date": "2026-12-13T20:41:54.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
 "slug": "lea-01-noel-au-coin-du-feu-tartan-et-noeud-de-satin",
 "img": "lea-01-noel-au-coin-du-feu-tartan-et-noeud-de-satin",
 "title": "Tartan et nœud de satin",
@@ -18429,6 +18685,34 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-rust-leather",
+"name": "Léa 01 — Rust & Leather",
+"photos": [
+"lea-01-rust-leather-lumiere-dautomne",
+"lea-01-rust-leather-regard-cuivre",
+"lea-01-rust-leather-entree-au-cafe",
+"lea-01-rust-leather-les-yeux-baisses",
+"lea-01-rust-leather-devant-le-miroir",
+"lea-01-rust-leather-sourire-dore",
+"lea-01-rust-leather-douceur-de-fin-dapres-midi",
+"lea-01-rust-leather-pause-sur-les-marches",
+"lea-01-rust-leather-le-cabas-noir",
+"lea-01-rust-leather-contre-la-fenetre",
+"lea-01-rust-leather-le-canape-creme",
+"lea-01-rust-leather-un-regard-de-cote",
+"lea-01-rust-leather-le-banc-de-pierre",
+"lea-01-rust-leather-au-comptoir",
+"lea-01-rust-leather-sous-les-arcades",
+"lea-01-rust-leather-la-banquette-de-la-fenetre"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-13T20:41:54.000Z",
+"count": 16,
+"cover": "lea-01-rust-leather-lumiere-dautomne"
+},
+{
 "slug": "lea-01-noel-au-coin-du-feu",
 "name": "Léa 01 — Noël au coin du feu",
 "photos": [
@@ -20589,7 +20873,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 720
+"count": 736
 },
 {
 "name": "Vénus",
