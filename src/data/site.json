@@ -1,6 +1,262 @@
 {
 "photos": [
 {
+"slug": "lea-01-dolce-vita-vue-sur-la-baie",
+"img": "lea-01-dolce-vita-vue-sur-la-baie",
+"title": "Vue sur la baie",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans une ruelle fleurie, ensemble bohème bleu ciel à volants, la mer et les collines en arrière-plan.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-promenade-dans-la-ruelle",
+"img": "lea-01-dolce-vita-promenade-dans-la-ruelle",
+"title": "Promenade dans la ruelle",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Marche au milieu d'une ruelle ocre, la jupe à volants soulevée d'une main, linge aux fenêtres et arche au fond.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 541,
+"h": 722,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-regard-par-dessus-lepaule",
+"img": "lea-01-dolce-vita-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "De dos contre une façade aux volets ouverts, sourire par-dessus l'épaule et boucles rousses en cascade.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 541,
+"h": 722,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-la-jupe-qui-virevolte",
+"img": "lea-01-dolce-vita-la-jupe-qui-virevolte",
+"title": "La jupe qui virevolte",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Sur une terrasse en pierre, elle fait tourner sa jupe bleu ciel brodée, sourire aux lèvres.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-pause-sur-les-marches",
+"img": "lea-01-dolce-vita-pause-sur-les-marches",
+"title": "Pause sur les marches",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une marche de pierre, la joue posée sur la main, top noué et jupe à volants.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 541,
+"h": 722,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-terrasse-aux-citrons",
+"img": "lea-01-dolce-vita-terrasse-aux-citrons",
+"title": "Terrasse aux citrons",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au pied d'une table de café dressée de citrons, sandales blanches et bougainvilliers fuchsia.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-fauteuil-en-rotin",
+"img": "lea-01-dolce-vita-fauteuil-en-rotin",
+"title": "Fauteuil en rotin",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Installée dans un fauteuil en rotin près des jarres, une main dans les cheveux, sous le soleil de l'après-midi.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-aperitif-face-a-la-mer",
+"img": "lea-01-dolce-vita-aperitif-face-a-la-mer",
+"title": "Apéritif face à la mer",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à une table en mosaïque avec un verre de vin blanc, la baie et les cyprès derrière elle.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1080,
+"h": 1440,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-sourire-sur-le-perron",
+"img": "lea-01-dolce-vita-sourire-sur-le-perron",
+"title": "Sourire sur le perron",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un perron ensoleillé, genoux relevés, un grand sourire sous ses boucles rousses.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-dans-la-ruelle-de-dos",
+"img": "lea-01-dolce-vita-dans-la-ruelle-de-dos",
+"title": "Dans la ruelle de dos",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Vue de dos dans une ruelle pavée bordée de pots en terre cuite et de bougainvilliers.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-pas-de-danse",
+"img": "lea-01-dolce-vita-pas-de-danse",
+"title": "Pas de danse",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Un pas de danse sur les dalles d'une cour fleurie, la jupe à volants qui s'ouvre en corolle.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-dos-nu-face-a-la-mer",
+"img": "lea-01-dolce-vita-dos-nu-face-a-la-mer",
+"title": "Dos nu face à la mer",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, le top ouvert dans le dos, regard vers l'objectif et la mer qui brille au bout de la ruelle.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-sous-les-bougainvilliers",
+"img": "lea-01-dolce-vita-sous-les-bougainvilliers",
+"title": "Sous les bougainvilliers",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Marche vers l'objectif dans une ruelle de pierre aux volets bleus, bougainvilliers en fleurs.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-escalier-du-vieux-village",
+"img": "lea-01-dolce-vita-escalier-du-vieux-village",
+"title": "Escalier du vieux village",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches d'un escalier de village, la tête dans la main, arche ocre en arrière-plan.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-sieste-sur-les-coussins",
+"img": "lea-01-dolce-vita-sieste-sur-les-coussins",
+"title": "Sieste sur les coussins",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur des coussins en lin, regard doux vers l'objectif, lumière chaude et tamisée.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1080,
+"h": 1443,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
+"slug": "lea-01-dolce-vita-taches-de-rousseur",
+"img": "lea-01-dolce-vita-taches-de-rousseur",
+"title": "Taches de rousseur",
+"shoot": "Léa 01 — Dolce Vita",
+"shootSlug": "lea-01-dolce-vita",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait allongée sur un tapis tressé, joue dans la main, taches de rousseur et médaille dorée.",
+"aff": "",
+"date": "2026-12-14T16:06:49.000Z",
+"w": 1080,
+"h": 1440,
+"priv": "lea-01-dolce-vita-collection-privee"
+},
+{
 "slug": "lea-01-pink-floral-beach-pause-sur-le-rocher",
 "img": "lea-01-pink-floral-beach-pause-sur-le-rocher",
 "title": "Pause sur le rocher",
@@ -18973,6 +19229,34 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-dolce-vita",
+"name": "Léa 01 — Dolce Vita",
+"photos": [
+"lea-01-dolce-vita-vue-sur-la-baie",
+"lea-01-dolce-vita-promenade-dans-la-ruelle",
+"lea-01-dolce-vita-regard-par-dessus-lepaule",
+"lea-01-dolce-vita-la-jupe-qui-virevolte",
+"lea-01-dolce-vita-pause-sur-les-marches",
+"lea-01-dolce-vita-terrasse-aux-citrons",
+"lea-01-dolce-vita-fauteuil-en-rotin",
+"lea-01-dolce-vita-aperitif-face-a-la-mer",
+"lea-01-dolce-vita-sourire-sur-le-perron",
+"lea-01-dolce-vita-dans-la-ruelle-de-dos",
+"lea-01-dolce-vita-pas-de-danse",
+"lea-01-dolce-vita-dos-nu-face-a-la-mer",
+"lea-01-dolce-vita-sous-les-bougainvilliers",
+"lea-01-dolce-vita-escalier-du-vieux-village",
+"lea-01-dolce-vita-sieste-sur-les-coussins",
+"lea-01-dolce-vita-taches-de-rousseur"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-14T16:06:49.000Z",
+"count": 16,
+"cover": "lea-01-dolce-vita-vue-sur-la-baie"
+},
+{
 "slug": "lea-01-pink-floral-beach",
 "name": "Léa 01 — Pink Floral Beach",
 "photos": [
@@ -21191,7 +21475,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 754
+"count": 770
 },
 {
 "name": "Vénus",
@@ -21447,6 +21731,10 @@
 {
 "slug": "lea-01-pink-floral-beach-collection-privee",
 "name": "Léa 01 — Pink Floral Beach · Collection privée"
+},
+{
+"slug": "lea-01-dolce-vita-collection-privee",
+"name": "Léa 01 — Dolce Vita · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
