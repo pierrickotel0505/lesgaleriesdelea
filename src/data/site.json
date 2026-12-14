@@ -1,6 +1,134 @@
 {
 "photos": [
 {
+"slug": "lea-01-pink-floral-beach-pause-sur-le-rocher",
+"img": "lea-01-pink-floral-beach-pause-sur-le-rocher",
+"title": "Pause sur le rocher",
+"shoot": "Léa 01 — Pink Floral Beach",
+"shootSlug": "lea-01-pink-floral-beach",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, assise sur un gros rocher face à la mer, en bikini fleuri rose poudré, la main sous le menton.",
+"aff": "",
+"date": "2026-12-14T06:11:36.000Z",
+"w": 1080,
+"h": 1202,
+"priv": "lea-01-pink-floral-beach-collection-privee"
+},
+{
+"slug": "lea-01-pink-floral-beach-dans-les-vagues",
+"img": "lea-01-pink-floral-beach-dans-les-vagues",
+"title": "Dans les vagues",
+"shoot": "Léa 01 — Pink Floral Beach",
+"shootSlug": "lea-01-pink-floral-beach",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance dans l'eau claire de la crique en bikini fleuri rose, ses boucles rousses au vent.",
+"aff": "",
+"date": "2026-12-14T06:11:36.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-floral-beach-collection-privee"
+},
+{
+"slug": "lea-01-pink-floral-beach-sur-la-serviette-rayee",
+"img": "lea-01-pink-floral-beach-sur-la-serviette-rayee",
+"title": "Sur la serviette rayée",
+"shoot": "Léa 01 — Pink Floral Beach",
+"shootSlug": "lea-01-pink-floral-beach",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur une serviette rayée rose et blanche, en bikini fleuri, sourire tranquille face à l'objectif.",
+"aff": "",
+"date": "2026-12-14T06:11:36.000Z",
+"w": 1080,
+"h": 1202,
+"priv": "lea-01-pink-floral-beach-collection-privee"
+},
+{
+"slug": "lea-01-pink-floral-beach-marche-au-bord-de-leau",
+"img": "lea-01-pink-floral-beach-marche-au-bord-de-leau",
+"title": "Marche au bord de l'eau",
+"shoot": "Léa 01 — Pink Floral Beach",
+"shootSlug": "lea-01-pink-floral-beach",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche pieds nus le long du rivage en bikini fleuri rose poudré, sous un soleil méditerranéen.",
+"aff": "",
+"date": "2026-12-14T06:11:36.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-floral-beach-collection-privee"
+},
+{
+"slug": "lea-01-pink-floral-beach-appuyee-au-rocher",
+"img": "lea-01-pink-floral-beach-appuyee-au-rocher",
+"title": "Appuyée au rocher",
+"shoot": "Léa 01 — Pink Floral Beach",
+"shootSlug": "lea-01-pink-floral-beach",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'appuie contre un rocher, une main dans ses cheveux roux, en bikini fleuri rose sur la plage ensoleillée.",
+"aff": "",
+"date": "2026-12-14T06:11:36.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-floral-beach-collection-privee"
+},
+{
+"slug": "lea-01-pink-floral-beach-regard-par-dessus-lepaule",
+"img": "lea-01-pink-floral-beach-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Pink Floral Beach",
+"shootSlug": "lea-01-pink-floral-beach",
+"models": [
+"Léa 01"
+],
+"desc": "De dos sur le sable mouillé, Léa se retourne vers l'objectif en bikini fleuri rose poudré.",
+"aff": "",
+"date": "2026-12-14T06:11:36.000Z",
+"w": 1080,
+"h": 1202,
+"priv": "lea-01-pink-floral-beach-collection-privee"
+},
+{
+"slug": "lea-01-pink-floral-beach-face-a-lhorizon",
+"img": "lea-01-pink-floral-beach-face-a-lhorizon",
+"title": "Face à l'horizon",
+"shoot": "Léa 01 — Pink Floral Beach",
+"shootSlug": "lea-01-pink-floral-beach",
+"models": [
+"Léa 01"
+],
+"desc": "De profil au bord de l'eau, Léa contemple l'horizon en bikini fleuri rose, la crique en arrière-plan.",
+"aff": "",
+"date": "2026-12-14T06:11:36.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-floral-beach-collection-privee"
+},
+{
+"slug": "lea-01-pink-floral-beach-contre-les-rochers",
+"img": "lea-01-pink-floral-beach-contre-les-rochers",
+"title": "Contre les rochers",
+"shoot": "Léa 01 — Pink Floral Beach",
+"shootSlug": "lea-01-pink-floral-beach",
+"models": [
+"Léa 01"
+],
+"desc": "Debout contre les rochers de la crique, Léa pose en bikini fleuri rose poudré face à la mer calme.",
+"aff": "",
+"date": "2026-12-14T06:11:36.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-floral-beach-collection-privee"
+},
+{
 "slug": "lea-01-noel-au-coin-du-feu-tartan-rouge-et-sac-verni",
 "img": "lea-01-noel-au-coin-du-feu-tartan-rouge-et-sac-verni",
 "title": "Tartan rouge et sac verni",
@@ -18845,6 +18973,26 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-pink-floral-beach",
+"name": "Léa 01 — Pink Floral Beach",
+"photos": [
+"lea-01-pink-floral-beach-pause-sur-le-rocher",
+"lea-01-pink-floral-beach-dans-les-vagues",
+"lea-01-pink-floral-beach-sur-la-serviette-rayee",
+"lea-01-pink-floral-beach-marche-au-bord-de-leau",
+"lea-01-pink-floral-beach-appuyee-au-rocher",
+"lea-01-pink-floral-beach-regard-par-dessus-lepaule",
+"lea-01-pink-floral-beach-face-a-lhorizon",
+"lea-01-pink-floral-beach-contre-les-rochers"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-14T06:11:36.000Z",
+"count": 8,
+"cover": "lea-01-pink-floral-beach-pause-sur-le-rocher"
+},
+{
 "slug": "lea-01-noel-au-coin-du-feu",
 "name": "Léa 01 — Noël au coin du feu",
 "photos": [
@@ -21043,7 +21191,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 746
+"count": 754
 },
 {
 "name": "Vénus",
@@ -21295,6 +21443,10 @@
 {
 "slug": "lea-01-black-white-lounge-collection-privee",
 "name": "Léa 01 — Black & White Lounge · Collection privée"
+},
+{
+"slug": "lea-01-pink-floral-beach-collection-privee",
+"name": "Léa 01 — Pink Floral Beach · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
