@@ -1,6 +1,774 @@
 {
 "photos": [
 {
+"slug": "lea-01-pink-mezzanine-sur-la-rampe-de-lescalier",
+"img": "lea-01-pink-mezzanine-sur-la-rampe-de-lescalier",
+"title": "Sur la rampe de l'escalier",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la rampe en bois de l'escalier, jambes croisées, regard intense.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-escalier-en-fer-forge",
+"img": "lea-01-pink-mezzanine-escalier-en-fer-forge",
+"title": "Escalier en fer forgé",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en robe satinée rose, accoudée à une rampe en fer forgé, une jambe repliée.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-perchee-sous-la-verriere",
+"img": "lea-01-pink-mezzanine-perchee-sous-la-verriere",
+"title": "Perchée sous la verrière",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa perchée sur la rambarde de la mezzanine, sous le velux, en sandales noires.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-sur-la-marche",
+"img": "lea-01-pink-mezzanine-sur-la-marche",
+"title": "Sur la marche",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la rampe, une main sur la marche en bois, regard par-dessus l'épaule.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-le-dos-lace",
+"img": "lea-01-pink-mezzanine-le-dos-lace",
+"title": "Le dos lacé",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos en robe rose lacée, accoudée à la rampe d'un escalier en pierre.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-jambes-croisees-sur-la-rampe",
+"img": "lea-01-pink-mezzanine-jambes-croisees-sur-la-rampe",
+"title": "Jambes croisées sur la rampe",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la rambarde, jambes croisées, dans la lumière chaude du loft.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1535,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-au-dessus-du-vide",
+"img": "lea-01-pink-mezzanine-au-dessus-du-vide",
+"title": "Au-dessus du vide",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la balustrade de la mezzanine, regard de biais, plantes suspendues derrière elle.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1535,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-penchee-sur-la-rampe",
+"img": "lea-01-pink-mezzanine-penchee-sur-la-rampe",
+"title": "Penchée sur la rampe",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa penchée sur la rampe en bois, en appui sur un bras, regard direct.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-sous-le-velux",
+"img": "lea-01-pink-mezzanine-sous-le-velux",
+"title": "Sous le velux",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la rambarde, sous le velux, une main posée sur la poutre.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-robe-fluide-en-voile",
+"img": "lea-01-pink-mezzanine-robe-fluide-en-voile",
+"title": "Robe fluide en voile",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en robe longue rose en voile, assise de profil sur la rampe d'un escalier classique.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-rose-satine",
+"img": "lea-01-pink-mezzanine-rose-satine",
+"title": "Rose satiné",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en robe satinée rose, accoudée à la rampe en fer forgé, regard posé.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-regard-par-dessus-lepaule",
+"img": "lea-01-pink-mezzanine-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois quarts dos sur la rambarde, regard par-dessus l'épaule.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1025,
+"h": 1535,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-dos-nu",
+"img": "lea-01-pink-mezzanine-dos-nu",
+"title": "Dos nu",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos, assise sur la rampe d'un escalier classique, robe rose dos-nu.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-accoudee-a-la-balustrade",
+"img": "lea-01-pink-mezzanine-accoudee-a-la-balustrade",
+"title": "Accoudée à la balustrade",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à la balustrade de la mezzanine, une jambe repliée, regard direct.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-pause-sur-les-marches",
+"img": "lea-01-pink-mezzanine-pause-sur-les-marches",
+"title": "Pause sur les marches",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur les marches en bois, la main dans ses boucles rousses.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-au-pied-de-lescalier",
+"img": "lea-01-pink-mezzanine-au-pied-de-lescalier",
+"title": "Au pied de l'escalier",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la rambarde au pied de l'escalier, jambes croisées, regard franc.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-pull-creme",
+"img": "lea-01-pink-mezzanine-pull-creme",
+"title": "Pull crème",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché de Léa en pull crème, la joue dans la main, taches de rousseur au soleil.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-lumiere-doree",
+"img": "lea-01-pink-mezzanine-lumiere-doree",
+"title": "Lumière dorée",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la rambarde de l'escalier, baignée de lumière dorée.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-montee-descalier",
+"img": "lea-01-pink-mezzanine-montee-descalier",
+"title": "Montée d'escalier",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à la rampe en haut des marches, regard par-dessus l'épaule.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-le-loft-ensoleille",
+"img": "lea-01-pink-mezzanine-le-loft-ensoleille",
+"title": "Le loft ensoleillé",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos au milieu de la mezzanine, se retournant vers l'objectif.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-allongee-sur-le-lit",
+"img": "lea-01-pink-mezzanine-allongee-sur-le-lit",
+"title": "Allongée sur le lit",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa allongée sur le lit au plaid crème, une main dans les cheveux.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-pensive-sur-la-rambarde",
+"img": "lea-01-pink-mezzanine-pensive-sur-la-rambarde",
+"title": "Pensive sur la rambarde",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la rambarde, la joue dans la main, regard rêveur.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-au-bord-du-lit",
+"img": "lea-01-pink-mezzanine-au-bord-du-lit",
+"title": "Au bord du lit",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord du lit, une main sur le plaid, regard droit.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-mezzanine-sous-la-verriere",
+"img": "lea-01-pink-mezzanine-sous-la-verriere",
+"title": "Sous la verrière",
+"shoot": "Léa 01 — Pink Mezzanine",
+"shootSlug": "lea-01-pink-mezzanine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la balustrade sous la verrière, un genou relevé, regard vers la lumière.",
+"aff": "",
+"date": "2026-12-15T15:41:07.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-pink-mezzanine-collection-privee"
+},
+{
+"slug": "lea-01-pink-loft-le-sourire-dans-les-boucles",
+"img": "lea-01-pink-loft-le-sourire-dans-les-boucles",
+"title": "Le sourire dans les boucles",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en mini-robe rose dos-nu, une main dans ses boucles rousses, rit devant la porte blanche du loft.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-premiers-pas-dans-le-loft",
+"img": "lea-01-pink-loft-premiers-pas-dans-le-loft",
+"title": "Premiers pas dans le loft",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance d'un pas léger en robe rose et sandales noires, entre le tabouret et l'échelle en bois.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-penchee-sur-la-mezzanine",
+"img": "lea-01-pink-loft-penchee-sur-la-mezzanine",
+"title": "Penchée sur la mezzanine",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se penche sur la rambarde de la mezzanine, un pied sur l'échelle, sourire en coin.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-assise-au-bord-du-lit",
+"img": "lea-01-pink-loft-assise-au-bord-du-lit",
+"title": "Assise au bord du lit",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord du lit en lin, jambes croisées, sous la charpente en bois clair.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-sur-le-coffre-en-bois",
+"img": "lea-01-pink-loft-sur-le-coffre-en-bois",
+"title": "Sur le coffre en bois",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un coffre en bois au pied du lit, regard franc et sourire doux.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-derriere-la-balustrade",
+"img": "lea-01-pink-loft-derriere-la-balustrade",
+"title": "Derrière la balustrade",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout derrière la balustrade en bois brut de la mezzanine, mains posées sur la poutre.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-pause-sur-le-tabouret",
+"img": "lea-01-pink-loft-pause-sur-le-tabouret",
+"title": "Pause sur le tabouret",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le tabouret noir, jambes croisées, souriante devant l'échelle du loft.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-sous-les-combles",
+"img": "lea-01-pink-loft-sous-les-combles",
+"title": "Sous les combles",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout sous la charpente, une main sur la rampe, la chambre en arrière-plan.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-sur-lechelle-de-meunier",
+"img": "lea-01-pink-loft-sur-lechelle-de-meunier",
+"title": "Sur l'échelle de meunier",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa grimpe l'échelle en bois de la mezzanine et se retourne vers l'objectif.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-le-menton-dans-la-main",
+"img": "lea-01-pink-loft-le-menton-dans-la-main",
+"title": "Le menton dans la main",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le tabouret, le menton dans les mains, regard rieur.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-accoudee-a-la-mezzanine",
+"img": "lea-01-pink-loft-accoudee-a-la-mezzanine",
+"title": "Accoudée à la mezzanine",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à la balustrade de la mezzanine, la tête posée sur la main, sourire lumineux.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-au-bord-du-grand-lit",
+"img": "lea-01-pink-loft-au-bord-du-grand-lit",
+"title": "Au bord du grand lit",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le grand lit en lin beige, mains posées de chaque côté, rire franc.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-contre-lechelle",
+"img": "lea-01-pink-loft-contre-lechelle",
+"title": "Contre l'échelle",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée à l'échelle en bois, une main sur un barreau, pose détendue.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-eclat-de-joie",
+"img": "lea-01-pink-loft-eclat-de-joie",
+"title": "Éclat de joie",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa lève un bras et une jambe dans un grand éclat de rire, boucles en mouvement.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-bonjour-den-haut",
+"img": "lea-01-pink-loft-bonjour-den-haut",
+"title": "Bonjour d'en haut",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa salue de la main depuis la mezzanine, penchée sur la rambarde en bois.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-la-danse-du-loft",
+"img": "lea-01-pink-loft-la-danse-du-loft",
+"title": "La danse du loft",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa danse sur la pointe d'un talon, un bras levé, au milieu du loft.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-reverie-sur-la-rambarde",
+"img": "lea-01-pink-loft-reverie-sur-la-rambarde",
+"title": "Rêverie sur la rambarde",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à la rambarde, la joue dans la main, regard tendre vers l'objectif.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-face-a-lobjectif",
+"img": "lea-01-pink-loft-face-a-lobjectif",
+"title": "Face à l'objectif",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout face à l'objectif, mains sur les hanches, en robe rose et sandales à lanières.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-assise-sur-le-parquet",
+"img": "lea-01-pink-loft-assise-sur-le-parquet",
+"title": "Assise sur le parquet",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le parquet clair, jambes allongées, appuyée sur les mains.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-les-mains-dans-les-cheveux",
+"img": "lea-01-pink-loft-les-mains-dans-les-cheveux",
+"title": "Les mains dans les cheveux",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout, les deux mains dans ses boucles rousses, sourire aux lèvres.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-allongee-le-menton-dans-les-mains",
+"img": "lea-01-pink-loft-allongee-le-menton-dans-les-mains",
+"title": "Allongée, le menton dans les mains",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa allongée sur le ventre sur le lit, chevilles croisées en l'air, sourire espiègle.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-dimanche-sous-la-charpente",
+"img": "lea-01-pink-loft-dimanche-sous-la-charpente",
+"title": "Dimanche sous la charpente",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa étendue sur le lit en lin, une main derrière la tête, au calme sous les poutres.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-douceur-du-matin",
+"img": "lea-01-pink-loft-douceur-du-matin",
+"title": "Douceur du matin",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa allongée sur le côté, la tête sur l'oreiller, sourire paisible.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-pink-loft-sous-la-fenetre-de-toit",
+"img": "lea-01-pink-loft-sous-la-fenetre-de-toit",
+"title": "Sous la fenêtre de toit",
+"shoot": "Léa 01 — Pink Loft",
+"shootSlug": "lea-01-pink-loft",
+"models": [
+"Léa 01"
+],
+"desc": "Léa près de la balustrade, une main tendue vers la lumière du velux.",
+"aff": "",
+"date": "2026-12-15T15:40:59.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-green-morning-lumiere-du-matin",
 "img": "lea-01-green-morning-lumiere-du-matin",
 "title": "Lumière du matin",
@@ -19949,6 +20717,78 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-pink-mezzanine",
+"name": "Léa 01 — Pink Mezzanine",
+"photos": [
+"lea-01-pink-mezzanine-sur-la-rampe-de-lescalier",
+"lea-01-pink-mezzanine-escalier-en-fer-forge",
+"lea-01-pink-mezzanine-perchee-sous-la-verriere",
+"lea-01-pink-mezzanine-sur-la-marche",
+"lea-01-pink-mezzanine-le-dos-lace",
+"lea-01-pink-mezzanine-jambes-croisees-sur-la-rampe",
+"lea-01-pink-mezzanine-au-dessus-du-vide",
+"lea-01-pink-mezzanine-penchee-sur-la-rampe",
+"lea-01-pink-mezzanine-sous-le-velux",
+"lea-01-pink-mezzanine-robe-fluide-en-voile",
+"lea-01-pink-mezzanine-rose-satine",
+"lea-01-pink-mezzanine-regard-par-dessus-lepaule",
+"lea-01-pink-mezzanine-dos-nu",
+"lea-01-pink-mezzanine-accoudee-a-la-balustrade",
+"lea-01-pink-mezzanine-pause-sur-les-marches",
+"lea-01-pink-mezzanine-au-pied-de-lescalier",
+"lea-01-pink-mezzanine-pull-creme",
+"lea-01-pink-mezzanine-lumiere-doree",
+"lea-01-pink-mezzanine-montee-descalier",
+"lea-01-pink-mezzanine-le-loft-ensoleille",
+"lea-01-pink-mezzanine-allongee-sur-le-lit",
+"lea-01-pink-mezzanine-pensive-sur-la-rambarde",
+"lea-01-pink-mezzanine-au-bord-du-lit",
+"lea-01-pink-mezzanine-sous-la-verriere"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-15T15:41:07.000Z",
+"count": 24,
+"cover": "lea-01-pink-mezzanine-sur-la-rampe-de-lescalier"
+},
+{
+"slug": "lea-01-pink-loft",
+"name": "Léa 01 — Pink Loft",
+"photos": [
+"lea-01-pink-loft-le-sourire-dans-les-boucles",
+"lea-01-pink-loft-premiers-pas-dans-le-loft",
+"lea-01-pink-loft-penchee-sur-la-mezzanine",
+"lea-01-pink-loft-assise-au-bord-du-lit",
+"lea-01-pink-loft-sur-le-coffre-en-bois",
+"lea-01-pink-loft-derriere-la-balustrade",
+"lea-01-pink-loft-pause-sur-le-tabouret",
+"lea-01-pink-loft-sous-les-combles",
+"lea-01-pink-loft-sur-lechelle-de-meunier",
+"lea-01-pink-loft-le-menton-dans-la-main",
+"lea-01-pink-loft-accoudee-a-la-mezzanine",
+"lea-01-pink-loft-au-bord-du-grand-lit",
+"lea-01-pink-loft-contre-lechelle",
+"lea-01-pink-loft-eclat-de-joie",
+"lea-01-pink-loft-bonjour-den-haut",
+"lea-01-pink-loft-la-danse-du-loft",
+"lea-01-pink-loft-reverie-sur-la-rambarde",
+"lea-01-pink-loft-face-a-lobjectif",
+"lea-01-pink-loft-assise-sur-le-parquet",
+"lea-01-pink-loft-les-mains-dans-les-cheveux",
+"lea-01-pink-loft-allongee-le-menton-dans-les-mains",
+"lea-01-pink-loft-dimanche-sous-la-charpente",
+"lea-01-pink-loft-douceur-du-matin",
+"lea-01-pink-loft-sous-la-fenetre-de-toit"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-15T15:40:59.000Z",
+"count": 24,
+"cover": "lea-01-pink-loft-le-sourire-dans-les-boucles"
+},
+{
 "slug": "lea-01-green-morning",
 "name": "Léa 01 — Green Morning",
 "photos": [
@@ -22252,7 +23092,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 815
+"count": 863
 },
 {
 "name": "Vénus",
@@ -22512,6 +23352,10 @@
 {
 "slug": "lea-01-dolce-vita-collection-privee",
 "name": "Léa 01 — Dolce Vita · Collection privée"
+},
+{
+"slug": "lea-01-pink-mezzanine-collection-privee",
+"name": "Léa 01 — Pink Mezzanine · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
