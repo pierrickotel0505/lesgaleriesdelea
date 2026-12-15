@@ -1,6 +1,726 @@
 {
 "photos": [
 {
+"slug": "lea-01-green-morning-lumiere-du-matin",
+"img": "lea-01-green-morning-lumiere-du-matin",
+"title": "Lumière du matin",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en robe verte, assise sur le rebord de la fenêtre, la main dans ses boucles rousses, baignée de soleil.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-le-secret-de-la-veranda",
+"img": "lea-01-green-morning-le-secret-de-la-veranda",
+"title": "Le secret de la véranda",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le tapis de jute, un doigt sur les lèvres, Léa joue la complicité dans la véranda ensoleillée.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-lhortensia-bleu",
+"img": "lea-01-green-morning-lhortensia-bleu",
+"title": "L'hortensia bleu",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Perchée sur le rebord de la fenêtre, Léa cache un œil derrière un hortensia bleu, pieds nus et sourire espiègle.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-sur-le-pas-de-la-porte",
+"img": "lea-01-green-morning-sur-le-pas-de-la-porte",
+"title": "Sur le pas de la porte",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'appuie à la porte-fenêtre ouverte sur le jardin, robe verte et pieds nus sur la marche de pierre.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-accoudee-au-gueridon",
+"img": "lea-01-green-morning-accoudee-au-gueridon",
+"title": "Accoudée au guéridon",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Le visage dans les mains, Léa s'accoude au guéridon ancien près d'un bouquet d'hortensias blancs.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-rire-retenu",
+"img": "lea-01-green-morning-rire-retenu",
+"title": "Rire retenu",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près des fenêtres, Léa retient un rire, la main près du visage, dans sa robe verte nouée à la taille.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-confidence-sur-la-bergere",
+"img": "lea-01-green-morning-confidence-sur-la-bergere",
+"title": "Confidence sur la bergère",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la bergère fleurie, Léa pose un doigt sur ses lèvres, regard complice vers l'objectif.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-jeu-de-regard",
+"img": "lea-01-green-morning-jeu-de-regard",
+"title": "Jeu de regard",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches du perron, Léa forme des lunettes avec ses doigts, entre lierre et géraniums.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-derriere-la-vitre",
+"img": "lea-01-green-morning-derriere-la-vitre",
+"title": "Derrière la vitre",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit derrière les petits carreaux de la porte-fenêtre, les mains posées sur le verre.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-petale-bleu",
+"img": "lea-01-green-morning-petale-bleu",
+"title": "Pétale bleu",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise en tailleur sur le tapis, Léa tient un pétale d'hortensia bleu et regarde l'objectif.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-eclat-de-rire",
+"img": "lea-01-green-morning-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans la véranda, Léa éclate de rire, une main devant la bouche, l'autre sur le rebord.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-assise-sur-le-tapis",
+"img": "lea-01-green-morning-assise-sur-le-tapis",
+"title": "Assise sur le tapis",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Agenouillée sur le tapis de jute, Léa rit en replaçant une mèche, robe verte et lumière dorée.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-coup-d-il-par-dessus-lepaule",
+"img": "lea-01-green-morning-coup-d-il-par-dessus-lepaule",
+"title": "Coup d'œil par-dessus l'épaule",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Dans l'encadrement de la porte couverte de lierre, Léa se retourne vers l'objectif en souriant.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-sur-la-bergere",
+"img": "lea-01-green-morning-sur-la-bergere",
+"title": "Sur la bergère",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Perchée sur la bergère ancienne, un genou relevé, Léa pose avec assurance dans sa robe verte.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-au-bord-du-gueridon",
+"img": "lea-01-green-morning-au-bord-du-gueridon",
+"title": "Au bord du guéridon",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'assoit sur le guéridon près des fenêtres, jambes croisées et sourire lumineux.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-fleur-des-marches",
+"img": "lea-01-green-morning-fleur-des-marches",
+"title": "Fleur des marches",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches de pierre du jardin, Léa respire une fleur blanche, les boucles au soleil.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-porte-entrouverte",
+"img": "lea-01-green-morning-porte-entrouverte",
+"title": "Porte entrouverte",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'appuie contre la porte-fenêtre ouverte, entre lierre et géraniums rouges en pot.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-joie-au-sol",
+"img": "lea-01-green-morning-joie-au-sol",
+"title": "Joie au sol",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le tapis, appuyée sur une main, Léa rit aux éclats dans la véranda lumineuse.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-a-califourchon",
+"img": "lea-01-green-morning-a-califourchon",
+"title": "À califourchon",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise à l'envers sur la bergère, les bras sur le dossier, Léa fixe l'objectif d'un regard franc.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-au-balcon-de-pierre",
+"img": "lea-01-green-morning-au-balcon-de-pierre",
+"title": "Au balcon de pierre",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la balustrade de pierre de la terrasse, Léa ferme les yeux sous le soleil.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-bras-ouverts",
+"img": "lea-01-green-morning-bras-ouverts",
+"title": "Bras ouverts",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus sur la terrasse, Léa ouvre grand les bras devant la porte encadrée de lierre.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-sur-la-balustrade",
+"img": "lea-01-green-morning-sur-la-balustrade",
+"title": "Sur la balustrade",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la balustrade de pierre, Léa lève un bras vers le ciel en riant.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-setirer-au-soleil",
+"img": "lea-01-green-morning-setirer-au-soleil",
+"title": "S'étirer au soleil",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Sur la marche du perron, Léa s'étire les bras levés, la porte-fenêtre ouverte derrière elle.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-pause-sur-les-marches",
+"img": "lea-01-green-morning-pause-sur-les-marches",
+"title": "Pause sur les marches",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches de pierre de la terrasse fleurie, Léa sourit, robe verte et pieds nus.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-contre-la-balustrade",
+"img": "lea-01-green-morning-contre-la-balustrade",
+"title": "Contre la balustrade",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée à la balustrade fleurie, Léa se retourne vers l'objectif, cheveux roux au vent.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-promenade-au-jardin",
+"img": "lea-01-green-morning-promenade-au-jardin",
+"title": "Promenade au jardin",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche pieds nus sur les dalles de la terrasse, devant la façade de pierre couverte de lierre.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-sur-le-muret",
+"img": "lea-01-green-morning-sur-le-muret",
+"title": "Sur le muret",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le muret de pierre, une jambe repliée, Léa savoure le soleil du matin.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-rire-en-terrasse",
+"img": "lea-01-green-morning-rire-en-terrasse",
+"title": "Rire en terrasse",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la balustrade, la tête en arrière, Léa rit au milieu des pots de géraniums.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-bienvenue",
+"img": "lea-01-green-morning-bienvenue",
+"title": "Bienvenue",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tient la porte-fenêtre ouverte, main sur la hanche, sourire accueillant.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-cafe-a-la-fenetre",
+"img": "lea-01-green-morning-cafe-a-la-fenetre",
+"title": "Café à la fenêtre",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le rebord de la fenêtre, une tasse à la main, Léa profite d'un matin tranquille.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-tasse-et-hortensias",
+"img": "lea-01-green-morning-tasse-et-hortensias",
+"title": "Tasse et hortensias",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise près des hortensias bleus, Léa tient sa tasse et sourit dans la lumière douce.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-lecture-sur-la-bergere",
+"img": "lea-01-green-morning-lecture-sur-la-bergere",
+"title": "Lecture sur la bergère",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Blottie dans la bergère avec un gilet crème et un livre, Léa lève les yeux vers l'objectif.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-seuil-fleuri",
+"img": "lea-01-green-morning-seuil-fleuri",
+"title": "Seuil fleuri",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur le seuil, une main sur le chambranle, Léa pose entre lierre et fleurs blanches.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-les-marches-du-perron",
+"img": "lea-01-green-morning-les-marches-du-perron",
+"title": "Les marches du perron",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches de pierre, Léa s'appuie sur ses mains et sourit au soleil.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-pres-de-la-fenetre",
+"img": "lea-01-green-morning-pres-de-la-fenetre",
+"title": "Près de la fenêtre",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près du rebord de fenêtre, Léa joue avec ses boucles dans la véranda baignée de lumière.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-lecture-au-sol",
+"img": "lea-01-green-morning-lecture-au-sol",
+"title": "Lecture au sol",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le ventre sur le tapis, un livre ouvert devant elle, Léa sourit, pieds en l'air.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-cheveux-en-eventail",
+"img": "lea-01-green-morning-cheveux-en-eventail",
+"title": "Cheveux en éventail",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le dos, ses boucles rousses étalées sur le tapis, Léa regarde vers l'objectif.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-reverie",
+"img": "lea-01-green-morning-reverie",
+"title": "Rêverie",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le côté, la tête dans la main, Léa rêvasse dans la véranda ensoleillée.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-menton-dans-les-mains",
+"img": "lea-01-green-morning-menton-dans-les-mains",
+"title": "Menton dans les mains",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le ventre, le menton dans les mains, Léa fixe l'objectif avec douceur.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-sieste-en-terrasse",
+"img": "lea-01-green-morning-sieste-en-terrasse",
+"title": "Sieste en terrasse",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le tapis devant la terrasse, les bras derrière la tête, Léa ferme les yeux.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-regard-en-coin",
+"img": "lea-01-green-morning-regard-en-coin",
+"title": "Regard en coin",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le tapis, la joue dans la main, Léa jette un regard malicieux vers l'objectif.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-brin-dhortensia",
+"img": "lea-01-green-morning-brin-dhortensia",
+"title": "Brin d'hortensia",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le dos, Léa tient une fleur d'hortensia blanc au-dessus d'elle en souriant.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-sur-le-coussin-de-lin",
+"img": "lea-01-green-morning-sur-le-coussin-de-lin",
+"title": "Sur le coussin de lin",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à un coussin de lin, Léa se repose sur le tapis, le regard doux.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-rire-au-soleil",
+"img": "lea-01-green-morning-rire-au-soleil",
+"title": "Rire au soleil",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le dos sur le tapis de jute, Léa rit, une main dans ses cheveux.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-green-morning-pieds-en-lair",
+"img": "lea-01-green-morning-pieds-en-lair",
+"title": "Pieds en l'air",
+"shoot": "Léa 01 — Green Morning",
+"shootSlug": "lea-01-green-morning",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le ventre, les pieds croisés en l'air, Léa sourit dans la lumière du matin.",
+"aff": "",
+"date": "2026-12-15T08:43:53.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-dolce-vita-vue-sur-la-baie",
 "img": "lea-01-dolce-vita-vue-sur-la-baie",
 "title": "Vue sur la baie",
@@ -19229,6 +19949,63 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-green-morning",
+"name": "Léa 01 — Green Morning",
+"photos": [
+"lea-01-green-morning-lumiere-du-matin",
+"lea-01-green-morning-le-secret-de-la-veranda",
+"lea-01-green-morning-lhortensia-bleu",
+"lea-01-green-morning-sur-le-pas-de-la-porte",
+"lea-01-green-morning-accoudee-au-gueridon",
+"lea-01-green-morning-rire-retenu",
+"lea-01-green-morning-confidence-sur-la-bergere",
+"lea-01-green-morning-jeu-de-regard",
+"lea-01-green-morning-derriere-la-vitre",
+"lea-01-green-morning-petale-bleu",
+"lea-01-green-morning-eclat-de-rire",
+"lea-01-green-morning-assise-sur-le-tapis",
+"lea-01-green-morning-coup-d-il-par-dessus-lepaule",
+"lea-01-green-morning-sur-la-bergere",
+"lea-01-green-morning-au-bord-du-gueridon",
+"lea-01-green-morning-fleur-des-marches",
+"lea-01-green-morning-porte-entrouverte",
+"lea-01-green-morning-joie-au-sol",
+"lea-01-green-morning-a-califourchon",
+"lea-01-green-morning-au-balcon-de-pierre",
+"lea-01-green-morning-bras-ouverts",
+"lea-01-green-morning-sur-la-balustrade",
+"lea-01-green-morning-setirer-au-soleil",
+"lea-01-green-morning-pause-sur-les-marches",
+"lea-01-green-morning-contre-la-balustrade",
+"lea-01-green-morning-promenade-au-jardin",
+"lea-01-green-morning-sur-le-muret",
+"lea-01-green-morning-rire-en-terrasse",
+"lea-01-green-morning-bienvenue",
+"lea-01-green-morning-cafe-a-la-fenetre",
+"lea-01-green-morning-tasse-et-hortensias",
+"lea-01-green-morning-lecture-sur-la-bergere",
+"lea-01-green-morning-seuil-fleuri",
+"lea-01-green-morning-les-marches-du-perron",
+"lea-01-green-morning-pres-de-la-fenetre",
+"lea-01-green-morning-lecture-au-sol",
+"lea-01-green-morning-cheveux-en-eventail",
+"lea-01-green-morning-reverie",
+"lea-01-green-morning-menton-dans-les-mains",
+"lea-01-green-morning-sieste-en-terrasse",
+"lea-01-green-morning-regard-en-coin",
+"lea-01-green-morning-brin-dhortensia",
+"lea-01-green-morning-sur-le-coussin-de-lin",
+"lea-01-green-morning-rire-au-soleil",
+"lea-01-green-morning-pieds-en-lair"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-15T08:43:53.000Z",
+"count": 45,
+"cover": "lea-01-green-morning-lumiere-du-matin"
+},
+{
 "slug": "lea-01-dolce-vita",
 "name": "Léa 01 — Dolce Vita",
 "photos": [
@@ -21475,7 +22252,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 770
+"count": 815
 },
 {
 "name": "Vénus",
