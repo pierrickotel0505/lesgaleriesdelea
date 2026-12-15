@@ -26,6 +26,50 @@
     "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
   },
   {
+    "slug": "pack-pink-loft",
+    "name": "Pack Pink Loft",
+    "tagline": "Mini-robe rose, sandales noires et loft en bois sous les combles : une série mode IA joyeuse et lumineuse",
+    "price": "7 €",
+    "url": "https://payhip.com/b/08Ndg",
+    "cover": "lea-01-pink-loft-le-sourire-dans-les-boucles",
+    "shootSlug": "lea-01-pink-loft",
+    "format": "Guide PDF · 10 pages",
+    "intro": "La méthode utilisée pour le shooting Pink Loft : une mini-robe rose pâle dos-nu, des sandales noires à lanières, un loft sous les combles avec charpente apparente, échelle de meunier et mezzanine, et une lumière chaude d'intérieur. Une série souriante et spontanée, avec le même personnage et la même tenue sur 24 images.",
+    "includes": [
+      "Méthode de cohérence en 4 étapes",
+      "Fiches personnage, tenue, décor et lumière",
+      "Un prompt maître réutilisable",
+      "10 prompts prêts à l'emploi, une pose chacun",
+      "Planche 4 poses et variante « soirée cosy »",
+      "Un prompt vidéo pour animer une image",
+      "Kit de publication Pinterest et Instagram",
+      "Les erreurs courantes et leurs corrections"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
+  },
+  {
+    "slug": "pack-pink-mezzanine",
+    "name": "Pack Pink Mezzanine",
+    "tagline": "Robe rose ajustée, escalier et mezzanine en bois sous verrière : une série mode IA glamour et chic",
+    "price": "7 €",
+    "url": "https://payhip.com/b/HrIpY",
+    "cover": "lea-01-pink-mezzanine-perchee-sous-la-verriere",
+    "shootSlug": "lea-01-pink-mezzanine",
+    "format": "Guide PDF · 10 pages",
+    "intro": "La méthode utilisée pour le shooting Pink Mezzanine : une mini-robe rose drapée dos-nu, des sandales noires à lanières, une mezzanine en bois blond avec rambarde à câbles, un escalier ouvert, une verrière et des plantes suspendues. Une série glamour au regard intense, avec le même personnage et la même lumière dorée sur 24 images, plus deux variantes classiques (escalier en fer forgé, robe longue en voile).",
+    "includes": [
+      "Méthode de cohérence en 4 étapes",
+      "Fiches personnage, tenue, décor et lumière",
+      "Un prompt maître réutilisable",
+      "10 prompts prêts à l'emploi, une pose chacun",
+      "Planche 4 poses et variante « escalier classique »",
+      "Un prompt vidéo pour animer une image",
+      "Kit de publication Pinterest et Instagram",
+      "Les erreurs courantes et leurs corrections"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
+  },
+  {
     "slug": "pack-green-morning",
     "name": "Pack Green Morning",
     "tagline": "Robe verte, véranda ensoleillée et lumière du matin : une série mode IA cohérente",
