@@ -1,6 +1,102 @@
 {
 "photos": [
 {
+"slug": "lea-01-yellow-sunshine-assise-au-bord-de-la-piscine",
+"img": "lea-01-yellow-sunshine-assise-au-bord-de-la-piscine",
+"title": "Assise au bord de la piscine",
+"shoot": "Léa 01 — Yellow Sunshine",
+"shootSlug": "lea-01-yellow-sunshine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la margelle en bikini jaune, cheveux roux bouclés, eau turquoise et jardin fleuri derrière elle.",
+"aff": "",
+"date": "2026-12-16T13:33:44.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-yellow-sunshine-collection-privee"
+},
+{
+"slug": "lea-01-yellow-sunshine-appuyee-sur-la-margelle",
+"img": "lea-01-yellow-sunshine-appuyee-sur-la-margelle",
+"title": "Appuyée sur la margelle",
+"shoot": "Léa 01 — Yellow Sunshine",
+"shootSlug": "lea-01-yellow-sunshine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en bikini jaune, appuyée sur le rebord de la piscine, bougainvilliers roses et mur de pierre en arrière-plan.",
+"aff": "",
+"date": "2026-12-16T13:33:44.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-yellow-sunshine-collection-privee"
+},
+{
+"slug": "lea-01-yellow-sunshine-la-main-dans-les-boucles",
+"img": "lea-01-yellow-sunshine-la-main-dans-les-boucles",
+"title": "La main dans les boucles",
+"shoot": "Léa 01 — Yellow Sunshine",
+"shootSlug": "lea-01-yellow-sunshine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout devant la piscine en bikini jaune, une main glissée dans ses boucles rousses, regard direct.",
+"aff": "",
+"date": "2026-12-16T13:33:44.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-yellow-sunshine-collection-privee"
+},
+{
+"slug": "lea-01-yellow-sunshine-contre-le-pilier-blanc",
+"img": "lea-01-yellow-sunshine-contre-le-pilier-blanc",
+"title": "Contre le pilier blanc",
+"shoot": "Léa 01 — Yellow Sunshine",
+"shootSlug": "lea-01-yellow-sunshine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en bikini jaune adossée à un pilier blanc de la villa, une main posée sur la pierre, piscine au soleil.",
+"aff": "",
+"date": "2026-12-16T13:33:44.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-yellow-sunshine-collection-privee"
+},
+{
+"slug": "lea-01-yellow-sunshine-pieds-nus-sur-la-terrasse",
+"img": "lea-01-yellow-sunshine-pieds-nus-sur-la-terrasse",
+"title": "Pieds nus sur la terrasse",
+"shoot": "Léa 01 — Yellow Sunshine",
+"shootSlug": "lea-01-yellow-sunshine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche pieds nus sur la terrasse en travertin le long de la piscine, bikini jaune et lumière dorée.",
+"aff": "",
+"date": "2026-12-16T13:33:44.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-yellow-sunshine-collection-privee"
+},
+{
+"slug": "lea-01-yellow-sunshine-le-sourire-de-la-riviera",
+"img": "lea-01-yellow-sunshine-le-sourire-de-la-riviera",
+"title": "Le sourire de la Riviera",
+"shoot": "Léa 01 — Yellow Sunshine",
+"shootSlug": "lea-01-yellow-sunshine",
+"models": [
+"Léa 01"
+],
+"desc": "Léa rit sous une arche de pierre fleurie, bikini jaune, la mer et la côte méditerranéenne derrière elle.",
+"aff": "",
+"date": "2026-12-16T13:33:44.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-yellow-sunshine-collection-privee"
+},
+{
 "slug": "lea-01-golden-wildflowers-la-robe-dans-le-vent",
 "img": "lea-01-golden-wildflowers-la-robe-dans-le-vent",
 "title": "La robe dans le vent",
@@ -21949,6 +22045,24 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-yellow-sunshine",
+"name": "Léa 01 — Yellow Sunshine",
+"photos": [
+"lea-01-yellow-sunshine-assise-au-bord-de-la-piscine",
+"lea-01-yellow-sunshine-appuyee-sur-la-margelle",
+"lea-01-yellow-sunshine-la-main-dans-les-boucles",
+"lea-01-yellow-sunshine-contre-le-pilier-blanc",
+"lea-01-yellow-sunshine-pieds-nus-sur-la-terrasse",
+"lea-01-yellow-sunshine-le-sourire-de-la-riviera"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-16T13:33:44.000Z",
+"count": 6,
+"cover": "lea-01-yellow-sunshine-assise-au-bord-de-la-piscine"
+},
+{
 "slug": "lea-01-golden-wildflowers",
 "name": "Léa 01 — Golden Wildflowers",
 "photos": [
@@ -24485,7 +24599,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 940
+"count": 946
 },
 {
 "name": "Vénus",
@@ -24769,6 +24883,10 @@
 {
 "slug": "lea-01-rose-blanc-collection-privee",
 "name": "Léa 01 — Rose & Blanc · Collection privée"
+},
+{
+"slug": "lea-01-yellow-sunshine-collection-privee",
+"name": "Léa 01 — Yellow Sunshine · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
