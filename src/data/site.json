@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-nuit-haussmann-la-tour-eiffel-au-crepuscule",
+"img": "lea-01-nuit-haussmann-la-tour-eiffel-au-crepuscule",
+"title": "La tour Eiffel au crépuscule",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sur un balcon haussmannien, body noir en dentelle, bas et masque, la tour Eiffel au loin dans le ciel rose.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-accoudee-au-balcon",
+"img": "lea-01-nuit-haussmann-accoudee-au-balcon",
+"title": "Accoudée au balcon",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à la rambarde en fer forgé, masque de dentelle et longues boucles rousses, toits de Paris au soleil couchant.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-fenetre-ouverte-sur-paris",
+"img": "lea-01-nuit-haussmann-fenetre-ouverte-sur-paris",
+"title": "Fenêtre ouverte sur Paris",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout dans l'encadrement d'une porte-fenêtre ouverte, body noir et bas à jarretelles, lumière dorée du soir.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-reflet-dans-le-miroir-dore",
+"img": "lea-01-nuit-haussmann-reflet-dans-le-miroir-dore",
+"title": "Reflet dans le miroir doré",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos devant un miroir doré, son reflet masqué dans la glace, salon parisien aux appliques allumées.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-balcon-a-lheure-bleue",
+"img": "lea-01-nuit-haussmann-balcon-a-lheure-bleue",
+"title": "Balcon à l'heure bleue",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa penchée sur le balcon au crépuscule, body en satin noir et bas, façades haussmanniennes en arrière-plan.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-au-dessus-du-boulevard",
+"img": "lea-01-nuit-haussmann-au-dessus-du-boulevard",
+"title": "Au-dessus du boulevard",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sur un balcon filant au-dessus d'un boulevard parisien, masque de dentelle et talons noirs.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-regard-derriere-le-masque",
+"img": "lea-01-nuit-haussmann-regard-derriere-le-masque",
+"title": "Regard derrière le masque",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa accoudée au balcon, regard derrière le masque de dentelle, boucles rousses sur le ciel rose.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-portrait-masque",
+"img": "lea-01-nuit-haussmann-portrait-masque",
+"title": "Portrait masqué",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa près de la fenêtre, masque de dentelle noire, body à bretelles et collier de perles.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-sur-le-lit-capitonne",
+"img": "lea-01-nuit-haussmann-sur-le-lit-capitonne",
+"title": "Sur le lit capitonné",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord d'un lit à tête de lit dorée, body noir et bas, chambre aux tons crème.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-le-fauteuil-dore",
+"img": "lea-01-nuit-haussmann-le-fauteuil-dore",
+"title": "Le fauteuil doré",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa jambes croisées dans un fauteuil doré, body noir et bas, salon parisien éclairé aux chandelles.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-le-deshabille-de-satin",
+"img": "lea-01-nuit-haussmann-le-deshabille-de-satin",
+"title": "Le déshabillé de satin",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa qui laisse glisser un déshabillé de satin noir devant la porte-fenêtre, bas à jarretelles et masque.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
+"slug": "lea-01-nuit-haussmann-devant-la-psyche",
+"img": "lea-01-nuit-haussmann-devant-la-psyche",
+"title": "Devant la psyché",
+"shoot": "Léa 01 — Nuit Haussmann",
+"shootSlug": "lea-01-nuit-haussmann",
+"models": [
+"Léa 01"
+],
+"desc": "Léa devant un grand miroir doré, en body noir, bas et talons, le soir dans un appartement haussmannien.",
+"aff": "",
+"date": "2026-12-16T10:21:07.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-nuit-haussmann-collection-privee"
+},
+{
 "slug": "lea-01-ivory-sea-temple-assise-face-a-la-mer",
 "img": "lea-01-ivory-sea-temple-assise-face-a-la-mer",
 "title": "Assise face à la mer",
@@ -21389,6 +21581,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-nuit-haussmann",
+"name": "Léa 01 — Nuit Haussmann",
+"photos": [
+"lea-01-nuit-haussmann-la-tour-eiffel-au-crepuscule",
+"lea-01-nuit-haussmann-accoudee-au-balcon",
+"lea-01-nuit-haussmann-fenetre-ouverte-sur-paris",
+"lea-01-nuit-haussmann-reflet-dans-le-miroir-dore",
+"lea-01-nuit-haussmann-balcon-a-lheure-bleue",
+"lea-01-nuit-haussmann-au-dessus-du-boulevard",
+"lea-01-nuit-haussmann-regard-derriere-le-masque",
+"lea-01-nuit-haussmann-portrait-masque",
+"lea-01-nuit-haussmann-sur-le-lit-capitonne",
+"lea-01-nuit-haussmann-le-fauteuil-dore",
+"lea-01-nuit-haussmann-le-deshabille-de-satin",
+"lea-01-nuit-haussmann-devant-la-psyche"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-16T10:21:07.000Z",
+"count": 12,
+"cover": "lea-01-nuit-haussmann-la-tour-eiffel-au-crepuscule"
+},
+{
 "slug": "lea-01-ivory-sea-temple",
 "name": "Léa 01 — Ivory Sea Temple",
 "photos": [
@@ -23854,7 +24070,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 905
+"count": 917
 },
 {
 "name": "Vénus",
@@ -24130,6 +24346,10 @@
 {
 "slug": "lea-01-ivory-sea-temple-collection-privee",
 "name": "Léa 01 — Ivory Sea Temple · Collection privée"
+},
+{
+"slug": "lea-01-nuit-haussmann-collection-privee",
+"name": "Léa 01 — Nuit Haussmann · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
