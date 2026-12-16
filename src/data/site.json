@@ -1,6 +1,278 @@
 {
 "photos": [
 {
+"slug": "lea-01-golden-wildflowers-la-robe-dans-le-vent",
+"img": "lea-01-golden-wildflowers-la-robe-dans-le-vent",
+"title": "La robe dans le vent",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa dans un champ de fleurs sauvages au coucher du soleil, robe voile crème soulevée par le vent, bouquet de fleurs blanches à la main.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-bouquet-contre-le-coeur",
+"img": "lea-01-golden-wildflowers-bouquet-contre-le-coeur",
+"title": "Bouquet contre le cœur",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout dans les hautes herbes, bouquet serré contre elle, robe crème légère et boucles rousses dans la lumière dorée.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-regard-par-dessus-lepaule",
+"img": "lea-01-golden-wildflowers-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois quarts dos, cheveux au vent et bouquet à la main, dans un pré baigné de soleil couchant.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-face-au-couchant",
+"img": "lea-01-golden-wildflowers-face-au-couchant",
+"title": "Face au couchant",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de face au milieu des fleurs sauvages, bouquet tenu à deux mains, robe voile évasée et collines en arrière-plan.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-le-bouquet-sur-lepaule",
+"img": "lea-01-golden-wildflowers-le-bouquet-sur-lepaule",
+"title": "Le bouquet sur l'épaule",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose le bouquet contre son épaule et relève sa robe crème, devant un paysage de collines à l'heure dorée.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-profil-dore",
+"img": "lea-01-golden-wildflowers-profil-dore",
+"title": "Profil doré",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil dans la lumière rasante, boucles rousses illuminées, bouquet de fleurs blanches le long de la robe.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-fleurs-blanches-et-mauves",
+"img": "lea-01-golden-wildflowers-fleurs-blanches-et-mauves",
+"title": "Fleurs blanches et mauves",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en contre-jour, bouquet de fleurs blanches et mauves, robe crème fendue et soleil qui se couche derrière les arbres.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-pieds-nus-dans-les-herbes",
+"img": "lea-01-golden-wildflowers-pieds-nus-dans-les-herbes",
+"title": "Pieds nus dans les herbes",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche pieds nus dans le pré et se retourne, la longue robe voile traînant dans les herbes.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-a-genoux-dans-les-fleurs",
+"img": "lea-01-golden-wildflowers-a-genoux-dans-les-fleurs",
+"title": "À genoux dans les fleurs",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa à genoux sur sa robe étalée, bouquet à la main, au milieu des fleurs sauvages éclairées par le couchant.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-la-traine-au-vent",
+"img": "lea-01-golden-wildflowers-la-traine-au-vent",
+"title": "La traîne au vent",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en pied dans le champ, jambe tendue, la traîne de sa robe crème emportée par le vent du soir.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-assise-au-soleil",
+"img": "lea-01-golden-wildflowers-assise-au-soleil",
+"title": "Assise au soleil",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise dans les herbes, genou relevé et bouquet contre elle, robe voile déployée autour d'elle.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-contre-jour-au-bord-du-champ",
+"img": "lea-01-golden-wildflowers-contre-jour-au-bord-du-champ",
+"title": "Contre-jour au bord du champ",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout en contre-jour, robe crème fendue et bouquet blanc, le soleil posé sur la lisière des arbres.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-le-bouquet-contre-la-joue",
+"img": "lea-01-golden-wildflowers-le-bouquet-contre-la-joue",
+"title": "Le bouquet contre la joue",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise, genoux remontés, le bouquet de fleurs blanches contre la joue dans la lumière chaude du soir.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-le-dernier-regard",
+"img": "lea-01-golden-wildflowers-le-dernier-regard",
+"title": "Le dernier regard",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en pied qui se retourne en tenant sa robe voile, au milieu des fleurs blanches et des herbes dorées.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-allongee-dans-les-herbes",
+"img": "lea-01-golden-wildflowers-allongee-dans-les-herbes",
+"title": "Allongée dans les herbes",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa allongée sur un bras dans le pré, robe crème étalée et bouquet près d'elle, au coucher du soleil.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-le-soleil-sur-lhorizon",
+"img": "lea-01-golden-wildflowers-le-soleil-sur-lhorizon",
+"title": "Le soleil sur l'horizon",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout pieds nus, une main sur sa robe fendue, le soleil couchant juste au-dessus de l'horizon.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-golden-wildflowers-portrait-au-bouquet",
+"img": "lea-01-golden-wildflowers-portrait-au-bouquet",
+"title": "Portrait au bouquet",
+"shoot": "Léa 01 — Golden Wildflowers",
+"shootSlug": "lea-01-golden-wildflowers",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa, taches de rousseur et boucles rousses, le bouquet de fleurs sauvages contre l'épaule.",
+"aff": "",
+"date": "2026-12-16T13:33:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
 "slug": "lea-01-rose-blanc-rebord-de-fenetre",
 "img": "lea-01-rose-blanc-rebord-de-fenetre",
 "title": "Rebord de fenêtre",
@@ -21677,6 +21949,35 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-golden-wildflowers",
+"name": "Léa 01 — Golden Wildflowers",
+"photos": [
+"lea-01-golden-wildflowers-la-robe-dans-le-vent",
+"lea-01-golden-wildflowers-bouquet-contre-le-coeur",
+"lea-01-golden-wildflowers-regard-par-dessus-lepaule",
+"lea-01-golden-wildflowers-face-au-couchant",
+"lea-01-golden-wildflowers-le-bouquet-sur-lepaule",
+"lea-01-golden-wildflowers-profil-dore",
+"lea-01-golden-wildflowers-fleurs-blanches-et-mauves",
+"lea-01-golden-wildflowers-pieds-nus-dans-les-herbes",
+"lea-01-golden-wildflowers-a-genoux-dans-les-fleurs",
+"lea-01-golden-wildflowers-la-traine-au-vent",
+"lea-01-golden-wildflowers-assise-au-soleil",
+"lea-01-golden-wildflowers-contre-jour-au-bord-du-champ",
+"lea-01-golden-wildflowers-le-bouquet-contre-la-joue",
+"lea-01-golden-wildflowers-le-dernier-regard",
+"lea-01-golden-wildflowers-allongee-dans-les-herbes",
+"lea-01-golden-wildflowers-le-soleil-sur-lhorizon",
+"lea-01-golden-wildflowers-portrait-au-bouquet"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-16T13:33:12.000Z",
+"count": 17,
+"cover": "lea-01-golden-wildflowers-la-robe-dans-le-vent"
+},
+{
 "slug": "lea-01-rose-blanc",
 "name": "Léa 01 — Rose & Blanc",
 "photos": [
@@ -24184,7 +24485,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 923
+"count": 940
 },
 {
 "name": "Vénus",
