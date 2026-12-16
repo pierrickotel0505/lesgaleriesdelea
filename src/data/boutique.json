@@ -26,6 +26,28 @@
     "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
   },
   {
+    "slug": "pack-golden-wildflowers",
+    "name": "Pack Golden Wildflowers",
+    "tagline": "Robe longue en voile crème, bouquet de fleurs sauvages et champ au coucher du soleil : une série mode IA lumineuse et romantique",
+    "price": "7 €",
+    "url": "https://payhip.com/b/ox1p0",
+    "cover": "lea-01-golden-wildflowers-la-robe-dans-le-vent",
+    "shootSlug": "lea-01-golden-wildflowers",
+    "format": "Guide PDF · 11 pages",
+    "intro": "La méthode utilisée pour le shooting Golden Wildflowers : une robe longue en voile crème à fines bretelles, un bouquet de fleurs blanches, un champ d'herbes hautes et un coucher de soleil en contre-jour qui illumine les boucles rousses. Le même personnage, la même robe et la même lumière sur 17 images.",
+    "includes": [
+      "Méthode de cohérence en 4 étapes",
+      "Fiches personnage, tenue, décor et lumière",
+      "Un prompt maître réutilisable et un negative prompt",
+      "10 prompts prêts à l'emploi, une pose chacun",
+      "Planche 4 poses et variantes « heure bleue » et « lendemain matin »",
+      "Un prompt vidéo pour animer une image",
+      "Kit de publication Pinterest et Instagram",
+      "Les erreurs courantes et leurs corrections"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
+  },
+  {
     "slug": "pack-pink-loft",
     "name": "Pack Pink Loft",
     "tagline": "Mini-robe rose, sandales noires et loft en bois sous les combles : une série mode IA joyeuse et lumineuse",
