@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-black-veil-dunes-voile-au-soleil-couchant",
+"img": "lea-01-black-veil-dunes-voile-au-soleil-couchant",
+"title": "Voile au soleil couchant",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans les dunes, Léa ouvre son voile noir face au soleil qui se couche, robe fendue et sable soulevé sous ses pieds nus.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-voile-leve-vers-le-ciel",
+"img": "lea-01-black-veil-dunes-voile-leve-vers-le-ciel",
+"title": "Voile levé vers le ciel",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Bras tendu au-dessus de la tête, Léa fait onduler un grand voile noir en contre-jour sur la crête d'une dune.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-mousseline-au-vent",
+"img": "lea-01-black-veil-dunes-mousseline-au-vent",
+"title": "Mousseline au vent",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Robe longue en mousseline noire à anneau doré, Léa laisse le vent emporter le tissu dans la lumière dorée du désert.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-regard-aux-taches-de-rousseur",
+"img": "lea-01-black-veil-dunes-regard-aux-taches-de-rousseur",
+"title": "Regard aux taches de rousseur",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, boucles rousses et taches de rousseur, main posée sur le décolleté de sa robe noire.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-pause-sur-la-dune",
+"img": "lea-01-black-veil-dunes-pause-sur-la-dune",
+"title": "Pause sur la dune",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le sable, jambes croisées, Léa tient un pan de sa robe noire avec les dunes et les montagnes en arrière-plan.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-silhouette-en-contre-jour",
+"img": "lea-01-black-veil-dunes-silhouette-en-contre-jour",
+"title": "Silhouette en contre-jour",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus sur le sable ridé, Léa se retourne par-dessus l'épaule, dos nu, le soleil bas dans son dos.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-sourire-du-desert",
+"img": "lea-01-black-veil-dunes-sourire-du-desert",
+"title": "Sourire du désert",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Main dans ses boucles rousses, Léa sourit dans la lumière chaude, robe noire au profond décolleté.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-boucles-dorees",
+"img": "lea-01-black-veil-dunes-boucles-dorees",
+"title": "Boucles dorées",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait en lumière rasante, Léa retient l'encolure de sa robe noire, cheveux bouclés illuminés par le couchant.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-ailes-de-voile",
+"img": "lea-01-black-veil-dunes-ailes-de-voile",
+"title": "Ailes de voile",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Bras écartés, Léa déploie son voile noir comme des ailes au-dessus des dunes, robe fendue jusqu'à la cuisse.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-assise-face-au-couchant",
+"img": "lea-01-black-veil-dunes-assise-face-au-couchant",
+"title": "Assise face au couchant",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au creux d'une dune, Léa étale sa robe de mousseline tandis que le soleil disparaît derrière les montagnes.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-main-sur-la-joue",
+"img": "lea-01-black-veil-dunes-main-sur-la-joue",
+"title": "Main sur la joue",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan de Léa, la joue posée dans la main, regard vert et boucles rousses sur fond de dunes floues.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
+"slug": "lea-01-black-veil-dunes-allongee-dans-le-sable",
+"img": "lea-01-black-veil-dunes-allongee-dans-le-sable",
+"title": "Allongée dans le sable",
+"shoot": "Léa 01 — Black Veil Dunes",
+"shootSlug": "lea-01-black-veil-dunes",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le flanc d'une dune, Léa appuyée sur les coudes, robe noire étalée sur le sable doré.",
+"aff": "",
+"date": "2026-12-16T04:54:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-black-veil-dunes-collection-privee"
+},
+{
 "slug": "lea-01-pink-satin-manor-regard-par-dessus-lepaule",
 "img": "lea-01-pink-satin-manor-regard-par-dessus-lepaule",
 "title": "Regard par-dessus l'épaule",
@@ -21005,6 +21197,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-black-veil-dunes",
+"name": "Léa 01 — Black Veil Dunes",
+"photos": [
+"lea-01-black-veil-dunes-voile-au-soleil-couchant",
+"lea-01-black-veil-dunes-voile-leve-vers-le-ciel",
+"lea-01-black-veil-dunes-mousseline-au-vent",
+"lea-01-black-veil-dunes-regard-aux-taches-de-rousseur",
+"lea-01-black-veil-dunes-pause-sur-la-dune",
+"lea-01-black-veil-dunes-silhouette-en-contre-jour",
+"lea-01-black-veil-dunes-sourire-du-desert",
+"lea-01-black-veil-dunes-boucles-dorees",
+"lea-01-black-veil-dunes-ailes-de-voile",
+"lea-01-black-veil-dunes-assise-face-au-couchant",
+"lea-01-black-veil-dunes-main-sur-la-joue",
+"lea-01-black-veil-dunes-allongee-dans-le-sable"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-16T04:54:17.000Z",
+"count": 12,
+"cover": "lea-01-black-veil-dunes-voile-au-soleil-couchant"
+},
+{
 "slug": "lea-01-pink-satin-manor",
 "name": "Léa 01 — Pink Satin Manor",
 "photos": [
@@ -23422,7 +23638,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 881
+"count": 893
 },
 {
 "name": "Vénus",
@@ -23690,6 +23906,10 @@
 {
 "slug": "lea-01-pink-satin-manor-collection-privee",
 "name": "Léa 01 — Pink Satin Manor · Collection privée"
+},
+{
+"slug": "lea-01-black-veil-dunes-collection-privee",
+"name": "Léa 01 — Black Veil Dunes · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
