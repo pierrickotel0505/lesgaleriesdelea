@@ -1,6 +1,166 @@
 {
 "photos": [
 {
+"slug": "lea-01-pink-satin-manor-regard-par-dessus-lepaule",
+"img": "lea-01-pink-satin-manor-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la rampe en bois du grand escalier, Léa se retourne dans sa robe courte en satin rose au dos nu.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-satin-sur-la-rampe",
+"img": "lea-01-pink-satin-manor-satin-sur-la-rampe",
+"title": "Satin sur la rampe",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées sur la main courante, cheveux roux en cascade et robe satin rose sur fond de ferronnerie noire.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-boucles-et-ferronnerie",
+"img": "lea-01-pink-satin-manor-boucles-et-ferronnerie",
+"title": "Boucles et ferronnerie",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée contre la rampe en fer forgé, Léa passe une main dans ses boucles rousses, robe satin rose ajustée.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-pause-sur-les-marches",
+"img": "lea-01-pink-satin-manor-pause-sur-les-marches",
+"title": "Pause sur les marches",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches en pierre claire, sandales dorées et robe satin rose, sourire en coin.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-au-sommet-de-lescalier",
+"img": "lea-01-pink-satin-manor-au-sommet-de-lescalier",
+"title": "Au sommet de l'escalier",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Debout bras écartés sur la balustrade incurvée, Léa domine le grand escalier de la demeure.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-contre-les-boiseries",
+"img": "lea-01-pink-satin-manor-contre-les-boiseries",
+"title": "Contre les boiseries",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans les cheveux, une sur la hanche, Léa pose contre les moulures crème du couloir.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-au-pied-du-lit",
+"img": "lea-01-pink-satin-manor-au-pied-du-lit",
+"title": "Au pied du lit",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur la banquette capitonnée au pied d'un grand lit blanc, robe satin rose et lustre en cristal.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-chambre-classique",
+"img": "lea-01-pink-satin-manor-chambre-classique",
+"title": "Chambre classique",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près du lit à baldaquin, Léa en robe satin rose dans une chambre aux tentures crème.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-entree-de-lorangerie",
+"img": "lea-01-pink-satin-manor-entree-de-lorangerie",
+"title": "Entrée de l'orangerie",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Sous une arche en fer forgé blanc, Léa pose parmi les fougères et les palmiers de l'orangerie.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
+"slug": "lea-01-pink-satin-manor-lumiere-de-verriere",
+"img": "lea-01-pink-satin-manor-lumiere-de-verriere",
+"title": "Lumière de verrière",
+"shoot": "Léa 01 — Pink Satin Manor",
+"shootSlug": "lea-01-pink-satin-manor",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée contre une grille blanche ouvragée, Léa sourit sous la verrière baignée de lumière.",
+"aff": "",
+"date": "2026-12-16T04:45:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-pink-satin-manor-collection-privee"
+},
+{
 "slug": "lea-01-riviera-yacht-passerelle-au-soleil",
 "img": "lea-01-riviera-yacht-passerelle-au-soleil",
 "title": "Passerelle au soleil",
@@ -20845,6 +21005,28 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-pink-satin-manor",
+"name": "Léa 01 — Pink Satin Manor",
+"photos": [
+"lea-01-pink-satin-manor-regard-par-dessus-lepaule",
+"lea-01-pink-satin-manor-satin-sur-la-rampe",
+"lea-01-pink-satin-manor-boucles-et-ferronnerie",
+"lea-01-pink-satin-manor-pause-sur-les-marches",
+"lea-01-pink-satin-manor-au-sommet-de-lescalier",
+"lea-01-pink-satin-manor-contre-les-boiseries",
+"lea-01-pink-satin-manor-au-pied-du-lit",
+"lea-01-pink-satin-manor-chambre-classique",
+"lea-01-pink-satin-manor-entree-de-lorangerie",
+"lea-01-pink-satin-manor-lumiere-de-verriere"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-16T04:45:45.000Z",
+"count": 10,
+"cover": "lea-01-pink-satin-manor-regard-par-dessus-lepaule"
+},
+{
 "slug": "lea-01-riviera-yacht",
 "name": "Léa 01 — Riviera Yacht",
 "photos": [
@@ -23240,7 +23422,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 871
+"count": 881
 },
 {
 "name": "Vénus",
@@ -23504,6 +23686,10 @@
 {
 "slug": "lea-01-pink-mezzanine-collection-privee",
 "name": "Léa 01 — Pink Mezzanine · Collection privée"
+},
+{
+"slug": "lea-01-pink-satin-manor-collection-privee",
+"name": "Léa 01 — Pink Satin Manor · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
