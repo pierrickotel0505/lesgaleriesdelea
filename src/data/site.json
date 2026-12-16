@@ -1,6 +1,102 @@
 {
 "photos": [
 {
+"slug": "lea-01-rose-blanc-rebord-de-fenetre",
+"img": "lea-01-rose-blanc-rebord-de-fenetre",
+"title": "Rebord de fenêtre",
+"shoot": "Léa 01 — Rose & Blanc",
+"shootSlug": "lea-01-rose-blanc",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le rebord d'une grande fenêtre, bras levés, crop top côtelé rose et legging blanc, lumière douce du matin.",
+"aff": "",
+"date": "2026-12-16T13:31:32.000Z",
+"w": 1080,
+"h": 1440,
+"priv": "lea-01-rose-blanc-collection-privee"
+},
+{
+"slug": "lea-01-rose-blanc-lumiere-laterale",
+"img": "lea-01-rose-blanc-lumiere-laterale",
+"title": "Lumière latérale",
+"shoot": "Léa 01 — Rose & Blanc",
+"shootSlug": "lea-01-rose-blanc",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout de trois quarts, main dans ses boucles rousses, pull court rose et legging blanc sous une lumière rasante.",
+"aff": "",
+"date": "2026-12-16T13:31:32.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-rose-blanc-collection-privee"
+},
+{
+"slug": "lea-01-rose-blanc-pose-en-baskets",
+"img": "lea-01-rose-blanc-pose-en-baskets",
+"title": "Pose en baskets",
+"shoot": "Léa 01 — Rose & Blanc",
+"shootSlug": "lea-01-rose-blanc",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en pied sur fond gris, une main dans les cheveux, crop top rose, legging blanc et baskets blanches.",
+"aff": "",
+"date": "2026-12-16T13:31:32.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-rose-blanc-collection-privee"
+},
+{
+"slug": "lea-01-rose-blanc-de-face-en-studio",
+"img": "lea-01-rose-blanc-de-face-en-studio",
+"title": "De face en studio",
+"shoot": "Léa 01 — Rose & Blanc",
+"shootSlug": "lea-01-rose-blanc",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de face en pied, bras le long du corps, ensemble rose et blanc sur fond gris uni.",
+"aff": "",
+"date": "2026-12-16T13:31:32.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-rose-blanc-collection-privee"
+},
+{
+"slug": "lea-01-rose-blanc-assise-genou-releve",
+"img": "lea-01-rose-blanc-assise-genou-releve",
+"title": "Assise genou relevé",
+"shoot": "Léa 01 — Rose & Blanc",
+"shootSlug": "lea-01-rose-blanc",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol, genou relevé et tête appuyée sur la main, regard posé vers l'objectif.",
+"aff": "",
+"date": "2026-12-16T13:31:32.000Z",
+"w": 1080,
+"h": 1440,
+"priv": "lea-01-rose-blanc-collection-privee"
+},
+{
+"slug": "lea-01-rose-blanc-assise-bras-leve",
+"img": "lea-01-rose-blanc-assise-bras-leve",
+"title": "Assise bras levé",
+"shoot": "Léa 01 — Rose & Blanc",
+"shootSlug": "lea-01-rose-blanc",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol, appuyée sur une main, l'autre bras levé dans ses boucles, tenue rose et blanche.",
+"aff": "",
+"date": "2026-12-16T13:31:32.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-rose-blanc-collection-privee"
+},
+{
 "slug": "lea-01-nuit-haussmann-la-tour-eiffel-au-crepuscule",
 "img": "lea-01-nuit-haussmann-la-tour-eiffel-au-crepuscule",
 "title": "La tour Eiffel au crépuscule",
@@ -21581,6 +21677,24 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-rose-blanc",
+"name": "Léa 01 — Rose & Blanc",
+"photos": [
+"lea-01-rose-blanc-rebord-de-fenetre",
+"lea-01-rose-blanc-lumiere-laterale",
+"lea-01-rose-blanc-pose-en-baskets",
+"lea-01-rose-blanc-de-face-en-studio",
+"lea-01-rose-blanc-assise-genou-releve",
+"lea-01-rose-blanc-assise-bras-leve"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-16T13:31:32.000Z",
+"count": 6,
+"cover": "lea-01-rose-blanc-rebord-de-fenetre"
+},
+{
 "slug": "lea-01-nuit-haussmann",
 "name": "Léa 01 — Nuit Haussmann",
 "photos": [
@@ -24070,7 +24184,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 917
+"count": 923
 },
 {
 "name": "Vénus",
@@ -24350,6 +24464,10 @@
 {
 "slug": "lea-01-nuit-haussmann-collection-privee",
 "name": "Léa 01 — Nuit Haussmann · Collection privée"
+},
+{
+"slug": "lea-01-rose-blanc-collection-privee",
+"name": "Léa 01 — Rose & Blanc · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
