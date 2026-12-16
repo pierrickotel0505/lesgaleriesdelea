@@ -1,6 +1,134 @@
 {
 "photos": [
 {
+"slug": "lea-01-riviera-yacht-passerelle-au-soleil",
+"img": "lea-01-riviera-yacht-passerelle-au-soleil",
+"title": "Passerelle au soleil",
+"shoot": "Léa 01 — Riviera Yacht",
+"shootSlug": "lea-01-riviera-yacht",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance sur le pont latéral du yacht en bikini multicolore, la mer et la côte en arrière-plan.",
+"aff": "",
+"date": "2026-12-16T04:26:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-riviera-yacht-main-sur-la-rambarde",
+"img": "lea-01-riviera-yacht-main-sur-la-rambarde",
+"title": "Main sur la rambarde",
+"shoot": "Léa 01 — Riviera Yacht",
+"shootSlug": "lea-01-riviera-yacht",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'appuie à la rambarde chromée, regard direct et boucles rousses au vent face à la Méditerranée.",
+"aff": "",
+"date": "2026-12-16T04:26:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-riviera-yacht-detente-sur-les-coussins",
+"img": "lea-01-riviera-yacht-detente-sur-les-coussins",
+"title": "Détente sur les coussins",
+"shoot": "Léa 01 — Riviera Yacht",
+"shootSlug": "lea-01-riviera-yacht",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur les coussins blancs du pont, une main dans ses cheveux, Léa savoure le soleil de la Riviera.",
+"aff": "",
+"date": "2026-12-16T04:26:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-riviera-yacht-sourire-en-plein-soleil",
+"img": "lea-01-riviera-yacht-sourire-en-plein-soleil",
+"title": "Sourire en plein soleil",
+"shoot": "Léa 01 — Riviera Yacht",
+"shootSlug": "lea-01-riviera-yacht",
+"models": [
+"Léa 01"
+],
+"desc": "Agenouillée sur le bain de soleil, Léa offre un large sourire, taches de rousseur et bikini irisé.",
+"aff": "",
+"date": "2026-12-16T04:26:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-riviera-yacht-regard-par-dessus-lepaule",
+"img": "lea-01-riviera-yacht-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Riviera Yacht",
+"shootSlug": "lea-01-riviera-yacht",
+"models": [
+"Léa 01"
+],
+"desc": "Penchée sur la rambarde, Léa se retourne vers l'objectif, la mer bleu profond derrière elle.",
+"aff": "",
+"date": "2026-12-16T04:26:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-riviera-yacht-jambes-croisees-sur-le-pont",
+"img": "lea-01-riviera-yacht-jambes-croisees-sur-le-pont",
+"title": "Jambes croisées sur le pont",
+"shoot": "Léa 01 — Riviera Yacht",
+"shootSlug": "lea-01-riviera-yacht",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées sur les coussins du yacht, Léa pose avec assurance sous un ciel sans nuage.",
+"aff": "",
+"date": "2026-12-16T04:26:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-riviera-yacht-vue-de-dos-face-au-large",
+"img": "lea-01-riviera-yacht-vue-de-dos-face-au-large",
+"title": "Vue de dos face au large",
+"shoot": "Léa 01 — Riviera Yacht",
+"shootSlug": "lea-01-riviera-yacht",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la rambarde, Léa regarde par-dessus son épaule, dos à l'objectif et face à la côte.",
+"aff": "",
+"date": "2026-12-16T04:26:38.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-riviera-yacht-penchee-vers-lobjectif",
+"img": "lea-01-riviera-yacht-penchee-vers-lobjectif",
+"title": "Penchée vers l'objectif",
+"shoot": "Léa 01 — Riviera Yacht",
+"shootSlug": "lea-01-riviera-yacht",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur les coussins, Léa se penche vers l'objectif, cheveux en cascade et lumière méditerranéenne.",
+"aff": "",
+"date": "2026-12-16T04:26:38.000Z",
+"w": 1080,
+"h": 1448,
+"priv": ""
+},
+{
 "slug": "lea-01-pink-mezzanine-sur-la-rampe-de-lescalier",
 "img": "lea-01-pink-mezzanine-sur-la-rampe-de-lescalier",
 "title": "Sur la rampe de l'escalier",
@@ -20717,6 +20845,26 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-riviera-yacht",
+"name": "Léa 01 — Riviera Yacht",
+"photos": [
+"lea-01-riviera-yacht-passerelle-au-soleil",
+"lea-01-riviera-yacht-main-sur-la-rambarde",
+"lea-01-riviera-yacht-detente-sur-les-coussins",
+"lea-01-riviera-yacht-sourire-en-plein-soleil",
+"lea-01-riviera-yacht-regard-par-dessus-lepaule",
+"lea-01-riviera-yacht-jambes-croisees-sur-le-pont",
+"lea-01-riviera-yacht-vue-de-dos-face-au-large",
+"lea-01-riviera-yacht-penchee-vers-lobjectif"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-16T04:26:38.000Z",
+"count": 8,
+"cover": "lea-01-riviera-yacht-passerelle-au-soleil"
+},
+{
 "slug": "lea-01-pink-mezzanine",
 "name": "Léa 01 — Pink Mezzanine",
 "photos": [
@@ -23092,7 +23240,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 863
+"count": 871
 },
 {
 "name": "Vénus",
