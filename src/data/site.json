@@ -1,6 +1,166 @@
 {
 "photos": [
 {
+"slug": "lea-01-grey-lace-atelier-regard-sous-les-boucles",
+"img": "lea-01-grey-lace-atelier-regard-sous-les-boucles",
+"title": "Regard sous les boucles",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché de Léa, boucles rousses et taches de rousseur, en bralette de dentelle gris-bleu près de la fenêtre de l'atelier.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-lecture-au-fauteuil",
+"img": "lea-01-grey-lace-atelier-lecture-au-fauteuil",
+"title": "Lecture au fauteuil",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa lit, blottie dans un fauteuil ancien, gilet crème sur les épaules et bas gris-bleu, dans la lumière douce de l'atelier.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-pensive-dans-le-fauteuil",
+"img": "lea-01-grey-lace-atelier-pensive-dans-le-fauteuil",
+"title": "Pensive dans le fauteuil",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée dans un fauteuil baroque patiné, ensemble en dentelle gris-bleu et bas assortis, devant le grand miroir.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-reflet-au-grand-miroir",
+"img": "lea-01-grey-lace-atelier-reflet-au-grand-miroir",
+"title": "Reflet au grand miroir",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout près du miroir à moulures blanches, qui renvoie son reflet, en lingerie dentelle gris-bleu et bas hauts.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-la-main-dans-les-cheveux",
+"img": "lea-01-grey-lace-atelier-la-main-dans-les-cheveux",
+"title": "La main dans les cheveux",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa à la grande verrière, une main dans ses boucles rousses, en ensemble dentelle gris-bleu et bas hauts.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-cafe-sur-la-table",
+"img": "lea-01-grey-lace-atelier-cafe-sur-la-table",
+"title": "Café sur la table",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la vieille table de bois, une tasse à la main, en dentelle gris-bleu, fenêtres et fauteuil derrière elle.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-carnet-sur-le-parquet",
+"img": "lea-01-grey-lace-atelier-carnet-sur-le-parquet",
+"title": "Carnet sur le parquet",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le parquet, crayon en main, écrit dans un carnet, en lingerie dentelle gris-bleu et bas assortis.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-eclat-de-rire-au-telephone",
+"img": "lea-01-grey-lace-atelier-eclat-de-rire-au-telephone",
+"title": "Éclat de rire au téléphone",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa rit au téléphone, assise sur la table de l'atelier, ensemble dentelle gris-bleu, son reflet dans le miroir.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-un-livre-sur-la-table",
+"img": "lea-01-grey-lace-atelier-un-livre-sur-la-table",
+"title": "Un livre sur la table",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la table ancienne, un livre ouvert sur les genoux, en dentelle gris-bleu devant le miroir.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
+"slug": "lea-01-grey-lace-atelier-lumiere-de-la-verriere",
+"img": "lea-01-grey-lace-atelier-lumiere-de-la-verriere",
+"title": "Lumière de la verrière",
+"shoot": "Léa 01 — Grey Lace Atelier",
+"shootSlug": "lea-01-grey-lace-atelier",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil à la fenêtre, les yeux baissés, la lumière du jour sur sa bralette en dentelle gris-bleu.",
+"aff": "",
+"date": "2026-12-17T19:54:45.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-grey-lace-atelier-collection-privee"
+},
+{
 "slug": "lea-01-balcon-noir-main-sur-la-rambarde",
 "img": "lea-01-balcon-noir-main-sur-la-rambarde",
 "title": "Main sur la rambarde",
@@ -23549,6 +23709,28 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-grey-lace-atelier",
+"name": "Léa 01 — Grey Lace Atelier",
+"photos": [
+"lea-01-grey-lace-atelier-regard-sous-les-boucles",
+"lea-01-grey-lace-atelier-lecture-au-fauteuil",
+"lea-01-grey-lace-atelier-pensive-dans-le-fauteuil",
+"lea-01-grey-lace-atelier-reflet-au-grand-miroir",
+"lea-01-grey-lace-atelier-la-main-dans-les-cheveux",
+"lea-01-grey-lace-atelier-cafe-sur-la-table",
+"lea-01-grey-lace-atelier-carnet-sur-le-parquet",
+"lea-01-grey-lace-atelier-eclat-de-rire-au-telephone",
+"lea-01-grey-lace-atelier-un-livre-sur-la-table",
+"lea-01-grey-lace-atelier-lumiere-de-la-verriere"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-17T19:54:45.000Z",
+"count": 10,
+"cover": "lea-01-grey-lace-atelier-regard-sous-les-boucles"
+},
+{
 "slug": "lea-01-balcon-noir",
 "name": "Léa 01 — Balcon Noir",
 "photos": [
@@ -26269,7 +26451,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1040
+"count": 1050
 },
 {
 "name": "Vénus",
@@ -26573,6 +26755,10 @@
 {
 "slug": "lea-01-balcon-noir-collection-privee",
 "name": "Léa 01 — Balcon Noir · Collection privée"
+},
+{
+"slug": "lea-01-grey-lace-atelier-collection-privee",
+"name": "Léa 01 — Grey Lace Atelier · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
