@@ -1,6 +1,326 @@
 {
 "photos": [
 {
+"slug": "lea-01-balcon-noir-main-sur-la-rambarde",
+"img": "lea-01-balcon-noir-main-sur-la-rambarde",
+"title": "Main sur la rambarde",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose une main sur la rambarde du balcon, top bandeau et jupe noirs lacés, la baie en contrebas sous un ciel rose.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-silhouette-au-crepuscule",
+"img": "lea-01-balcon-noir-silhouette-au-crepuscule",
+"title": "Silhouette au crépuscule",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "En pied sur le balcon, sandales à talons fins, Léa joue avec ses boucles rousses face à la ville qui s'allume.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-jambes-croisees-dans-le-fauteuil",
+"img": "lea-01-balcon-noir-jambes-croisees-dans-le-fauteuil",
+"title": "Jambes croisées dans le fauteuil",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Installée dans un fauteuil en rotin, jambes croisées, Léa contemple la côte au coucher du soleil.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-pas-le-long-de-la-rambarde",
+"img": "lea-01-balcon-noir-pas-le-long-de-la-rambarde",
+"title": "Pas le long de la rambarde",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance le long de la rambarde vitrée, la jupe noire lacée en mouvement, la mer en arrière-plan.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-soleil-couchant-sur-la-baie",
+"img": "lea-01-balcon-noir-soleil-couchant-sur-la-baie",
+"title": "Soleil couchant sur la baie",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Le soleil se couche sur la mer derrière Léa, appuyée à la rambarde en top bandeau noir.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-regard-par-dessus-lepaule",
+"img": "lea-01-balcon-noir-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "De dos contre la rambarde, Léa se retourne vers l'objectif, les laçages de la tenue noire bien visibles.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-debout-face-a-la-mer",
+"img": "lea-01-balcon-noir-debout-face-a-la-mer",
+"title": "Debout face à la mer",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose debout, une jambe croisée devant l'autre, au-dessus de la baie aux lumières du soir.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-reverie-a-la-rambarde",
+"img": "lea-01-balcon-noir-reverie-a-la-rambarde",
+"title": "Rêverie à la rambarde",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la rambarde, menton dans la main, Léa regarde l'horizon rose de la Riviera.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-la-main-dans-les-boucles",
+"img": "lea-01-balcon-noir-la-main-dans-les-boucles",
+"title": "La main dans les boucles",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans ses boucles cuivrées, Léa s'appuie au garde-corps, la côte illuminée derrière elle.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-sourire-en-clair-obscur",
+"img": "lea-01-balcon-noir-sourire-en-clair-obscur",
+"title": "Sourire en clair-obscur",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché : sourire en coin, taches de rousseur et top bandeau noir dans la lumière du couchant.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-demarche-sur-le-balcon",
+"img": "lea-01-balcon-noir-demarche-sur-le-balcon",
+"title": "Démarche sur le balcon",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse le balcon d'un pas léger en éclatant de rire, cheveux dansant dans la brise du soir.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-taches-de-rousseur-au-couchant",
+"img": "lea-01-balcon-noir-taches-de-rousseur-au-couchant",
+"title": "Taches de rousseur au couchant",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan doux sur Léa, la main dans les cheveux, la lumière rose effleurant ses taches de rousseur.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-eclat-de-rire-au-fauteuil",
+"img": "lea-01-balcon-noir-eclat-de-rire-au-fauteuil",
+"title": "Éclat de rire au fauteuil",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur l'accoudoir d'un fauteuil, Léa rit face à l'objectif, la mer et la ville en contrebas.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-vue-depuis-le-salon",
+"img": "lea-01-balcon-noir-vue-depuis-le-salon",
+"title": "Vue depuis le salon",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Depuis le salon ouvert, on aperçoit Léa au bout du balcon, silhouette noire sur le ciel du crépuscule.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-contre-plongee-sur-la-baie",
+"img": "lea-01-balcon-noir-contre-plongee-sur-la-baie",
+"title": "Contre-plongée sur la baie",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Vue plongeante : Léa lève les yeux vers l'objectif, appuyée à la rambarde au-dessus de la côte.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-bras-ouverts-sur-la-rambarde",
+"img": "lea-01-balcon-noir-bras-ouverts-sur-la-rambarde",
+"title": "Bras ouverts sur la rambarde",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Les deux mains posées sur la rambarde, Léa se tient face à l'objectif, le soleil couchant dans le dos.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-yeux-fermes-dans-le-vent",
+"img": "lea-01-balcon-noir-yeux-fermes-dans-le-vent",
+"title": "Yeux fermés dans le vent",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait yeux fermés, sourire paisible, les boucles rousses soulevées par le vent du soir.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-cheveux-au-vent",
+"img": "lea-01-balcon-noir-cheveux-au-vent",
+"title": "Cheveux au vent",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche face à la mer, le sourire aux lèvres et la chevelure soulevée par la brise.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-le-long-du-balcon-filant",
+"img": "lea-01-balcon-noir-le-long-du-balcon-filant",
+"title": "Le long du balcon filant",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Vue large du balcon qui file vers la mer, Léa appuyée tout au bout contre la rambarde.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
+"slug": "lea-01-balcon-noir-pause-dans-le-fauteuil",
+"img": "lea-01-balcon-noir-pause-dans-le-fauteuil",
+"title": "Pause dans le fauteuil",
+"shoot": "Léa 01 — Balcon Noir",
+"shootSlug": "lea-01-balcon-noir",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus dans un fauteuil tressé avec un plaid, Léa sourit, une main dans ses boucles.",
+"aff": "",
+"date": "2026-12-17T18:34:28.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-balcon-noir-collection-privee"
+},
+{
 "slug": "lea-01-sidewalk-cocoa-marche-au-soleil",
 "img": "lea-01-sidewalk-cocoa-marche-au-soleil",
 "title": "Marche au soleil",
@@ -23229,6 +23549,38 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-balcon-noir",
+"name": "Léa 01 — Balcon Noir",
+"photos": [
+"lea-01-balcon-noir-main-sur-la-rambarde",
+"lea-01-balcon-noir-silhouette-au-crepuscule",
+"lea-01-balcon-noir-jambes-croisees-dans-le-fauteuil",
+"lea-01-balcon-noir-pas-le-long-de-la-rambarde",
+"lea-01-balcon-noir-soleil-couchant-sur-la-baie",
+"lea-01-balcon-noir-regard-par-dessus-lepaule",
+"lea-01-balcon-noir-debout-face-a-la-mer",
+"lea-01-balcon-noir-reverie-a-la-rambarde",
+"lea-01-balcon-noir-la-main-dans-les-boucles",
+"lea-01-balcon-noir-sourire-en-clair-obscur",
+"lea-01-balcon-noir-demarche-sur-le-balcon",
+"lea-01-balcon-noir-taches-de-rousseur-au-couchant",
+"lea-01-balcon-noir-eclat-de-rire-au-fauteuil",
+"lea-01-balcon-noir-vue-depuis-le-salon",
+"lea-01-balcon-noir-contre-plongee-sur-la-baie",
+"lea-01-balcon-noir-bras-ouverts-sur-la-rambarde",
+"lea-01-balcon-noir-yeux-fermes-dans-le-vent",
+"lea-01-balcon-noir-cheveux-au-vent",
+"lea-01-balcon-noir-le-long-du-balcon-filant",
+"lea-01-balcon-noir-pause-dans-le-fauteuil"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-17T18:34:28.000Z",
+"count": 20,
+"cover": "lea-01-balcon-noir-main-sur-la-rambarde"
+},
+{
 "slug": "lea-01-sidewalk-cocoa",
 "name": "Léa 01 — Sidewalk Cocoa",
 "photos": [
@@ -25917,7 +26269,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1020
+"count": 1040
 },
 {
 "name": "Vénus",
@@ -26217,6 +26569,10 @@
 {
 "slug": "lea-01-golden-orchard-collection-privee",
 "name": "Léa 01 — Golden Orchard · Collection privée"
+},
+{
+"slug": "lea-01-balcon-noir-collection-privee",
+"name": "Léa 01 — Balcon Noir · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
