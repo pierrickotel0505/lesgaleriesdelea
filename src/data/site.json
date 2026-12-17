@@ -1,6 +1,166 @@
 {
 "photos": [
 {
+"slug": "lea-01-maillot-prune-velours-prune",
+"img": "lea-01-maillot-prune-velours-prune",
+"title": "Velours prune",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout devant la banquette de velours bordeaux, main sur la hanche, maillot prune brillant taille haute, salon aux lampes dorées.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-main-dans-les-boucles",
+"img": "lea-01-maillot-prune-main-dans-les-boucles",
+"title": "Main dans les boucles",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout près de la baie vitrée, une main dans ses boucles rousses, maillot prune verni, sol en marbre et lumière chaude.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-contre-jour-a-la-fenetre",
+"img": "lea-01-maillot-prune-contre-jour-a-la-fenetre",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout près de la baie vitrée, regard par-dessus l'épaule, maillot prune verni dans la lumière dorée du salon.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-sourire-sur-le-canape",
+"img": "lea-01-maillot-prune-sourire-sur-le-canape",
+"title": "Sourire sur le canapé",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa souriante assise sur le canapé bordeaux, maillot prune brillant, orchidées blanches et laiton en arrière-plan.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-pause-au-salon",
+"img": "lea-01-maillot-prune-pause-au-salon",
+"title": "Pause au salon",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa installée de trois quarts sur la banquette de velours, maillot prune verni, regard complice vers l'objectif.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-assise-sur-le-tapis",
+"img": "lea-01-maillot-prune-assise-sur-le-tapis",
+"title": "Assise sur le tapis",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au pied du canapé, genou relevé, maillot prune taille haute dans la lumière dorée de l'après-midi.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-lumiere-de-baie-vitree",
+"img": "lea-01-maillot-prune-lumiere-de-baie-vitree",
+"title": "De dos dans le salon",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos face au canapé bordeaux, main dans ses boucles rousses, maillot prune brillant et lampes de laiton.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-sourire-contre-le-dossier",
+"img": "lea-01-maillot-prune-sourire-contre-le-dossier",
+"title": "Grand sourire au pied du canapé",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au pied du canapé, bras posé sur la banquette de velours, grand sourire et maillot prune verni.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-portrait-au-velours",
+"img": "lea-01-maillot-prune-portrait-au-velours",
+"title": "Alanguie sur le velours",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa alanguie contre le dossier du canapé bordeaux, main dans les cheveux, maillot prune brillant et orchidées blanches.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
+"slug": "lea-01-maillot-prune-face-en-studio",
+"img": "lea-01-maillot-prune-face-en-studio",
+"title": "Face en studio",
+"shoot": "Léa 01 — Maillot Prune",
+"shootSlug": "lea-01-maillot-prune",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de face en studio beige, maillot prune brillant deux pièces, ombres de fenêtre sur le mur.",
+"aff": "",
+"date": "2026-12-17T11:30:09.000Z",
+"w": 510,
+"h": 766,
+"priv": "lea-01-maillot-prune-collection-privee"
+},
+{
 "slug": "lea-01-golden-sauna-sourire-dans-la-vapeur",
 "img": "lea-01-golden-sauna-sourire-dans-la-vapeur",
 "title": "Sourire dans la vapeur",
@@ -22285,6 +22445,28 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-maillot-prune",
+"name": "Léa 01 — Maillot Prune",
+"photos": [
+"lea-01-maillot-prune-velours-prune",
+"lea-01-maillot-prune-main-dans-les-boucles",
+"lea-01-maillot-prune-contre-jour-a-la-fenetre",
+"lea-01-maillot-prune-sourire-sur-le-canape",
+"lea-01-maillot-prune-pause-au-salon",
+"lea-01-maillot-prune-assise-sur-le-tapis",
+"lea-01-maillot-prune-lumiere-de-baie-vitree",
+"lea-01-maillot-prune-sourire-contre-le-dossier",
+"lea-01-maillot-prune-portrait-au-velours",
+"lea-01-maillot-prune-face-en-studio"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-17T11:30:09.000Z",
+"count": 10,
+"cover": "lea-01-maillot-prune-velours-prune"
+},
+{
 "slug": "lea-01-golden-sauna",
 "name": "Léa 01 — Golden Sauna",
 "photos": [
@@ -24866,7 +25048,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 961
+"count": 971
 },
 {
 "name": "Vénus",
@@ -25154,6 +25336,10 @@
 {
 "slug": "lea-01-yellow-sunshine-collection-privee",
 "name": "Léa 01 — Yellow Sunshine · Collection privée"
+},
+{
+"slug": "lea-01-maillot-prune-collection-privee",
+"name": "Léa 01 — Maillot Prune · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
