@@ -1,6 +1,150 @@
 {
 "photos": [
 {
+"slug": "lea-01-robe-fleurie-accroupie-au-soleil",
+"img": "lea-01-robe-fleurie-accroupie-au-soleil",
+"title": "Accroupie au soleil",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, accroupie pieds nus sur les dalles d'une cuisine de campagne, robe fleurie crème à volants, baignée de lumière dorée.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-douceur-matinale",
+"img": "lea-01-robe-fleurie-douceur-matinale",
+"title": "Douceur matinale",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit doucement, mains sur les genoux, dans sa robe fleurie à manches volantées au cœur d'une cuisine rustique ensoleillée.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-le-bol-de-faience",
+"img": "lea-01-robe-fleurie-le-bol-de-faience",
+"title": "Le bol de faïence",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie près d'un buffet en bois, Léa tient un bol de faïence entre ses mains, robe fleurie et boucles rousses dans la lumière.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-citron-a-la-main",
+"img": "lea-01-robe-fleurie-citron-a-la-main",
+"title": "Citron à la main",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Plan large : Léa accroupie au milieu de la cuisine, un citron à la main, entourée de cuivres, de faïences et de fleurs des champs.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1080,
+"h": 720,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-eclat-de-rire",
+"img": "lea-01-robe-fleurie-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Léa rit, une main dans ses boucles rousses, accroupie dans sa robe fleurie sous les rayons qui traversent la fenêtre.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-cuisine-de-campagne",
+"img": "lea-01-robe-fleurie-cuisine-de-campagne",
+"title": "Cuisine de campagne",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Vue d'ensemble de la cuisine rustique : Léa accroupie pieds nus, robe crème fleurie, entre tables en bois et poêles suspendues.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1080,
+"h": 720,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-regard-dore",
+"img": "lea-01-robe-fleurie-regard-dore",
+"title": "Regard doré",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Léa fixe l'objectif, bras croisés sur les genoux, taches de rousseur et robe fleurie illuminées par une lumière chaude.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-linge-de-maison",
+"img": "lea-01-robe-fleurie-linge-de-maison",
+"title": "Linge de maison",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie près d'un panier d'osier, Léa tient un torchon rayé plié, sourire lumineux et robe fleurie à volants.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-reverie-pres-du-vaisselier",
+"img": "lea-01-robe-fleurie-reverie-pres-du-vaisselier",
+"title": "Rêverie près du vaisselier",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Le menton dans la main, Léa rêve, accroupie contre un vaisselier ancien, dans sa robe fleurie couleur crème.",
+"aff": "",
+"date": "2026-12-18T08:33:09.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
 "slug": "lea-01-chocolate-chic-fall-entree-du-palace",
 "img": "lea-01-chocolate-chic-fall-entree-du-palace",
 "title": "Entrée du palace",
@@ -24317,6 +24461,27 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-robe-fleurie",
+"name": "Léa 01 — Robe fleurie",
+"photos": [
+"lea-01-robe-fleurie-accroupie-au-soleil",
+"lea-01-robe-fleurie-douceur-matinale",
+"lea-01-robe-fleurie-le-bol-de-faience",
+"lea-01-robe-fleurie-citron-a-la-main",
+"lea-01-robe-fleurie-eclat-de-rire",
+"lea-01-robe-fleurie-cuisine-de-campagne",
+"lea-01-robe-fleurie-regard-dore",
+"lea-01-robe-fleurie-linge-de-maison",
+"lea-01-robe-fleurie-reverie-pres-du-vaisselier"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-18T08:33:09.000Z",
+"count": 9,
+"cover": "lea-01-robe-fleurie-accroupie-au-soleil"
+},
+{
 "slug": "lea-01-chocolate-chic-fall",
 "name": "Léa 01 — Chocolate Chic Fall",
 "photos": [
@@ -27121,7 +27286,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1088
+"count": 1097
 },
 {
 "name": "Vénus",
@@ -27433,6 +27598,10 @@
 {
 "slug": "lea-01-golden-fountain-collection-privee",
 "name": "Léa 01 — Golden Fountain · Collection privée"
+},
+{
+"slug": "lea-01-robe-fleurie-collection-privee",
+"name": "Léa 01 — Robe fleurie · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
