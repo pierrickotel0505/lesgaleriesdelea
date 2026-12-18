@@ -26,6 +26,28 @@
     "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
   },
   {
+    "slug": "pack-nuit-haussmann",
+    "name": "Pack Nuit Haussmann",
+    "tagline": "Body en satin et dentelle noire, masque vénitien et appartement haussmannien au crépuscule : une série boudoir IA élégante",
+    "price": "7 €",
+    "url": "https://payhip.com/b/oEcA9",
+    "cover": "lea-01-nuit-haussmann-la-tour-eiffel-au-crepuscule",
+    "shootSlug": "lea-01-nuit-haussmann",
+    "format": "Guide PDF · 10 pages",
+    "intro": "La méthode utilisée pour le shooting Nuit Haussmann : un body en satin et dentelle noire, des bas à jarretelles, un masque vénitien en dentelle, un appartement haussmannien au crépuscule avec balcon en fer forgé et la tour Eiffel au loin. Le même personnage, la même tenue et la même lumière sur toute la série.",
+    "includes": [
+      "Méthode de cohérence en 4 étapes",
+      "Fiches personnage, tenue, décor et lumière",
+      "Un prompt maître réutilisable",
+      "10 prompts prêts à l'emploi, une pose chacun",
+      "Planche 4 poses et variante « chambre »",
+      "Un prompt vidéo pour animer une image (Gemini, Veo)",
+      "Kit de publication Pinterest et Instagram",
+      "Les erreurs courantes et leurs corrections"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais, explications en français."
+  },
+  {
     "slug": "pack-yellow-sunshine",
     "name": "Pack Yellow Sunshine",
     "tagline": "Bikini jaune, villa et piscine turquoise sur la Riviera : une série swimwear IA solaire et glamour",
