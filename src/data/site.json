@@ -145,6 +145,118 @@
 "priv": "lea-01-robe-fleurie-collection-privee"
 },
 {
+"slug": "lea-01-robe-fleurie-pres-de-la-fenetre",
+"img": "lea-01-robe-fleurie-pres-de-la-fenetre",
+"title": "Près de la fenêtre",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Debout pieds nus près de la fenêtre à petits carreaux, Léa pose de profil dans sa robe fleurie à volants, cheveux roux en cascade.",
+"aff": "",
+"date": "2026-12-18T08:37:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-assise-sur-la-table",
+"img": "lea-01-robe-fleurie-assise-sur-la-table",
+"title": "Assise sur la table",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'assoit au bord d'une vieille table en bois, sourire en coin, robe fleurie crème et lumière dorée de fin de matinée.",
+"aff": "",
+"date": "2026-12-18T08:37:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-rire-au-ras-du-sol",
+"img": "lea-01-robe-fleurie-rire-au-ras-du-sol",
+"title": "Rire au ras du sol",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Léa éclate de rire, accroupie une main posée sur les dalles, robe fleurie à volants et boucles rousses illuminées.",
+"aff": "",
+"date": "2026-12-18T08:37:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-debout-face-au-soleil",
+"img": "lea-01-robe-fleurie-debout-face-au-soleil",
+"title": "Debout face au soleil",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient debout face à l'objectif au milieu de la cuisine, robe fleurie à taille smockée et sourire espiègle.",
+"aff": "",
+"date": "2026-12-18T08:37:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-reverence-fleurie",
+"img": "lea-01-robe-fleurie-reverence-fleurie",
+"title": "Révérence fleurie",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Léa saisit le bas de sa robe à volants comme pour une révérence, jambes croisées, dans une cuisine baignée de soleil.",
+"aff": "",
+"date": "2026-12-18T08:37:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-pose-legere",
+"img": "lea-01-robe-fleurie-pose-legere",
+"title": "Pose légère",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées, une main sur sa robe fleurie, Léa sourit au milieu des faïences, des cuivres et des fleurs des champs.",
+"aff": "",
+"date": "2026-12-18T08:37:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
+"slug": "lea-01-robe-fleurie-sur-le-tabouret",
+"img": "lea-01-robe-fleurie-sur-le-tabouret",
+"title": "Sur le tabouret",
+"shoot": "Léa 01 — Robe fleurie",
+"shootSlug": "lea-01-robe-fleurie",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un tabouret en bois, Léa croise les jambes, robe fleurie à volants déployée et regard malicieux vers l'objectif.",
+"aff": "",
+"date": "2026-12-18T08:37:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-robe-fleurie-collection-privee"
+},
+{
 "slug": "lea-01-chocolate-chic-fall-entree-du-palace",
 "img": "lea-01-chocolate-chic-fall-entree-du-palace",
 "title": "Entrée du palace",
@@ -24472,13 +24584,20 @@
 "lea-01-robe-fleurie-cuisine-de-campagne",
 "lea-01-robe-fleurie-regard-dore",
 "lea-01-robe-fleurie-linge-de-maison",
-"lea-01-robe-fleurie-reverie-pres-du-vaisselier"
+"lea-01-robe-fleurie-reverie-pres-du-vaisselier",
+"lea-01-robe-fleurie-pres-de-la-fenetre",
+"lea-01-robe-fleurie-assise-sur-la-table",
+"lea-01-robe-fleurie-rire-au-ras-du-sol",
+"lea-01-robe-fleurie-debout-face-au-soleil",
+"lea-01-robe-fleurie-reverence-fleurie",
+"lea-01-robe-fleurie-pose-legere",
+"lea-01-robe-fleurie-sur-le-tabouret"
 ],
 "models": [
 "Léa 01"
 ],
-"date": "2026-12-18T08:33:09.000Z",
-"count": 9,
+"date": "2026-12-18T08:37:13.000Z",
+"count": 16,
 "cover": "lea-01-robe-fleurie-accroupie-au-soleil"
 },
 {
@@ -27286,7 +27405,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1097
+"count": 1104
 },
 {
 "name": "Vénus",
