@@ -1,6 +1,646 @@
 {
 "photos": [
 {
+"slug": "lea-01-cuir-cachemire-portrait-taches-de-rousseur",
+"img": "lea-01-cuir-cachemire-portrait-taches-de-rousseur",
+"title": "Portrait taches de rousseur",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan sur Léa, boucles rousses relevées, main sous le menton, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-assise-sur-le-tabouret",
+"img": "lea-01-cuir-cachemire-assise-sur-le-tabouret",
+"title": "Assise sur le tabouret",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise jambes croisées sur un tabouret noir, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, fond de studio gris.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-main-dans-les-boucles",
+"img": "lea-01-cuir-cachemire-main-dans-les-boucles",
+"title": "Main dans les boucles",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en plan taille, une main dans ses boucles rousses, regard posé vers l'objectif.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-pas-vers-lobjectif",
+"img": "lea-01-cuir-cachemire-pas-vers-lobjectif",
+"title": "Pas vers l'objectif",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche vers l'objectif en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, sur le fond gris du studio.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-au-sol-bottes-croisees",
+"img": "lea-01-cuir-cachemire-au-sol-bottes-croisees",
+"title": "Au sol, bottes croisées",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol, appuyée sur une main, bottes hautes croisées, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-appui-sur-le-socle-noir",
+"img": "lea-01-cuir-cachemire-appui-sur-le-socle-noir",
+"title": "Appui sur le socle noir",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à un haut socle noir, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, fond de studio gris.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-sur-le-cube-regard-franc",
+"img": "lea-01-cuir-cachemire-sur-le-cube-regard-franc",
+"title": "Sur le cube, regard franc",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un cube noir, mains sur les genoux, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-main-sur-le-bras",
+"img": "lea-01-cuir-cachemire-main-sur-le-bras",
+"title": "Main sur le bras",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout, une main posée sur le bras, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, lumière douce de studio.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-ajustant-son-bracelet",
+"img": "lea-01-cuir-cachemire-ajustant-son-bracelet",
+"title": "Ajustant son bracelet",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois quarts ajuste son bracelet doré, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-genou-releve-au-sol",
+"img": "lea-01-cuir-cachemire-genou-releve-au-sol",
+"title": "Genou relevé au sol",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol, un genou relevé, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, fond gris.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-regard-par-dessus-lepaule",
+"img": "lea-01-cuir-cachemire-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos, main sur la hanche, se retourne vers l'objectif en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-sur-le-banc",
+"img": "lea-01-cuir-cachemire-sur-le-banc",
+"title": "Sur le banc",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise penchée en avant sur un banc noir, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-haut-tabouret",
+"img": "lea-01-cuir-cachemire-haut-tabouret",
+"title": "Haut tabouret",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa perchée sur un haut tabouret de bar, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, fond de studio gris.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-joue-dans-la-main",
+"img": "lea-01-cuir-cachemire-joue-dans-la-main",
+"title": "Joue dans la main",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa accoudée à un bloc blanc, la joue dans la main.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-bras-autour-du-genou",
+"img": "lea-01-cuir-cachemire-bras-autour-du-genou",
+"title": "Bras autour du genou",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol, le bras autour du genou, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-contre-la-console-noire",
+"img": "lea-01-cuir-cachemire-contre-la-console-noire",
+"title": "Contre la console noire",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée à une console noire, mains posées de chaque côté, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-pas-de-cote",
+"img": "lea-01-cuir-cachemire-pas-de-cote",
+"title": "Pas de côté",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en mouvement, de profil, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, sur fond gris.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-bras-croises-sur-le-tabouret",
+"img": "lea-01-cuir-cachemire-bras-croises-sur-le-tabouret",
+"title": "Bras croisés sur le tabouret",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un tabouret, bras croisés, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-eclat-de-rire",
+"img": "lea-01-cuir-cachemire-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa qui éclate de rire, main dans les cheveux, pull crème côtelé.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-meche-entre-les-doigts",
+"img": "lea-01-cuir-cachemire-meche-entre-les-doigts",
+"title": "Mèche entre les doigts",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa appuyée sur un socle noir joue avec une mèche, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-sourire-sur-le-tabouret",
+"img": "lea-01-cuir-cachemire-sourire-sur-le-tabouret",
+"title": "Sourire sur le tabouret",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un tabouret, mains jointes près du visage, sourire doux.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-main-dans-les-cheveux",
+"img": "lea-01-cuir-cachemire-main-dans-les-cheveux",
+"title": "Main dans les cheveux",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout, une main dans les cheveux, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, fond gris.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-assise-sur-le-cote",
+"img": "lea-01-cuir-cachemire-assise-sur-le-cote",
+"title": "Assise sur le côté",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol, jambes repliées sur le côté, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-pensive-sur-le-cube",
+"img": "lea-01-cuir-cachemire-pensive-sur-le-cube",
+"title": "Pensive sur le cube",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un cube noir, main sur la tempe, l'air pensif.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-sourire-en-coin",
+"img": "lea-01-cuir-cachemire-sourire-en-coin",
+"title": "Sourire en coin",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan sur Léa, sourire en coin, main près du cou, pull crème côtelé.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-penchee-mains-sur-les-genoux",
+"img": "lea-01-cuir-cachemire-penchee-mains-sur-les-genoux",
+"title": "Penchée, mains sur les genoux",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout penchée en avant, mains sur les genoux, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-sur-la-chaise-noire",
+"img": "lea-01-cuir-cachemire-sur-la-chaise-noire",
+"title": "Sur la chaise noire",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise de côté sur une chaise noire, le bras sur le dossier, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-penchee-sur-le-socle",
+"img": "lea-01-cuir-cachemire-penchee-sur-le-socle",
+"title": "Penchée sur le socle",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa penchée sur un socle noir, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, fond de studio gris.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-botte-sur-le-cube",
+"img": "lea-01-cuir-cachemire-botte-sur-le-cube",
+"title": "Botte sur le cube",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur des cubes noirs, une botte relevée, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-pres-de-lescabeau",
+"img": "lea-01-cuir-cachemire-pres-de-lescabeau",
+"title": "Près de l'escabeau",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa appuyée contre un escabeau gris, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-agenouillee-sourire",
+"img": "lea-01-cuir-cachemire-agenouillee-sourire",
+"title": "Agenouillée, sourire",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa agenouillée au sol, souriante, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-contre-la-colonne",
+"img": "lea-01-cuir-cachemire-contre-la-colonne",
+"title": "Contre la colonne",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée à une colonne noire, bras levés, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-assise-sur-le-socle",
+"img": "lea-01-cuir-cachemire-assise-sur-le-socle",
+"title": "Assise sur le socle",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord d'un socle noir, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-botte-en-avant",
+"img": "lea-01-cuir-cachemire-botte-en-avant",
+"title": "Botte en avant",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sur un tabouret noir, une botte tendue vers l'objectif, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-perchee-sur-le-tabouret",
+"img": "lea-01-cuir-cachemire-perchee-sur-le-tabouret",
+"title": "Perchée sur le tabouret",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa perchée sur un tabouret noir, regard doux, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-accroupie-regard-intense",
+"img": "lea-01-cuir-cachemire-accroupie-regard-intense",
+"title": "Accroupie, regard intense",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accroupie, avant-bras sur les genoux, regard intense, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-un-genou-au-sol",
+"img": "lea-01-cuir-cachemire-un-genou-au-sol",
+"title": "Un genou au sol",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa un genou au sol, le bras sur l'autre genou, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-mains-sur-la-table-basse",
+"img": "lea-01-cuir-cachemire-mains-sur-la-table-basse",
+"title": "Mains sur la table basse",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa penchée, mains posées sur une table basse noire, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-au-bord-de-la-planche",
+"img": "lea-01-cuir-cachemire-au-bord-de-la-planche",
+"title": "Au bord de la planche",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord d'une planche de bois, en pull crème côtelé, mini-jupe en cuir camel à boutons et bottes hautes chocolat, vue de trois quarts.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cuir-cachemire-allongee-au-sol",
+"img": "lea-01-cuir-cachemire-allongee-au-sol",
+"title": "Allongée au sol",
+"shoot": "Léa 01 — Cuir & Cachemire",
+"shootSlug": "lea-01-cuir-cachemire",
+"models": [
+"Léa 01"
+],
+"desc": "Léa allongée sur le sol gris du studio, bottes hautes chocolat, regard vers l'objectif.",
+"aff": "",
+"date": "2026-12-18T13:03:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-robe-fleurie-accroupie-au-soleil",
 "img": "lea-01-robe-fleurie-accroupie-au-soleil",
 "title": "Accroupie au soleil",
@@ -24573,6 +25213,58 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-cuir-cachemire",
+"name": "Léa 01 — Cuir & Cachemire",
+"photos": [
+"lea-01-cuir-cachemire-portrait-taches-de-rousseur",
+"lea-01-cuir-cachemire-assise-sur-le-tabouret",
+"lea-01-cuir-cachemire-main-dans-les-boucles",
+"lea-01-cuir-cachemire-pas-vers-lobjectif",
+"lea-01-cuir-cachemire-au-sol-bottes-croisees",
+"lea-01-cuir-cachemire-appui-sur-le-socle-noir",
+"lea-01-cuir-cachemire-sur-le-cube-regard-franc",
+"lea-01-cuir-cachemire-main-sur-le-bras",
+"lea-01-cuir-cachemire-ajustant-son-bracelet",
+"lea-01-cuir-cachemire-genou-releve-au-sol",
+"lea-01-cuir-cachemire-regard-par-dessus-lepaule",
+"lea-01-cuir-cachemire-sur-le-banc",
+"lea-01-cuir-cachemire-haut-tabouret",
+"lea-01-cuir-cachemire-joue-dans-la-main",
+"lea-01-cuir-cachemire-bras-autour-du-genou",
+"lea-01-cuir-cachemire-contre-la-console-noire",
+"lea-01-cuir-cachemire-pas-de-cote",
+"lea-01-cuir-cachemire-bras-croises-sur-le-tabouret",
+"lea-01-cuir-cachemire-eclat-de-rire",
+"lea-01-cuir-cachemire-meche-entre-les-doigts",
+"lea-01-cuir-cachemire-sourire-sur-le-tabouret",
+"lea-01-cuir-cachemire-main-dans-les-cheveux",
+"lea-01-cuir-cachemire-assise-sur-le-cote",
+"lea-01-cuir-cachemire-pensive-sur-le-cube",
+"lea-01-cuir-cachemire-sourire-en-coin",
+"lea-01-cuir-cachemire-penchee-mains-sur-les-genoux",
+"lea-01-cuir-cachemire-sur-la-chaise-noire",
+"lea-01-cuir-cachemire-penchee-sur-le-socle",
+"lea-01-cuir-cachemire-botte-sur-le-cube",
+"lea-01-cuir-cachemire-pres-de-lescabeau",
+"lea-01-cuir-cachemire-agenouillee-sourire",
+"lea-01-cuir-cachemire-contre-la-colonne",
+"lea-01-cuir-cachemire-assise-sur-le-socle",
+"lea-01-cuir-cachemire-botte-en-avant",
+"lea-01-cuir-cachemire-perchee-sur-le-tabouret",
+"lea-01-cuir-cachemire-accroupie-regard-intense",
+"lea-01-cuir-cachemire-un-genou-au-sol",
+"lea-01-cuir-cachemire-mains-sur-la-table-basse",
+"lea-01-cuir-cachemire-au-bord-de-la-planche",
+"lea-01-cuir-cachemire-allongee-au-sol"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-18T13:03:24.000Z",
+"count": 40,
+"cover": "lea-01-cuir-cachemire-portrait-taches-de-rousseur"
+},
+{
 "slug": "lea-01-robe-fleurie",
 "name": "Léa 01 — Robe fleurie",
 "photos": [
@@ -27405,7 +28097,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1104
+"count": 1144
 },
 {
 "name": "Vénus",
