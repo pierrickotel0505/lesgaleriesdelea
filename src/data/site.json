@@ -1,6 +1,166 @@
 {
 "photos": [
 {
+"slug": "lea-01-golden-courtyard-dans-la-cour-doree",
+"img": "lea-01-golden-courtyard-dans-la-cour-doree",
+"title": "Dans la cour dorée",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose debout dans une cour de villa en pierre, top à lanières croisées et jupe crayon beige, feuilles d'automne au sol.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-pause-sur-la-banquette",
+"img": "lea-01-golden-courtyard-pause-sur-la-banquette",
+"title": "Pause sur la banquette",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur une banquette de jardin drapée d'un plaid rouille, jambes croisées, sandales montantes beiges.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-portrait-aux-boucles-rousses",
+"img": "lea-01-golden-courtyard-portrait-aux-boucles-rousses",
+"title": "Portrait aux boucles rousses",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché de Léa, boucles rousses sur l'épaule, top à lanières beige devant la vigne vierge rougie.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-sous-les-arcades",
+"img": "lea-01-golden-courtyard-sous-les-arcades",
+"title": "Sous les arcades",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance sous les arcades de pierre de la villa, silhouette beige baignée de lumière d'automne.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-sur-les-marches",
+"img": "lea-01-golden-courtyard-sur-les-marches",
+"title": "Sur les marches",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur les marches de pierre de la cour, jupe crayon beige et sandales à lanières, feuilles mortes autour.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-larche-du-jardin",
+"img": "lea-01-golden-courtyard-larche-du-jardin",
+"title": "L'arche du jardin",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout sous une arche de pierre ouvrant sur le jardin, ensemble beige à lanières dans la lumière dorée.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-la-balustrade",
+"img": "lea-01-golden-courtyard-la-balustrade",
+"title": "La balustrade",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Léa appuyée à une balustrade de pierre, collines d'automne en arrière-plan, top croisé et jupe crayon beige.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-la-galerie-aux-lanternes",
+"img": "lea-01-golden-courtyard-la-galerie-aux-lanternes",
+"title": "La galerie aux lanternes",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose dans la galerie voûtée aux lanternes, tenue beige à lanières au milieu des pierres blondes.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-regard-dautomne",
+"img": "lea-01-golden-courtyard-regard-dautomne",
+"title": "Regard d'automne",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan sur le visage de Léa, taches de rousseur et boucles cuivrées, col à lanières beige.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
+"slug": "lea-01-golden-courtyard-sur-le-seuil",
+"img": "lea-01-golden-courtyard-sur-le-seuil",
+"title": "Sur le seuil",
+"shoot": "Léa 01 — Golden Courtyard",
+"shootSlug": "lea-01-golden-courtyard",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout sur le seuil d'une porte en arche de pierre, ensemble beige, pots de fleurs automnales autour.",
+"aff": "",
+"date": "2026-12-19T23:13:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-golden-courtyard-collection-privee"
+},
+{
 "slug": "lea-01-red-elegance-devant-la-boutique-de-noel",
 "img": "lea-01-red-elegance-devant-la-boutique-de-noel",
 "title": "Devant la Boutique de Noël",
@@ -27413,6 +27573,28 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-golden-courtyard",
+"name": "Léa 01 — Golden Courtyard",
+"photos": [
+"lea-01-golden-courtyard-dans-la-cour-doree",
+"lea-01-golden-courtyard-pause-sur-la-banquette",
+"lea-01-golden-courtyard-portrait-aux-boucles-rousses",
+"lea-01-golden-courtyard-sous-les-arcades",
+"lea-01-golden-courtyard-sur-les-marches",
+"lea-01-golden-courtyard-larche-du-jardin",
+"lea-01-golden-courtyard-la-balustrade",
+"lea-01-golden-courtyard-la-galerie-aux-lanternes",
+"lea-01-golden-courtyard-regard-dautomne",
+"lea-01-golden-courtyard-sur-le-seuil"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-19T23:13:57.000Z",
+"count": 10,
+"cover": "lea-01-golden-courtyard-dans-la-cour-doree"
+},
+{
 "slug": "lea-01-red-elegance",
 "name": "Léa 01 — Red Elegance",
 "photos": [
@@ -30456,7 +30638,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1243
+"count": 1253
 },
 {
 "name": "Vénus",
@@ -30788,6 +30970,10 @@
 {
 "slug": "lea-01-red-elegance-collection-privee",
 "name": "Léa 01 — Red Elegance · Collection privée"
+},
+{
+"slug": "lea-01-golden-courtyard-collection-privee",
+"name": "Léa 01 — Golden Courtyard · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
