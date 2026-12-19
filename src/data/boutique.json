@@ -26,6 +26,28 @@
     "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais."
   },
   {
+    "slug": "pack-red-and-gold",
+    "name": "Pack Red and Gold",
+    "tagline": "Chemise en satin rouge, mini-jupe plissée dorée et salon de velours : une série glamour IA rouge et or pour les fêtes",
+    "price": "7 €",
+    "url": "https://payhip.com/b/85uEY",
+    "cover": "lea-01-red-and-gold-etincelles-dorees",
+    "shootSlug": "lea-01-red-and-gold",
+    "format": "Guide PDF · 10 pages",
+    "intro": "La méthode utilisée pour le shooting Red and Gold : une chemise en satin rouge, une mini-jupe plissée dorée métallisée, des escarpins dorés ou vernis noirs, et trois décors — salon de velours rouge, studio d'étincelles et atelier ensoleillé. Le même personnage, la même tenue et la même lumière sur toute la série.",
+    "includes": [
+      "Méthode de cohérence en 4 étapes",
+      "Fiches personnage, tenue, décors et lumière",
+      "Un prompt maître réutilisable",
+      "10 prompts prêts à l'emploi, une pose chacun",
+      "Planche 4 poses et 3 variantes de décor",
+      "Un prompt vidéo pour animer une image (Gemini, Veo)",
+      "Kit de publication Pinterest et Instagram",
+      "Les erreurs courantes et leurs corrections"
+    ],
+    "tools": "Pensé pour ChatGPT et Gemini, adaptable à Midjourney, Leonardo ou Flux. Prompts en anglais, explications en français."
+  },
+  {
     "slug": "pack-nuit-haussmann",
     "name": "Pack Nuit Haussmann",
     "tagline": "Body en satin et dentelle noire, masque vénitien et appartement haussmannien au crépuscule : une série boudoir IA élégante",
