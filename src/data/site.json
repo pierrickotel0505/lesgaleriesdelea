@@ -1,6 +1,1070 @@
 {
 "photos": [
 {
+"slug": "lea-01-red-elegance-devant-la-boutique-de-noel",
+"img": "lea-01-red-elegance-devant-la-boutique-de-noel",
+"title": "Devant la Boutique de Noël",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose devant une vitrine « Boutique de Noël » enneigée, robe pull rouge côtelée, sac noir à la main et sandales à lacets.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-dans-la-galerie-marbree",
+"img": "lea-01-red-elegance-dans-la-galerie-marbree",
+"title": "Dans la galerie marbrée",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Debout au milieu d'une galerie marchande en marbre décorée pour Noël, Léa porte la robe rouge col montant et tient son sac demi-lune noir.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-assise-sur-la-banquette",
+"img": "lea-01-red-elegance-assise-sur-la-banquette",
+"title": "Assise sur la banquette",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une banquette de velours bordeaux devant une vitrine illuminée, jambes croisées, menton dans la main, sac noir posé à côté d'elle.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-contre-la-vitrine",
+"img": "lea-01-red-elegance-contre-la-vitrine",
+"title": "Contre la vitrine",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée d'une main au rebord d'une vitrine de Noël, Léa croise les jambes dans ses sandales noires à lacets, sac à l'épaule.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-le-sac-entre-les-mains",
+"img": "lea-01-red-elegance-le-sac-entre-les-mains",
+"title": "Le sac entre les mains",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Face à l'objectif devant une vitrine dorée, Léa tient son sac demi-lune noir à deux mains, collier et créoles dorés.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-sapins-et-paquets-cadeaux",
+"img": "lea-01-red-elegance-sapins-et-paquets-cadeaux",
+"title": "Sapins et paquets cadeaux",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Devant une vitrine remplie de sapins et de cadeaux, Léa pose bien droite dans sa robe pull rouge, sac noir à la main.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-le-sac-a-lepaule",
+"img": "lea-01-red-elegance-le-sac-a-lepaule",
+"title": "Le sac à l'épaule",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Sac noir porté haut sur l'épaule, Léa avance d'un pas devant une vitrine décorée de rennes dorés et de guirlandes.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-main-sur-la-hanche-en-cabine",
+"img": "lea-01-red-elegance-main-sur-la-hanche-en-cabine",
+"title": "Main sur la hanche en cabine",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "En cabine d'essayage entre rideaux de velours rouge, Léa pose main sur la hanche, son reflet visible dans le grand miroir.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-sur-le-pouf-de-velours",
+"img": "lea-01-red-elegance-sur-le-pouf-de-velours",
+"title": "Sur le pouf de velours",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un pouf beige en cabine, jambes croisées, Léa appuie la joue sur sa main, robe rouge col montant et sandales à brides.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-sous-larche-enneigee",
+"img": "lea-01-red-elegance-sous-larche-enneigee",
+"title": "Sous l'arche enneigée",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Sous une arche de sapin enneigée, Léa pose main sur la hanche, une pochette argentée à la main, devant une vitrine de fête.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-le-bras-leve-au-miroir",
+"img": "lea-01-red-elegance-le-bras-leve-au-miroir",
+"title": "Le bras levé au miroir",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à une console de marbre en cabine, Léa lève un bras dans ses cheveux roux, reflet de dos dans le miroir.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1080,
+"h": 1440,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-regard-de-cote",
+"img": "lea-01-red-elegance-regard-de-cote",
+"title": "Regard de côté",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Devant une vitrine de Noël, Léa sourit de côté, sac noir sous le bras, jambes croisées dans ses sandales à lacets.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-la-main-dans-les-cheveux",
+"img": "lea-01-red-elegance-la-main-dans-les-cheveux",
+"title": "La main dans les cheveux",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans ses boucles rousses, Léa pose devant une vitrine au renne doré et au manteau de fourrure ivoire.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-entre-les-rideaux-rouges",
+"img": "lea-01-red-elegance-entre-les-rideaux-rouges",
+"title": "Entre les rideaux rouges",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Entre deux rideaux de velours rouge, Léa lève une main dans ses cheveux, sac chaîne à la main, face au miroir de la cabine.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-trottoir-enneige",
+"img": "lea-01-red-elegance-trottoir-enneige",
+"title": "Trottoir enneigé",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Sur un trottoir saupoudré de neige, Léa se tient devant une vitrine de robes de soirée, sac noir à l'épaule.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-regard-par-dessus-lepaule",
+"img": "lea-01-red-elegance-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts devant une vitrine de robes en velours, Léa se retourne vers l'objectif, sac noir à l'épaule.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-accroupie-devant-la-vitrine",
+"img": "lea-01-red-elegance-accroupie-devant-la-vitrine",
+"title": "Accroupie devant la vitrine",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie devant une vitrine au casse-noisette, Léa pose le menton sur sa main, sandales à lacets bien visibles.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-dans-le-fauteuil-bordeaux",
+"img": "lea-01-red-elegance-dans-le-fauteuil-bordeaux",
+"title": "Dans le fauteuil bordeaux",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Installée dans un fauteuil de velours bordeaux au cœur de la boutique, Léa croise les jambes, sac noir posé près d'elle.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-contre-le-rideau-de-cabine",
+"img": "lea-01-red-elegance-contre-le-rideau-de-cabine",
+"title": "Contre le rideau de cabine",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée au rideau beige de la cabine, Léa pose de face dans la robe pull rouge, son reflet de dos dans le miroir.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-sur-la-fourrure-blanche",
+"img": "lea-01-red-elegance-sur-la-fourrure-blanche",
+"title": "Sur la fourrure blanche",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une fourrure ivoire dans une vitrine de Noël éclairée de lanternes, Léa croise les jambes, menton dans la main.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1080,
+"h": 1440,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-la-main-sur-la-vitre",
+"img": "lea-01-red-elegance-la-main-sur-la-vitre",
+"title": "La main sur la vitre",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, une main posée sur la vitrine, Léa tient son sac demi-lune noir dans une galerie illuminée.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-au-comptoir-de-marbre",
+"img": "lea-01-red-elegance-au-comptoir-de-marbre",
+"title": "Au comptoir de marbre",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à un comptoir de marbre devant un sapin, Léa remet une boucle derrière son oreille, regard vers l'objectif.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-pres-du-mannequin",
+"img": "lea-01-red-elegance-pres-du-mannequin",
+"title": "Près du mannequin",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée au cadre d'une vitrine près d'un mannequin en fourrure, Léa joue avec ses cheveux, sac à l'épaule.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-accoudee-a-la-vitrine",
+"img": "lea-01-red-elegance-accoudee-a-la-vitrine",
+"title": "Accoudée à la vitrine",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la vitrine d'une boutique de luxe, Léa sourit, sac noir à l'épaule et jambes croisées.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-le-sac-chaine",
+"img": "lea-01-red-elegance-le-sac-chaine",
+"title": "Le sac chaîne",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "En cabine, un bras levé, Léa porte un sac noir à chaîne dorée en bandoulière, reflet dans le miroir derrière elle.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-la-balade-du-soir",
+"img": "lea-01-red-elegance-la-balade-du-soir",
+"title": "La balade du soir",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche dans une rue commerçante mouillée bordée de guirlandes, sac demi-lune noir à la main.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-le-look-en-studio",
+"img": "lea-01-red-elegance-le-look-en-studio",
+"title": "Le look en studio",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Sur fond gris de studio, le look complet : robe pull rouge, sac demi-lune noir, sandales noires à lacets, bijoux dorés.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
+"slug": "lea-01-red-elegance-dans-les-allees-de-la-boutique",
+"img": "lea-01-red-elegance-dans-les-allees-de-la-boutique",
+"title": "Dans les allées de la boutique",
+"shoot": "Léa 01 — Red Elegance",
+"shootSlug": "lea-01-red-elegance",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance dans les allées d'une boutique décorée pour les fêtes, sac noir à la main, robe rouge côtelée.",
+"aff": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880",
+"date": "2026-12-19T16:44:17.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-elegance-collection-privee",
+"shop": [
+{
+"name": "Robe pull rouge col montant en maille côtelée",
+"url": "https://www.amazon.fr/dp/B07P6K8T37/ref=cm_sw_r_as_gl_apa_gl_i_dl_RDAJ4FPF1F83V4D4ZSQ2?linkCode=ml1&tag=novadex-21&linkId=9ad0fbd6cc3c76e1a7acee7fb3cb6880"
+},
+{
+"name": "Sandales noires à talon et lacets",
+"url": "https://www.amazon.fr/dp/B0822JNBVQ/ref=cm_sw_r_as_gl_apa_gl_i_Z6DHCPXYC10SXPAXCFHX?linkCode=ml1&tag=novadex-21&linkId=f043ba7d8e44bd94da4dafbb5bf3e5aa"
+},
+{
+"name": "Sac demi-lune noir porté épaule",
+"url": "https://www.amazon.fr/dp/B09SHCVRQM/ref=cm_sw_r_as_gl_apa_gl_i_dl_025KCY9BBVCAJXCA86EX?linkCode=ml1&tag=novadex-21&linkId=cc6e7369f22685aa05e8332e4a1b3031"
+},
+{
+"name": "Créoles dorées rectangulaires",
+"url": "https://www.amazon.fr/dp/B0FY65RLMR/ref=cm_sw_r_as_gl_apa_gl_i_dl_RHCSKWP9EX6EYXEHQHVX?linkCode=ml1&tag=novadex-21&linkId=322c40f43ab0e7192a2f3cdf00bb90a8"
+},
+{
+"name": "Collier chaîne dorée",
+"url": "https://www.amazon.fr/dp/B0GYZH749M/ref=cm_sw_r_as_gl_apa_gl_i_dl_QSMQH9C3A1XX2N47YRC4?linkCode=ml1&tag=novadex-21&linkId=13c49689fccb7ebdc55b2ac4e2458fd3"
+}
+]
+},
+{
 "slug": "lea-01-orange-palace-reine-de-la-salle-de-bal",
 "img": "lea-01-orange-palace-reine-de-la-salle-de-bal",
 "title": "Reine de la salle de bal",
@@ -26349,6 +27413,46 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-red-elegance",
+"name": "Léa 01 — Red Elegance",
+"photos": [
+"lea-01-red-elegance-devant-la-boutique-de-noel",
+"lea-01-red-elegance-dans-la-galerie-marbree",
+"lea-01-red-elegance-assise-sur-la-banquette",
+"lea-01-red-elegance-contre-la-vitrine",
+"lea-01-red-elegance-le-sac-entre-les-mains",
+"lea-01-red-elegance-sapins-et-paquets-cadeaux",
+"lea-01-red-elegance-le-sac-a-lepaule",
+"lea-01-red-elegance-main-sur-la-hanche-en-cabine",
+"lea-01-red-elegance-sur-le-pouf-de-velours",
+"lea-01-red-elegance-sous-larche-enneigee",
+"lea-01-red-elegance-le-bras-leve-au-miroir",
+"lea-01-red-elegance-regard-de-cote",
+"lea-01-red-elegance-la-main-dans-les-cheveux",
+"lea-01-red-elegance-entre-les-rideaux-rouges",
+"lea-01-red-elegance-trottoir-enneige",
+"lea-01-red-elegance-regard-par-dessus-lepaule",
+"lea-01-red-elegance-accroupie-devant-la-vitrine",
+"lea-01-red-elegance-dans-le-fauteuil-bordeaux",
+"lea-01-red-elegance-contre-le-rideau-de-cabine",
+"lea-01-red-elegance-sur-la-fourrure-blanche",
+"lea-01-red-elegance-la-main-sur-la-vitre",
+"lea-01-red-elegance-au-comptoir-de-marbre",
+"lea-01-red-elegance-pres-du-mannequin",
+"lea-01-red-elegance-accoudee-a-la-vitrine",
+"lea-01-red-elegance-le-sac-chaine",
+"lea-01-red-elegance-la-balade-du-soir",
+"lea-01-red-elegance-le-look-en-studio",
+"lea-01-red-elegance-dans-les-allees-de-la-boutique"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-19T16:44:17.000Z",
+"count": 28,
+"cover": "lea-01-red-elegance-devant-la-boutique-de-noel"
+},
+{
 "slug": "lea-01-orange-palace",
 "name": "Léa 01 — Orange Palace",
 "photos": [
@@ -29352,7 +30456,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1215
+"count": 1243
 },
 {
 "name": "Vénus",
@@ -29680,6 +30784,10 @@
 {
 "slug": "lea-01-orange-palace-collection-privee",
 "name": "Léa 01 — Orange Palace · Collection privée"
+},
+{
+"slug": "lea-01-red-elegance-collection-privee",
+"name": "Léa 01 — Red Elegance · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
