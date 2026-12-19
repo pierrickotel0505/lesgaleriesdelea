@@ -1,6 +1,182 @@
 {
 "photos": [
 {
+"slug": "lea-01-white-knit-chalet-pieds-nus-contre-la-rampe",
+"img": "lea-01-white-knit-chalet-pieds-nus-contre-la-rampe",
+"title": "Pieds nus contre la rampe",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en pied, pieds nus, appuyée à la rampe noire de l'escalier en bois, crop top en maille côtelée blanche à découpe et jupe longue assortie.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-portrait-a-la-fenetre",
+"img": "lea-01-white-knit-chalet-portrait-a-la-fenetre",
+"title": "Portrait à la fenêtre",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché de Léa près d'une grande fenêtre, boucles cuivrées, taches de rousseur et maille blanche dans la lumière dorée du chalet.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-assise-sur-les-marches",
+"img": "lea-01-white-knit-chalet-assise-sur-les-marches",
+"title": "Assise sur les marches",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur les marches en chêne, la joue posée sur la main, ensemble en maille côtelée blanche.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-pause-sur-lescalier",
+"img": "lea-01-white-knit-chalet-pause-sur-lescalier",
+"title": "Pause sur l'escalier",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée aux marches, genoux relevés, jupe en maille blanche fendue, soleil d'hiver sur le bois clair.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-la-descente-de-lescalier",
+"img": "lea-01-white-knit-chalet-la-descente-de-lescalier",
+"title": "La descente de l'escalier",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend l'escalier du chalet, une main sur la rampe noire, crop top et jupe longue en maille blanche.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-contre-le-mur-de-bois",
+"img": "lea-01-white-knit-chalet-contre-le-mur-de-bois",
+"title": "Contre le mur de bois",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée au lambris, une main dans ses boucles rousses, regard baissé, maille blanche à découpe.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-reverie-sur-les-marches",
+"img": "lea-01-white-knit-chalet-reverie-sur-les-marches",
+"title": "Rêverie sur les marches",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur une marche, la main sous le menton, jambes croisées sous la jupe fendue en maille blanche.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-face-a-lobjectif",
+"img": "lea-01-white-knit-chalet-face-a-lobjectif",
+"title": "Face à l'objectif",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout au pied de l'escalier, de face, bras le long du corps, ensemble crop top et jupe en maille côtelée blanche.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-regard-par-dessus-lepaule",
+"img": "lea-01-white-knit-chalet-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil contre la rampe, regard tourné vers l'objectif, jupe longue en maille blanche et parquet clair.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-la-main-sur-la-rampe",
+"img": "lea-01-white-knit-chalet-la-main-sur-la-rampe",
+"title": "La main sur la rampe",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout au bas des marches, une main sur la rampe noire, maille blanche et lumière chaude du chalet.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-white-knit-chalet-assise-pres-de-la-rampe",
+"img": "lea-01-white-knit-chalet-assise-pres-de-la-rampe",
+"title": "Assise près de la rampe",
+"shoot": "Léa 01 — White Knit Chalet",
+"shootSlug": "lea-01-white-knit-chalet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur les marches en bois, la main posée sur la rampe, crop top à découpe et jupe en maille blanche.",
+"aff": "",
+"date": "2026-12-19T09:30:29.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
 "slug": "lea-01-red-and-gold-debout-au-salon-rouge",
 "img": "lea-01-red-and-gold-debout-au-salon-rouge",
 "title": "Debout au salon rouge",
@@ -25853,6 +26029,29 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-white-knit-chalet",
+"name": "Léa 01 — White Knit Chalet",
+"photos": [
+"lea-01-white-knit-chalet-pieds-nus-contre-la-rampe",
+"lea-01-white-knit-chalet-portrait-a-la-fenetre",
+"lea-01-white-knit-chalet-assise-sur-les-marches",
+"lea-01-white-knit-chalet-pause-sur-lescalier",
+"lea-01-white-knit-chalet-la-descente-de-lescalier",
+"lea-01-white-knit-chalet-contre-le-mur-de-bois",
+"lea-01-white-knit-chalet-reverie-sur-les-marches",
+"lea-01-white-knit-chalet-face-a-lobjectif",
+"lea-01-white-knit-chalet-regard-par-dessus-lepaule",
+"lea-01-white-knit-chalet-la-main-sur-la-rampe",
+"lea-01-white-knit-chalet-assise-pres-de-la-rampe"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-19T09:30:29.000Z",
+"count": 11,
+"cover": "lea-01-white-knit-chalet-pieds-nus-contre-la-rampe"
+},
+{
 "slug": "lea-01-red-and-gold",
 "name": "Léa 01 — Red and Gold",
 "photos": [
@@ -28801,7 +29000,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1184
+"count": 1195
 },
 {
 "name": "Vénus",
