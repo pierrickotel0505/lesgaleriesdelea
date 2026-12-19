@@ -1,6 +1,326 @@
 {
 "photos": [
 {
+"slug": "lea-01-red-and-gold-debout-au-salon-rouge",
+"img": "lea-01-red-and-gold-debout-au-salon-rouge",
+"title": "Debout au salon rouge",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout devant un canapé de velours rouge, chemise en satin rouge et mini-jupe plissée dorée, escarpins dorés.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-etincelles-dorees",
+"img": "lea-01-red-and-gold-etincelles-dorees",
+"title": "Étincelles dorées",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Main dans ses boucles rousses, Léa pose en chemise satin rouge et jupe dorée au milieu d'étincelles et de volutes de feu.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-portrait-en-satin-rouge",
+"img": "lea-01-red-and-gold-portrait-en-satin-rouge",
+"title": "Portrait en satin rouge",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, boucles cuivrées et taches de rousseur, chemise en satin rouge ouverte, lumière chaude.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1080,
+"h": 1440,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-lumiere-de-latelier",
+"img": "lea-01-red-and-gold-lumiere-de-latelier",
+"title": "Lumière de l'atelier",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Dans un atelier aux murs patinés, Léa lève la main dans ses cheveux, chemise rouge et jupe plissée dorée au soleil.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-sourire-a-la-fenetre",
+"img": "lea-01-red-and-gold-sourire-a-la-fenetre",
+"title": "Sourire à la fenêtre",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au sol près d'une grande fenêtre, Léa sourit par-dessus l'épaule, chemise satin rouge et escarpins noirs.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-volutes-de-feu",
+"img": "lea-01-red-and-gold-volutes-de-feu",
+"title": "Volutes de feu",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Mains sur les hanches, Léa se tient droite sur un sol miroir, entourée de volutes rouges et dorées.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-assise-sur-le-velours",
+"img": "lea-01-red-and-gold-assise-sur-le-velours",
+"title": "Assise sur le velours",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord d'un canapé de velours rouge, chemise satin ouverte et mini-jupe dorée, lumière de lampe.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-alanguie-sur-le-canape",
+"img": "lea-01-red-and-gold-alanguie-sur-le-canape",
+"title": "Alanguie sur le canapé",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur un canapé de velours bordeaux, Léa fixe l'objectif, jupe dorée et chemise rouge en satin.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-a-genoux-sur-le-velours",
+"img": "lea-01-red-and-gold-a-genoux-sur-le-velours",
+"title": "À genoux sur le velours",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Léa à genoux sur un canapé rouge, regard direct, chemise en satin rouge et jupe plissée dorée.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1080,
+"h": 1440,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-main-sur-la-hanche",
+"img": "lea-01-red-and-gold-main-sur-la-hanche",
+"title": "Main sur la hanche",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans un salon rouge et or, Léa pose main sur la hanche en chemise satin et mini-jupe dorée.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-projecteur-dore",
+"img": "lea-01-red-and-gold-projecteur-dore",
+"title": "Projecteur doré",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Dans un studio sombre au marbre noir, Léa pose près d'un projecteur vintage, chemise rouge et jupe dorée.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-la-chaise-de-latelier",
+"img": "lea-01-red-and-gold-la-chaise-de-latelier",
+"title": "La chaise de l'atelier",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées sur une chaise ancienne, Léa sourit dans un atelier lumineux, escarpins vernis noirs.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-pieds-en-lair",
+"img": "lea-01-red-and-gold-pieds-en-lair",
+"title": "Pieds en l'air",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le ventre sur un canapé, Léa joue avec ses boucles, talons dorés levés derrière elle.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1080,
+"h": 1182,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-le-bras-sur-le-dossier",
+"img": "lea-01-red-and-gold-le-bras-sur-le-dossier",
+"title": "Le bras sur le dossier",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Léa alanguie sur un canapé capitonné bordeaux, bras sur le dossier, sandales dorées à brides.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-contre-jour-a-la-fenetre",
+"img": "lea-01-red-and-gold-contre-jour-a-la-fenetre",
+"title": "Contre-jour à la fenêtre",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts devant une fenêtre ensoleillée, Léa remonte ses boucles, chemise satin rouge et jupe dorée.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-vue-den-haut",
+"img": "lea-01-red-and-gold-vue-den-haut",
+"title": "Vue d'en haut",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Vue plongeante sur Léa, mains sur les hanches, dans un salon de velours rouge aux lampes dorées.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-debout-au-soleil",
+"img": "lea-01-red-and-gold-debout-au-soleil",
+"title": "Debout au soleil",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans la lumière de l'atelier, Léa pose en chemise rouge, mini-jupe dorée et escarpins noirs.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-a-genoux-dans-la-lumiere",
+"img": "lea-01-red-and-gold-a-genoux-dans-la-lumiere",
+"title": "À genoux dans la lumière",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Léa à genoux sur le béton ciré d'un atelier, sourire espiègle, chemise satin rouge et jupe dorée.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-jambes-croisees-au-salon",
+"img": "lea-01-red-and-gold-jambes-croisees-au-salon",
+"title": "Jambes croisées au salon",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un canapé de velours rouge, Léa croise les jambes, escarpins dorés et chemise en satin.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1080,
+"h": 1446,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
+"slug": "lea-01-red-and-gold-danse-des-etincelles",
+"img": "lea-01-red-and-gold-danse-des-etincelles",
+"title": "Danse des étincelles",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Léa main dans les cheveux au cœur d'une pluie d'étincelles dorées, sur un sol laqué qui reflète la lumière.",
+"aff": "",
+"date": "2026-12-19T08:25:13.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
 "slug": "lea-01-cobalt-paradise-regard-entre-les-mains",
 "img": "lea-01-cobalt-paradise-regard-entre-les-mains",
 "title": "Regard entre les mains",
@@ -25533,6 +25853,38 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-red-and-gold",
+"name": "Léa 01 — Red and Gold",
+"photos": [
+"lea-01-red-and-gold-debout-au-salon-rouge",
+"lea-01-red-and-gold-etincelles-dorees",
+"lea-01-red-and-gold-portrait-en-satin-rouge",
+"lea-01-red-and-gold-lumiere-de-latelier",
+"lea-01-red-and-gold-sourire-a-la-fenetre",
+"lea-01-red-and-gold-volutes-de-feu",
+"lea-01-red-and-gold-assise-sur-le-velours",
+"lea-01-red-and-gold-alanguie-sur-le-canape",
+"lea-01-red-and-gold-a-genoux-sur-le-velours",
+"lea-01-red-and-gold-main-sur-la-hanche",
+"lea-01-red-and-gold-projecteur-dore",
+"lea-01-red-and-gold-la-chaise-de-latelier",
+"lea-01-red-and-gold-pieds-en-lair",
+"lea-01-red-and-gold-le-bras-sur-le-dossier",
+"lea-01-red-and-gold-contre-jour-a-la-fenetre",
+"lea-01-red-and-gold-vue-den-haut",
+"lea-01-red-and-gold-debout-au-soleil",
+"lea-01-red-and-gold-a-genoux-dans-la-lumiere",
+"lea-01-red-and-gold-jambes-croisees-au-salon",
+"lea-01-red-and-gold-danse-des-etincelles"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-19T08:25:13.000Z",
+"count": 20,
+"cover": "lea-01-red-and-gold-debout-au-salon-rouge"
+},
+{
 "slug": "lea-01-cobalt-paradise",
 "name": "Léa 01 — Cobalt Paradise",
 "photos": [
@@ -28449,7 +28801,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1164
+"count": 1184
 },
 {
 "name": "Vénus",
@@ -28769,6 +29121,10 @@
 {
 "slug": "lea-01-cobalt-paradise-collection-privee",
 "name": "Léa 01 — Cobalt Paradise · Collection privée"
+},
+{
+"slug": "lea-01-red-and-gold-collection-privee",
+"name": "Léa 01 — Red and Gold · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
