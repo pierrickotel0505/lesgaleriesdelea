@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-lumiere-du-matin-reverie-sur-la-banquette",
+"img": "lea-01-lumiere-du-matin-reverie-sur-la-banquette",
+"title": "Rêverie sur la banquette",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur une banquette capitonnée, menton posé sur la main, body à plumetis et regard tourné vers la fenêtre.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-le-sourire-du-matin",
+"img": "lea-01-lumiere-du-matin-le-sourire-du-matin",
+"title": "Le sourire du matin",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa rit face à l'objectif, mains posées sur la banquette, boucles rousses baignées de lumière.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-face-aux-moulures",
+"img": "lea-01-lumiere-du-matin-face-aux-moulures",
+"title": "Face aux moulures",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la banquette ancienne, regard de côté, devant un grand miroir sculpté.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-sur-le-rebord-de-la-fenetre",
+"img": "lea-01-lumiere-du-matin-sur-le-rebord-de-la-fenetre",
+"title": "Sur le rebord de la fenêtre",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa installée sur le rebord en bois de la fenêtre, une main sur la vitre, jambes repliées au soleil.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-un-genou-contre-la-vitre",
+"img": "lea-01-lumiere-du-matin-un-genou-contre-la-vitre",
+"title": "Un genou contre la vitre",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise près de la fenêtre, un genou relevé entre les bras, regard perdu vers le jardin.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-sourire-au-boudoir",
+"img": "lea-01-lumiere-du-matin-sourire-au-boudoir",
+"title": "Sourire au boudoir",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit, assise de trois quarts sur une méridienne capitonnée, voilages clairs en arrière-plan.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-les-genoux-dans-les-bras",
+"img": "lea-01-lumiere-du-matin-les-genoux-dans-les-bras",
+"title": "Les genoux dans les bras",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa recroquevillée sur la banquette, genoux serrés dans les bras, regard baissé et lumière douce.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-profil-au-soleil",
+"img": "lea-01-lumiere-du-matin-profil-au-soleil",
+"title": "Profil au soleil",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil au bord de la banquette, bras tendus sur les genoux, visage tourné vers la lumière.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-accoudee-au-dossier",
+"img": "lea-01-lumiere-du-matin-accoudee-au-dossier",
+"title": "Accoudée au dossier",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée au dossier de la méridienne, pieds nus sur le parquet, regard vers l'objectif.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-eclat-de-rire",
+"img": "lea-01-lumiere-du-matin-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa rit franchement, penchée en avant sur la banquette, mains jointes sur les genoux.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-pause-en-lumiere-douce",
+"img": "lea-01-lumiere-du-matin-pause-en-lumiere-douce",
+"title": "Pause en lumière douce",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bout de la banquette, mains croisées sur les genoux, port de tête droit et regard calme.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
+"slug": "lea-01-lumiere-du-matin-une-main-sur-le-rideau",
+"img": "lea-01-lumiere-du-matin-une-main-sur-le-rideau",
+"title": "Une main sur le rideau",
+"shoot": "Léa 01 — Lumière du matin",
+"shootSlug": "lea-01-lumiere-du-matin",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise près de la fenêtre, une main sur le voilage en lin, visage tourné vers le jour.",
+"aff": "",
+"date": "2026-12-22T08:43:28.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-lumiere-du-matin-collection-privee"
+},
+{
 "slug": "lea-01-golden-courtyard-dans-la-cour-doree",
 "img": "lea-01-golden-courtyard-dans-la-cour-doree",
 "title": "Dans la cour dorée",
@@ -27573,6 +27765,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-lumiere-du-matin",
+"name": "Léa 01 — Lumière du matin",
+"photos": [
+"lea-01-lumiere-du-matin-reverie-sur-la-banquette",
+"lea-01-lumiere-du-matin-le-sourire-du-matin",
+"lea-01-lumiere-du-matin-face-aux-moulures",
+"lea-01-lumiere-du-matin-sur-le-rebord-de-la-fenetre",
+"lea-01-lumiere-du-matin-un-genou-contre-la-vitre",
+"lea-01-lumiere-du-matin-sourire-au-boudoir",
+"lea-01-lumiere-du-matin-les-genoux-dans-les-bras",
+"lea-01-lumiere-du-matin-profil-au-soleil",
+"lea-01-lumiere-du-matin-accoudee-au-dossier",
+"lea-01-lumiere-du-matin-eclat-de-rire",
+"lea-01-lumiere-du-matin-pause-en-lumiere-douce",
+"lea-01-lumiere-du-matin-une-main-sur-le-rideau"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-22T08:43:28.000Z",
+"count": 12,
+"cover": "lea-01-lumiere-du-matin-reverie-sur-la-banquette"
+},
+{
 "slug": "lea-01-golden-courtyard",
 "name": "Léa 01 — Golden Courtyard",
 "photos": [
@@ -30638,7 +30854,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1253
+"count": 1265
 },
 {
 "name": "Vénus",
@@ -30974,6 +31190,10 @@
 {
 "slug": "lea-01-golden-courtyard-collection-privee",
 "name": "Léa 01 — Golden Courtyard · Collection privée"
+},
+{
+"slug": "lea-01-lumiere-du-matin-collection-privee",
+"name": "Léa 01 — Lumière du matin · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
