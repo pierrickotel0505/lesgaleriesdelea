@@ -1,6 +1,326 @@
 {
 "photos": [
 {
+"slug": "lea-01-black-heels-jambes-croisees",
+"img": "lea-01-black-heels-jambes-croisees",
+"title": "Jambes croisées",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose jambes croisées sur un tabouret, en robe noire et sandales à talons.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-regard-frontal",
+"img": "lea-01-black-heels-regard-frontal",
+"title": "Regard frontal",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le tabouret, Léa regarde l’objectif dans un studio lumineux.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-appui-elegant",
+"img": "lea-01-black-heels-appui-elegant",
+"title": "Appui élégant",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa prend appui sur le dossier, une main à la taille.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-allure-affirmee",
+"img": "lea-01-black-heels-allure-affirmee",
+"title": "Allure affirmée",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose debout, mains à la taille, devant le fond sombre.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-regard-par-dessus-lepaule",
+"img": "lea-01-black-heels-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l’épaule",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se retourne dans sa robe noire, près de la grande fenêtre.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-face-a-la-lumiere",
+"img": "lea-01-black-heels-face-a-la-lumiere",
+"title": "Face à la lumière",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa est assise face à l’objectif, les mains sur le tabouret.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-mouvement-de-boucles",
+"img": "lea-01-black-heels-mouvement-de-boucles",
+"title": "Mouvement de boucles",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa lève un bras dans ses cheveux, assise près de la verrière.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-silhouette-de-trois-quarts",
+"img": "lea-01-black-heels-silhouette-de-trois-quarts",
+"title": "Silhouette de trois quarts",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose de trois quarts dos, en robe noire et talons.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-au-bord-du-tabouret",
+"img": "lea-01-black-heels-au-bord-du-tabouret",
+"title": "Au bord du tabouret",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient debout près du tabouret, dans la lumière naturelle.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-au-ras-du-sol",
+"img": "lea-01-black-heels-au-ras-du-sol",
+"title": "Au ras du sol",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose au sol, une main en appui sur le béton du studio.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-pose-basse",
+"img": "lea-01-black-heels-pose-basse",
+"title": "Pose basse",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose accroupie devant le fond sombre du studio.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-derriere-le-dossier",
+"img": "lea-01-black-heels-derriere-le-dossier",
+"title": "Derrière le dossier",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa appuie son menton sur ses mains derrière le dossier du tabouret.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-main-a-la-taille",
+"img": "lea-01-black-heels-main-a-la-taille",
+"title": "Main à la taille",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose debout, une main sur le dossier et l’autre à la taille.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-pause-en-lumiere",
+"img": "lea-01-black-heels-pause-en-lumiere",
+"title": "Pause en lumière",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa est assise de profil, une main dans ses boucles rousses.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-un-pied-sur-le-tabouret",
+"img": "lea-01-black-heels-un-pied-sur-le-tabouret",
+"title": "Un pied sur le tabouret",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose un pied sur le tabouret, le visage tourné vers l’objectif.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-elegance-noire",
+"img": "lea-01-black-heels-elegance-noire",
+"title": "Élégance noire",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient debout, mains aux hanches, dans le studio industriel.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 1080,
+"h": 1610,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-profil-et-boucles",
+"img": "lea-01-black-heels-profil-et-boucles",
+"title": "Profil et boucles",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose de profil, un bras levé au-dessus de sa chevelure.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-dentelle-blanche",
+"img": "lea-01-black-heels-dentelle-blanche",
+"title": "Dentelle blanche",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose en haut blanc et pantalon noir devant un fond beige.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-ligne-graphique",
+"img": "lea-01-black-heels-ligne-graphique",
+"title": "Ligne graphique",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose près du tabouret, un bras levé et le regard de côté.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-black-heels-equilibre-en-talons",
+"img": "lea-01-black-heels-equilibre-en-talons",
+"title": "Équilibre en talons",
+"shoot": "Léa 01 — Black Heels",
+"shootSlug": "lea-01-black-heels",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose un genou plié, une main sur le dossier du tabouret.",
+"aff": "",
+"date": "2026-12-22T09:00:00.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
 "slug": "lea-01-fantaisie-black-la-cathedrale-sous-la-lune",
 "img": "lea-01-fantaisie-black-la-cathedrale-sous-la-lune",
 "title": "La cathédrale sous la lune",
@@ -27957,6 +28277,38 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-black-heels",
+"name": "Léa 01 — Black Heels",
+"photos": [
+"lea-01-black-heels-jambes-croisees",
+"lea-01-black-heels-regard-frontal",
+"lea-01-black-heels-appui-elegant",
+"lea-01-black-heels-allure-affirmee",
+"lea-01-black-heels-regard-par-dessus-lepaule",
+"lea-01-black-heels-face-a-la-lumiere",
+"lea-01-black-heels-mouvement-de-boucles",
+"lea-01-black-heels-silhouette-de-trois-quarts",
+"lea-01-black-heels-au-bord-du-tabouret",
+"lea-01-black-heels-au-ras-du-sol",
+"lea-01-black-heels-pose-basse",
+"lea-01-black-heels-derriere-le-dossier",
+"lea-01-black-heels-main-a-la-taille",
+"lea-01-black-heels-pause-en-lumiere",
+"lea-01-black-heels-un-pied-sur-le-tabouret",
+"lea-01-black-heels-elegance-noire",
+"lea-01-black-heels-profil-et-boucles",
+"lea-01-black-heels-dentelle-blanche",
+"lea-01-black-heels-ligne-graphique",
+"lea-01-black-heels-equilibre-en-talons"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-22T09:00:00.000Z",
+"count": 20,
+"cover": "lea-01-black-heels-jambes-croisees"
+},
+{
 "slug": "lea-01-fantaisie-black",
 "name": "Léa 01 — Fantaisie Black",
 "photos": [
@@ -31070,7 +31422,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1277
+"count": 1297
 },
 {
 "name": "Vénus",
