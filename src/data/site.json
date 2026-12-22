@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-fantaisie-black-la-cathedrale-sous-la-lune",
+"img": "lea-01-fantaisie-black-la-cathedrale-sous-la-lune",
+"title": "La cathédrale sous la lune",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en cape de velours noir à capuche devant une cathédrale gothique, sous un ciel de pleine lune.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-cape-brodee-au-clair-de-lune",
+"img": "lea-01-fantaisie-black-cape-brodee-au-clair-de-lune",
+"title": "Cape brodée au clair de lune",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos, longue cape de velours noir brodée d'or, face aux ruines d'une abbaye éclairée par la lune.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-le-trone-de-pierre",
+"img": "lea-01-fantaisie-black-le-trone-de-pierre",
+"title": "Le trône de pierre",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un trône gothique en pierre, cape noire déployée sur les marches parmi les bougies.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-la-bibliotheque-oubliee",
+"img": "lea-01-fantaisie-black-la-bibliotheque-oubliee",
+"title": "La bibliothèque oubliée",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un muret de pierre dans une bibliothèque médiévale, entourée de vieux livres et de bougies.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-la-fenetre-en-ogive",
+"img": "lea-01-fantaisie-black-la-fenetre-en-ogive",
+"title": "La fenêtre en ogive",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise dans l'embrasure d'une fenêtre gothique, le regard tourné vers la nuit et la lune.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-lescalier-aux-bougies",
+"img": "lea-01-fantaisie-black-lescalier-aux-bougies",
+"title": "L'escalier aux bougies",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de profil au pied d'un grand escalier de pierre, cape de velours brodée et bougies allumées sur les marches.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-le-grimoire",
+"img": "lea-01-fantaisie-black-le-grimoire",
+"title": "Le grimoire",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa penchée sur un vieux grimoire ouvert, éclairée par les bougies, en cape de velours noir.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-face-a-la-rosace",
+"img": "lea-01-fantaisie-black-face-a-la-rosace",
+"title": "Face à la rosace",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos sous la capuche, traîne brodée d'or étalée face à la grande rosace d'une abbaye.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-la-fontaine-du-cloitre",
+"img": "lea-01-fantaisie-black-la-fontaine-du-cloitre",
+"title": "La fontaine du cloître",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord d'une fontaine de pierre couverte de lierre, bottes cuissardes et cape noire.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-sous-larche-au-clair-de-lune",
+"img": "lea-01-fantaisie-black-sous-larche-au-clair-de-lune",
+"title": "Sous l'arche au clair de lune",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur une balustrade sous une arche gothique, cape brodée et pleine lune au-dessus des ruines.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-le-bassin-aux-cent-bougies",
+"img": "lea-01-fantaisie-black-le-bassin-aux-cent-bougies",
+"title": "Le bassin aux cent bougies",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur les marches d'un bassin de pierre entouré de bougies, au cœur d'un cloître en ruine.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
+"slug": "lea-01-fantaisie-black-regard-par-dessus-lepaule",
+"img": "lea-01-fantaisie-black-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Fantaisie Black",
+"shootSlug": "lea-01-fantaisie-black",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se retourne près d'une balustrade gothique, boucles rousses et cape de velours noir brodée d'or.",
+"aff": "",
+"date": "2026-12-22T10:43:45.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-fantaisie-black-collection-privee"
+},
+{
 "slug": "lea-01-lumiere-du-matin-reverie-sur-la-banquette",
 "img": "lea-01-lumiere-du-matin-reverie-sur-la-banquette",
 "title": "Rêverie sur la banquette",
@@ -27765,6 +27957,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-fantaisie-black",
+"name": "Léa 01 — Fantaisie Black",
+"photos": [
+"lea-01-fantaisie-black-la-cathedrale-sous-la-lune",
+"lea-01-fantaisie-black-cape-brodee-au-clair-de-lune",
+"lea-01-fantaisie-black-le-trone-de-pierre",
+"lea-01-fantaisie-black-la-bibliotheque-oubliee",
+"lea-01-fantaisie-black-la-fenetre-en-ogive",
+"lea-01-fantaisie-black-lescalier-aux-bougies",
+"lea-01-fantaisie-black-le-grimoire",
+"lea-01-fantaisie-black-face-a-la-rosace",
+"lea-01-fantaisie-black-la-fontaine-du-cloitre",
+"lea-01-fantaisie-black-sous-larche-au-clair-de-lune",
+"lea-01-fantaisie-black-le-bassin-aux-cent-bougies",
+"lea-01-fantaisie-black-regard-par-dessus-lepaule"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-22T10:43:45.000Z",
+"count": 12,
+"cover": "lea-01-fantaisie-black-la-cathedrale-sous-la-lune"
+},
+{
 "slug": "lea-01-lumiere-du-matin",
 "name": "Léa 01 — Lumière du matin",
 "photos": [
@@ -30854,7 +31070,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1265
+"count": 1277
 },
 {
 "name": "Vénus",
@@ -31194,6 +31410,10 @@
 {
 "slug": "lea-01-lumiere-du-matin-collection-privee",
 "name": "Léa 01 — Lumière du matin · Collection privée"
+},
+{
+"slug": "lea-01-fantaisie-black-collection-privee",
+"name": "Léa 01 — Fantaisie Black · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
