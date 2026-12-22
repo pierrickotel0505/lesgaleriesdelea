@@ -1,6 +1,22 @@
 {
 "photos": [
 {
+"slug": "lea-01-red-and-gold-le-fauteuil-de-velours",
+"img": "lea-01-red-and-gold-le-fauteuil-de-velours",
+"title": "Le fauteuil de velours",
+"shoot": "Léa 01 — Red and Gold",
+"shootSlug": "lea-01-red-and-gold",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise jambes croisées dans un fauteuil de velours rouge capitonné, chemise en satin rouge, mini-jupe plissée dorée et escarpins dorés.",
+"aff": "",
+"date": "2026-12-22T12:29:01.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-red-and-gold-collection-privee"
+},
+{
 "slug": "lea-01-silver-leopard-rire-sur-le-plan-de-travail",
 "img": "lea-01-silver-leopard-rire-sur-le-plan-de-travail",
 "title": "Rire sur le plan de travail",
@@ -29458,6 +29474,7 @@
 "slug": "lea-01-red-and-gold",
 "name": "Léa 01 — Red and Gold",
 "photos": [
+"lea-01-red-and-gold-le-fauteuil-de-velours",
 "lea-01-red-and-gold-debout-au-salon-rouge",
 "lea-01-red-and-gold-etincelles-dorees",
 "lea-01-red-and-gold-portrait-en-satin-rouge",
@@ -29483,7 +29500,7 @@
 "Léa 01"
 ],
 "date": "2026-12-19T08:25:13.000Z",
-"count": 20,
+"count": 21,
 "cover": "lea-01-red-and-gold-debout-au-salon-rouge"
 },
 {
@@ -32403,7 +32420,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1354
+"count": 1355
 },
 {
 "name": "Vénus",
