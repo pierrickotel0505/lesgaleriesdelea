@@ -1,6 +1,502 @@
 {
 "photos": [
 {
+"slug": "lea-01-mouton-sur-le-plaid",
+"img": "lea-01-mouton-sur-le-plaid",
+"title": "Sur le plaid",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur un plaid, Léa encadre son visage de ses bras dans un manteau écru.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 1080,
+"h": 1443,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-au-milieu-de-lherbe",
+"img": "lea-01-mouton-au-milieu-de-lherbe",
+"title": "Au milieu de l’herbe",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de trois quarts dans la prairie, Léa tourne le regard vers l’objectif.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 848,
+"h": 1264,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-pause-dans-la-prairie",
+"img": "lea-01-mouton-pause-dans-la-prairie",
+"title": "Pause dans la prairie",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Le manteau sur les épaules, Léa s’installe sur le plaid.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-silhouette-ecrue",
+"img": "lea-01-mouton-silhouette-ecrue",
+"title": "Silhouette écrue",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans l’herbe, Léa tient le col de son manteau.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-douce-lumiere",
+"img": "lea-01-mouton-douce-lumiere",
+"title": "Douce lumière",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa, boucles cuivrées et col du manteau écru.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-un-pas-dans-la-prairie",
+"img": "lea-01-mouton-un-pas-dans-la-prairie",
+"title": "Un pas dans la prairie",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance dans l’herbe, enveloppée de son manteau.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-pres-de-la-cloture",
+"img": "lea-01-mouton-pres-de-la-cloture",
+"title": "Près de la clôture",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose devant une clôture en bois, dans la lumière naturelle.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-le-vent-du-soir",
+"img": "lea-01-mouton-le-vent-du-soir",
+"title": "Le vent du soir",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "En mouvement dans la prairie, Léa tient son manteau ouvert.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-instant-de-calme",
+"img": "lea-01-mouton-instant-de-calme",
+"title": "Instant de calme",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le plaid, Léa ramène les pans du manteau près du visage.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-balade-doree",
+"img": "lea-01-mouton-balade-doree",
+"title": "Balade dorée",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche dans la prairie, au soleil bas.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-rire-a-la-cloture",
+"img": "lea-01-mouton-rire-a-la-cloture",
+"title": "Rire à la clôture",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une clôture en bois, Léa sourit spontanément.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-regard-vers-lhorizon",
+"img": "lea-01-mouton-regard-vers-lhorizon",
+"title": "Regard vers l’horizon",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de trois quarts, une main près du visage.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-retour-de-regard",
+"img": "lea-01-mouton-retour-de-regard",
+"title": "Retour de regard",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Assise dans l’herbe sur son plaid, Léa se tourne vers l’objectif.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-les-mains-dans-les-poches",
+"img": "lea-01-mouton-les-mains-dans-les-poches",
+"title": "Les mains dans les poches",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait en extérieur, les mains glissées dans le manteau.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-une-meche-au-vent",
+"img": "lea-01-mouton-une-meche-au-vent",
+"title": "Une mèche au vent",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa passe une main dans ses cheveux cuivrés.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-pause-a-la-barriere",
+"img": "lea-01-mouton-pause-a-la-barriere",
+"title": "Pause à la barrière",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s’assoit sur la barrière en bois face à l’objectif.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-eclat-de-joie",
+"img": "lea-01-mouton-eclat-de-joie",
+"title": "Éclat de joie",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Dans la lumière dorée, Léa sourit les bras ouverts.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-sur-le-tapis-dherbe",
+"img": "lea-01-mouton-sur-le-tapis-dherbe",
+"title": "Sur le tapis d’herbe",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un plaid avec son manteau écru, Léa regarde vers l’objectif.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-vue-du-ciel",
+"img": "lea-01-mouton-vue-du-ciel",
+"title": "Vue du ciel",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait allongé dans l’herbe, un bras au-dessus de la tête.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-au-bout-du-chemin",
+"img": "lea-01-mouton-au-bout-du-chemin",
+"title": "Au bout du chemin",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se retourne dans la prairie au soleil couchant.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-menton-sur-les-mains",
+"img": "lea-01-mouton-menton-sur-les-mains",
+"title": "Menton sur les mains",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Assise les genoux repliés, Léa pose le menton sur ses mains.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-col-de-laine",
+"img": "lea-01-mouton-col-de-laine",
+"title": "Col de laine",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tient le col du manteau dans une lumière chaleureuse.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-pause-a-genoux",
+"img": "lea-01-mouton-pause-a-genoux",
+"title": "Pause à genoux",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa est agenouillée sur le plaid dans la prairie.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-balade-au-crepuscule",
+"img": "lea-01-mouton-balade-au-crepuscule",
+"title": "Balade au crépuscule",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tourne de profil dans son manteau, face au paysage doré.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-les-yeux-fermes",
+"img": "lea-01-mouton-les-yeux-fermes",
+"title": "Les yeux fermés",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Les yeux fermés, Léa profite du soleil sur son visage.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-la-main-au-col",
+"img": "lea-01-mouton-la-main-au-col",
+"title": "La main au col",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré, une main près du visage.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-portrait-songeur",
+"img": "lea-01-mouton-portrait-songeur",
+"title": "Portrait songeur",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa appuie légèrement son visage contre sa main.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-sourire-au-soleil",
+"img": "lea-01-mouton-sourire-au-soleil",
+"title": "Sourire au soleil",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit face à l’objectif, le visage encadré par ses boucles.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-face-a-lobjectif",
+"img": "lea-01-mouton-face-a-lobjectif",
+"title": "Face à l’objectif",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait dans la prairie, les mains sur le col du manteau.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-profil-lumineux",
+"img": "lea-01-mouton-profil-lumineux",
+"title": "Profil lumineux",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Léa regarde au loin, les boucles éclairées par le soleil.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-mouton-un-dernier-regard",
+"img": "lea-01-mouton-un-dernier-regard",
+"title": "Un dernier regard",
+"shoot": "Léa 01 — Mouton",
+"shootSlug": "lea-01-mouton",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, une main sous le menton.",
+"aff": "",
+"date": "2026-12-22T19:28:17.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
 "slug": "lea-01-red-and-gold-le-fauteuil-de-velours",
 "img": "lea-01-red-and-gold-le-fauteuil-de-velours",
 "title": "Le fauteuil de velours",
@@ -29205,6 +29701,49 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-mouton",
+"name": "Léa 01 — Mouton",
+"photos": [
+"lea-01-mouton-sur-le-plaid",
+"lea-01-mouton-au-milieu-de-lherbe",
+"lea-01-mouton-pause-dans-la-prairie",
+"lea-01-mouton-silhouette-ecrue",
+"lea-01-mouton-douce-lumiere",
+"lea-01-mouton-un-pas-dans-la-prairie",
+"lea-01-mouton-pres-de-la-cloture",
+"lea-01-mouton-le-vent-du-soir",
+"lea-01-mouton-instant-de-calme",
+"lea-01-mouton-balade-doree",
+"lea-01-mouton-rire-a-la-cloture",
+"lea-01-mouton-regard-vers-lhorizon",
+"lea-01-mouton-retour-de-regard",
+"lea-01-mouton-les-mains-dans-les-poches",
+"lea-01-mouton-une-meche-au-vent",
+"lea-01-mouton-pause-a-la-barriere",
+"lea-01-mouton-eclat-de-joie",
+"lea-01-mouton-sur-le-tapis-dherbe",
+"lea-01-mouton-vue-du-ciel",
+"lea-01-mouton-au-bout-du-chemin",
+"lea-01-mouton-menton-sur-les-mains",
+"lea-01-mouton-col-de-laine",
+"lea-01-mouton-pause-a-genoux",
+"lea-01-mouton-balade-au-crepuscule",
+"lea-01-mouton-les-yeux-fermes",
+"lea-01-mouton-la-main-au-col",
+"lea-01-mouton-portrait-songeur",
+"lea-01-mouton-sourire-au-soleil",
+"lea-01-mouton-face-a-lobjectif",
+"lea-01-mouton-profil-lumineux",
+"lea-01-mouton-un-dernier-regard"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-22T19:28:17.000Z",
+"count": 31,
+"cover": "lea-01-mouton-douce-lumiere"
+},
+{
 "slug": "lea-01-silver-leopard",
 "name": "Léa 01 — Silver Leopard",
 "photos": [
@@ -32420,7 +32959,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1355
+"count": 1386
 },
 {
 "name": "Vénus",
