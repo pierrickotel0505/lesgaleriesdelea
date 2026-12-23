@@ -1,6 +1,390 @@
 {
 "photos": [
 {
+"slug": "lea-01-golden-courchevel-descente-de-lescalier",
+"img": "lea-01-golden-courchevel-descente-de-lescalier",
+"title": "Descente de l’escalier",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Robe midi à sequins dorés, Léa descend le grand escalier de bois du chalet, la main sur la rampe.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-eclat-de-rire-au-bar",
+"img": "lea-01-golden-courchevel-eclat-de-rire-au-bar",
+"title": "Éclat de rire au bar",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "En robe courte à sequins dorés, Léa rit, adossée au comptoir d’onyx illuminé du bar.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-les-lumieres-de-la-station",
+"img": "lea-01-golden-courchevel-les-lumieres-de-la-station",
+"title": "Les lumières de la station",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Un châle clair sur sa robe longue dorée, Léa se retourne au balcon enneigé, la station illuminée derrière elle.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-cocktail-sur-la-banquette",
+"img": "lea-01-golden-courchevel-cocktail-sur-la-banquette",
+"title": "Cocktail sur la banquette",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Robe longue fendue à sequins, Léa sourit sur une banquette de velours, un cocktail à la main.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-larrivee-au-restaurant",
+"img": "lea-01-golden-courchevel-larrivee-au-restaurant",
+"title": "L’arrivée au restaurant",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Robe courte à sequins et sandales dorées, Léa entre dans la salle boisée éclairée aux bougies.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-diner-face-aux-sommets",
+"img": "lea-01-golden-courchevel-diner-face-aux-sommets",
+"title": "Dîner face aux sommets",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "À table à la tombée du jour, Léa sourit en haut de satin et jupe à sequins, les montagnes derrière la vitre.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-cafe-sous-le-porche",
+"img": "lea-01-golden-courchevel-cafe-sous-le-porche",
+"title": "Café sous le porche",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Veste en peau lainée et pantalon crème, Léa tient une tasse sous le porche de bois enneigé du chalet.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-au-coin-du-feu",
+"img": "lea-01-golden-courchevel-au-coin-du-feu",
+"title": "Au coin du feu",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Chemise de satin ivoire et jupe en maille dorée, Léa se réchauffe avec une tasse sur le canapé, près de la cheminée.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-le-comptoir-donyx",
+"img": "lea-01-golden-courchevel-le-comptoir-donyx",
+"title": "Le comptoir d’onyx",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Robe à fines bretelles et sequins dorés, Léa pose devant le comptoir lumineux du bar de l’hôtel.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-satin-champagne",
+"img": "lea-01-golden-courchevel-satin-champagne",
+"title": "Satin champagne",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "En longue robe de satin champagne, Léa s’accoude à une table dressée, les sommets bleutés à la fenêtre.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-devant-lascenseur-ancien",
+"img": "lea-01-golden-courchevel-devant-lascenseur-ancien",
+"title": "Devant l’ascenseur ancien",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Sac de voyage en cuir à la main, Léa passe devant l’ascenseur en fer forgé, en tenue crème et bottines dorées.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-minuit-sur-le-balcon",
+"img": "lea-01-golden-courchevel-minuit-sur-le-balcon",
+"title": "Minuit sur le balcon",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Châle, robe longue dorée et flûte à la main, Léa regarde la nuit étoilée depuis le balcon enneigé.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-un-verre-au-bar",
+"img": "lea-01-golden-courchevel-un-verre-au-bar",
+"title": "Un verre au bar",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un tabouret de velours rose, Léa lève son verre en robe à sequins dorés.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-dejeuner-en-terrasse",
+"img": "lea-01-golden-courchevel-dejeuner-en-terrasse",
+"title": "Déjeuner en terrasse",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Chemise blanche nouée et mini-jupe dorée, Léa traverse la terrasse ensoleillée face aux pistes.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-le-fauteuil-de-cuir",
+"img": "lea-01-golden-courchevel-le-fauteuil-de-cuir",
+"title": "Le fauteuil de cuir",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Chemise de satin et longue jupe en maille dorée, Léa sourit dans un vieux fauteuil de cuir près du feu.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-la-table-pres-de-la-fenetre",
+"img": "lea-01-golden-courchevel-la-table-pres-de-la-fenetre",
+"title": "La table près de la fenêtre",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Robe satin et sequins, Léa sourit à une table au bord de la fenêtre, le village enneigé en contrebas.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-face-aux-pistes",
+"img": "lea-01-golden-courchevel-face-aux-pistes",
+"title": "Face aux pistes",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la rambarde enneigée, Léa tient un verre à martini, en chemise nouée et jupe dorée.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-a-la-reception",
+"img": "lea-01-golden-courchevel-a-la-reception",
+"title": "À la réception",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Veste en peau lainée, pantalon crème et bottines dorées, Léa s’appuie au comptoir de la réception.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-fou-rire-en-terrasse",
+"img": "lea-01-golden-courchevel-fou-rire-en-terrasse",
+"title": "Fou rire en terrasse",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Sur la banquette de la terrasse, Léa éclate de rire face aux sommets, un verre à la main.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-lecture-a-la-bibliotheque",
+"img": "lea-01-golden-courchevel-lecture-a-la-bibliotheque",
+"title": "Lecture à la bibliothèque",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Un beau livre ouvert devant elle, Léa sourit dans la bibliothèque boisée du chalet.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-coucher-de-soleil-alpin",
+"img": "lea-01-golden-courchevel-coucher-de-soleil-alpin",
+"title": "Coucher de soleil alpin",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une table blanche, Léa pose en chemise nouée et jupe dorée sous un ciel orangé.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-le-peignoir-blanc",
+"img": "lea-01-golden-courchevel-le-peignoir-blanc",
+"title": "Le peignoir blanc",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Bikini doré sous un peignoir blanc, Léa marche au bord de la piscine intérieure, montagnes en fond.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-le-transat-au-soleil",
+"img": "lea-01-golden-courchevel-le-transat-au-soleil",
+"title": "Le transat au soleil",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur un transat de bois, Léa profite du soleil d’hiver en chemise blanche et jupe dorée.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
+"slug": "lea-01-golden-courchevel-neige-derriere-la-vitre",
+"img": "lea-01-golden-courchevel-neige-derriere-la-vitre",
+"title": "Neige derrière la vitre",
+"shoot": "Léa 01 — Golden Courchevel",
+"shootSlug": "lea-01-golden-courchevel",
+"models": [
+"Léa 01"
+],
+"desc": "Kimono de satin ouvert sur un bikini doré, Léa regarde les sapins enneigés à travers la baie vitrée.",
+"aff": "",
+"date": "2026-12-23T09:31:36.000Z",
+"w": 756,
+"h": 1344,
+"priv": "lea-01-golden-courchevel-collection-privee"
+},
+{
 "slug": "lea-01-loliveraie-le-sourire-sous-les-oliviers",
 "img": "lea-01-loliveraie-le-sourire-sous-les-oliviers",
 "title": "Le sourire sous les oliviers",
@@ -29893,6 +30277,42 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-golden-courchevel",
+"name": "Léa 01 — Golden Courchevel",
+"photos": [
+"lea-01-golden-courchevel-descente-de-lescalier",
+"lea-01-golden-courchevel-eclat-de-rire-au-bar",
+"lea-01-golden-courchevel-les-lumieres-de-la-station",
+"lea-01-golden-courchevel-cocktail-sur-la-banquette",
+"lea-01-golden-courchevel-larrivee-au-restaurant",
+"lea-01-golden-courchevel-diner-face-aux-sommets",
+"lea-01-golden-courchevel-cafe-sous-le-porche",
+"lea-01-golden-courchevel-au-coin-du-feu",
+"lea-01-golden-courchevel-le-comptoir-donyx",
+"lea-01-golden-courchevel-satin-champagne",
+"lea-01-golden-courchevel-devant-lascenseur-ancien",
+"lea-01-golden-courchevel-minuit-sur-le-balcon",
+"lea-01-golden-courchevel-un-verre-au-bar",
+"lea-01-golden-courchevel-dejeuner-en-terrasse",
+"lea-01-golden-courchevel-le-fauteuil-de-cuir",
+"lea-01-golden-courchevel-la-table-pres-de-la-fenetre",
+"lea-01-golden-courchevel-face-aux-pistes",
+"lea-01-golden-courchevel-a-la-reception",
+"lea-01-golden-courchevel-fou-rire-en-terrasse",
+"lea-01-golden-courchevel-lecture-a-la-bibliotheque",
+"lea-01-golden-courchevel-coucher-de-soleil-alpin",
+"lea-01-golden-courchevel-le-peignoir-blanc",
+"lea-01-golden-courchevel-le-transat-au-soleil",
+"lea-01-golden-courchevel-neige-derriere-la-vitre"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-23T09:31:36.000Z",
+"count": 24,
+"cover": "lea-01-golden-courchevel-descente-de-lescalier"
+},
+{
 "slug": "lea-01-loliveraie",
 "name": "Léa 01 — L’Oliveraie",
 "photos": [
@@ -33175,7 +33595,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1398
+"count": 1422
 },
 {
 "name": "Vénus",
@@ -33519,6 +33939,10 @@
 {
 "slug": "lea-01-fantaisie-black-collection-privee",
 "name": "Léa 01 — Fantaisie Black · Collection privée"
+},
+{
+"slug": "lea-01-golden-courchevel-collection-privee",
+"name": "Léa 01 — Golden Courchevel · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
