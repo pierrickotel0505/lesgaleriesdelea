@@ -1,6 +1,54 @@
 {
 "photos": [
 {
+"slug": "lea-01-denim-col-doux-sourire-en-denim",
+"img": "lea-01-denim-col-doux-sourire-en-denim",
+"title": "Sourire en denim",
+"shoot": "Léa 01 — Denim & Col doux",
+"shootSlug": "lea-01-denim-col-doux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit dans un salon lumineux, veste en jean à col et poignets façon fourrure, jean clair, bottes en daim taupe et sac patchwork à la main.",
+"aff": "",
+"date": "2026-12-24T16:41:24.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-col-doux-regard-en-total-look-denim",
+"img": "lea-01-denim-col-doux-regard-en-total-look-denim",
+"title": "Regard en total look denim",
+"shoot": "Léa 01 — Denim & Col doux",
+"shootSlug": "lea-01-denim-col-doux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa fixe l’objectif près du canapé crème, boucles rousses sur le col doux de sa veste en jean, sac patchwork bleu à la main.",
+"aff": "",
+"date": "2026-12-24T16:41:24.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-col-doux-denim-au-salon-epure",
+"img": "lea-01-denim-col-doux-denim-au-salon-epure",
+"title": "Denim au salon épuré",
+"shoot": "Léa 01 — Denim & Col doux",
+"shootSlug": "lea-01-denim-col-doux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose debout dans un salon épuré aux tons beiges, une main dans la poche de son jean clair, bottes en daim plissées.",
+"aff": "",
+"date": "2026-12-24T16:41:24.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
 "slug": "cuisine-healthy-les-fruits-du-matin",
 "img": "cuisine-healthy-les-fruits-du-matin",
 "title": "Les fruits du matin",
@@ -30417,6 +30465,21 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-denim-col-doux",
+"name": "Léa 01 — Denim & Col doux",
+"photos": [
+"lea-01-denim-col-doux-sourire-en-denim",
+"lea-01-denim-col-doux-regard-en-total-look-denim",
+"lea-01-denim-col-doux-denim-au-salon-epure"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-24T16:41:24.000Z",
+"count": 3,
+"cover": "lea-01-denim-col-doux-sourire-en-denim"
+},
+{
 "slug": "cuisine-healthy",
 "name": "Cuisine healthy",
 "photos": [
@@ -33755,7 +33818,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1422
+"count": 1425
 },
 {
 "name": "Vénus",
