@@ -1,6 +1,326 @@
 {
 "photos": [
 {
+"slug": "lea-01-greenhouse-billiards-le-regard-avant-le-coup",
+"img": "lea-01-greenhouse-billiards-le-regard-avant-le-coup",
+"title": "Le regard avant le coup",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Penchée sur le tapis vert, Léa vise la bille blanche sans quitter l’objectif des yeux.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-la-craie-bleue",
+"img": "lea-01-greenhouse-billiards-la-craie-bleue",
+"title": "La craie bleue",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans la serre, Léa passe la craie bleue sur sa canne de billard, en mini-robe de satin orange.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-reflet-dans-le-grand-miroir",
+"img": "lea-01-greenhouse-billiards-reflet-dans-le-grand-miroir",
+"title": "Reflet dans le grand miroir",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Un vieux miroir doré renvoie le visage de Léa au moment où elle ajuste son coup.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-assise-au-coin-de-la-table",
+"img": "lea-01-greenhouse-billiards-assise-au-coin-de-la-table",
+"title": "Assise au coin de la table",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées sur le bord du billard, canne à la main, Léa sourit sous les fougères suspendues.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-le-dos-nu",
+"img": "lea-01-greenhouse-billiards-le-dos-nu",
+"title": "Le dos nu",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "De dos près de la table, Léa se retourne et dévoile le dos nu de sa robe de satin orange.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-le-triangle-de-billes",
+"img": "lea-01-greenhouse-billiards-le-triangle-de-billes",
+"title": "Le triangle de billes",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Léa éclate de rire en plaçant les billes colorées dans leur triangle de bois.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-vue-du-ciel",
+"img": "lea-01-greenhouse-billiards-vue-du-ciel",
+"title": "Vue du ciel",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le tapis vert, boucles rousses déployées, Léa est photographiée à la verticale parmi les billes.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-concentration",
+"img": "lea-01-greenhouse-billiards-concentration",
+"title": "Concentration",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Le regard fixé sur la bille, Léa prépare son coup au milieu des plantes.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-pieds-nus-sur-la-terre-cuite",
+"img": "lea-01-greenhouse-billiards-pieds-nus-sur-la-terre-cuite",
+"title": "Pieds nus sur la terre cuite",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "En pied, Léa avance pieds nus sur les tomettes, la canne à la main.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-sourire-au-bord-du-tapis",
+"img": "lea-01-greenhouse-billiards-sourire-au-bord-du-tapis",
+"title": "Sourire au bord du tapis",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la table, le menton dans la main, Léa sourit derrière les billes.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-contre-jour-dore",
+"img": "lea-01-greenhouse-billiards-contre-jour-dore",
+"title": "Contre-jour doré",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Le soleil bas traverse la verrière et allume les boucles de Léa, assise sur le bord du billard.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-la-canne-sur-les-epaules",
+"img": "lea-01-greenhouse-billiards-la-canne-sur-les-epaules",
+"title": "La canne sur les épaules",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose, la canne de billard en travers des épaules et le sourire franc.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-a-travers-la-verriere",
+"img": "lea-01-greenhouse-billiards-a-travers-la-verriere",
+"title": "À travers la verrière",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Vue depuis l’extérieur, Léa sourit derrière les carreaux et le lierre de la serre.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-la-bille-au-bout-des-doigts",
+"img": "lea-01-greenhouse-billiards-la-bille-au-bout-des-doigts",
+"title": "La bille au bout des doigts",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur le billard, Léa présente une bille claire du bout des doigts.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-au-ras-de-la-table",
+"img": "lea-01-greenhouse-billiards-au-ras-de-la-table",
+"title": "Au ras de la table",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, bras tendu, Léa vise au ras du bois sculpté de la vieille table.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-la-lumiere-du-soir",
+"img": "lea-01-greenhouse-billiards-la-lumiere-du-soir",
+"title": "La lumière du soir",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans les cheveux, Léa regarde le soleil descendre derrière la verrière.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-pause-en-tailleur",
+"img": "lea-01-greenhouse-billiards-pause-en-tailleur",
+"title": "Pause en tailleur",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Assise en tailleur au milieu du tapis, la canne sur les genoux, Léa rit entre les billes.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-la-bille-blanche",
+"img": "lea-01-greenhouse-billiards-la-bille-blanche",
+"title": "La bille blanche",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la bande, Léa tient la bille blanche avec un léger sourire.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-au-bord-du-billard",
+"img": "lea-01-greenhouse-billiards-au-bord-du-billard",
+"title": "Au bord du billard",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus au-dessus du sol, une main dans ses boucles, Léa rit assise sur la table.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
+"slug": "lea-01-greenhouse-billiards-debout-dans-la-serre",
+"img": "lea-01-greenhouse-billiards-debout-dans-la-serre",
+"title": "Debout dans la serre",
+"shoot": "Léa 01 — Greenhouse Billiards",
+"shootSlug": "lea-01-greenhouse-billiards",
+"models": [
+"Léa 01"
+],
+"desc": "Canne de billard à la main, Léa pose près de la table dans la lumière dorée de fin de journée.",
+"aff": "",
+"date": "2026-12-25T11:15:38.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-greenhouse-billiards-collection-privee"
+},
+{
 "slug": "lea-01-winter-lace-premiers-flocons",
 "img": "lea-01-winter-lace-premiers-flocons",
 "title": "Premiers flocons",
@@ -31105,6 +31425,38 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-greenhouse-billiards",
+"name": "Léa 01 — Greenhouse Billiards",
+"photos": [
+"lea-01-greenhouse-billiards-le-regard-avant-le-coup",
+"lea-01-greenhouse-billiards-la-craie-bleue",
+"lea-01-greenhouse-billiards-reflet-dans-le-grand-miroir",
+"lea-01-greenhouse-billiards-assise-au-coin-de-la-table",
+"lea-01-greenhouse-billiards-le-dos-nu",
+"lea-01-greenhouse-billiards-le-triangle-de-billes",
+"lea-01-greenhouse-billiards-vue-du-ciel",
+"lea-01-greenhouse-billiards-concentration",
+"lea-01-greenhouse-billiards-pieds-nus-sur-la-terre-cuite",
+"lea-01-greenhouse-billiards-sourire-au-bord-du-tapis",
+"lea-01-greenhouse-billiards-contre-jour-dore",
+"lea-01-greenhouse-billiards-la-canne-sur-les-epaules",
+"lea-01-greenhouse-billiards-a-travers-la-verriere",
+"lea-01-greenhouse-billiards-la-bille-au-bout-des-doigts",
+"lea-01-greenhouse-billiards-au-ras-de-la-table",
+"lea-01-greenhouse-billiards-la-lumiere-du-soir",
+"lea-01-greenhouse-billiards-pause-en-tailleur",
+"lea-01-greenhouse-billiards-la-bille-blanche",
+"lea-01-greenhouse-billiards-au-bord-du-billard",
+"lea-01-greenhouse-billiards-debout-dans-la-serre"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-25T11:15:38.000Z",
+"count": 20,
+"cover": "lea-01-greenhouse-billiards-le-regard-avant-le-coup"
+},
+{
 "slug": "lea-01-winter-lace",
 "name": "Léa 01 — Winter Lace",
 "photos": [
@@ -34534,7 +34886,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1465
+"count": 1485
 },
 {
 "name": "Vénus",
@@ -34890,6 +35242,10 @@
 {
 "slug": "lea-01-winter-lace-collection-privee",
 "name": "Léa 01 — Winter Lace · Collection privée"
+},
+{
+"slug": "lea-01-greenhouse-billiards-collection-privee",
+"name": "Léa 01 — Greenhouse Billiards · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
