@@ -1,6 +1,198 @@
 {
 "photos": [
 {
+"slug": "lea-01-winter-lace-premiers-flocons",
+"img": "lea-01-winter-lace-premiers-flocons",
+"title": "Premiers flocons",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à un grand sapin, Léa ferme les yeux sous la neige, en nuisette de dentelle ivoire et boots noires.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 1024,
+"h": 1536,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-soleil-dhiver",
+"img": "lea-01-winter-lace-soleil-dhiver",
+"title": "Soleil d’hiver",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Un rayon doré perce la forêt derrière Léa, qui joue avec une boucle échappée de son chignon.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-taches-de-rousseur-et-flocons",
+"img": "lea-01-winter-lace-taches-de-rousseur-et-flocons",
+"title": "Taches de rousseur et flocons",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, quelques flocons dans ses boucles rousses et le regard posé sur l’objectif.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-pause-sur-le-tronc-couche",
+"img": "lea-01-winter-lace-pause-sur-le-tronc-couche",
+"title": "Pause sur le tronc couché",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un tronc couvert de neige, Léa regarde au loin entre les sapins.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-la-main-sur-lecorce",
+"img": "lea-01-winter-lace-la-main-sur-lecorce",
+"title": "La main sur l’écorce",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Une main posée sur l’écorce d’un vieux sapin, Léa penche la tête vers l’objectif.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-regard-par-dessus-lepaule",
+"img": "lea-01-winter-lace-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l’épaule",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "De dos sur le sentier blanc, Léa se retourne, les bretelles fines de sa dentelle ivoire sur les épaules.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-entre-les-branches",
+"img": "lea-01-winter-lace-entre-les-branches",
+"title": "Entre les branches",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Léa écarte une branche chargée de neige, encadrée par les sapins au premier plan.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-traces-dans-la-neige",
+"img": "lea-01-winter-lace-traces-dans-la-neige",
+"title": "Traces dans la neige",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Vue en plongée, Léa remonte le sentier en laissant ses pas dans la neige fraîche.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-sous-les-grands-pins",
+"img": "lea-01-winter-lace-sous-les-grands-pins",
+"title": "Sous les grands pins",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "En contre-plongée, Léa s’appuie à un pin tandis que les cimes enneigées se referment au-dessus d’elle.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-a-la-lisiere",
+"img": "lea-01-winter-lace-a-la-lisiere",
+"title": "À la lisière",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "De profil à la lisière du bois, Léa regarde la clairière blanche s’effacer dans la brume.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-droit-devant",
+"img": "lea-01-winter-lace-droit-devant",
+"title": "Droit devant",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Face à l’objectif, Léa avance au milieu de l’allée enneigée, boots noires et dentelle claire.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
+"slug": "lea-01-winter-lace-seule-dans-la-foret-blanche",
+"img": "lea-01-winter-lace-seule-dans-la-foret-blanche",
+"title": "Seule dans la forêt blanche",
+"shoot": "Léa 01 — Winter Lace",
+"shootSlug": "lea-01-winter-lace",
+"models": [
+"Léa 01"
+],
+"desc": "Petite silhouette au centre de la clairière, Léa marche entre les hauts sapins enneigés.",
+"aff": "",
+"date": "2026-12-25T11:11:33.000Z",
+"w": 1080,
+"h": 608,
+"priv": "lea-01-winter-lace-collection-privee"
+},
+{
 "slug": "lea-01-le-palais-demeraude-marche-dans-la-galerie",
 "img": "lea-01-le-palais-demeraude-marche-dans-la-galerie",
 "title": "Marche dans la galerie",
@@ -30913,6 +31105,30 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-winter-lace",
+"name": "Léa 01 — Winter Lace",
+"photos": [
+"lea-01-winter-lace-premiers-flocons",
+"lea-01-winter-lace-soleil-dhiver",
+"lea-01-winter-lace-taches-de-rousseur-et-flocons",
+"lea-01-winter-lace-pause-sur-le-tronc-couche",
+"lea-01-winter-lace-la-main-sur-lecorce",
+"lea-01-winter-lace-regard-par-dessus-lepaule",
+"lea-01-winter-lace-entre-les-branches",
+"lea-01-winter-lace-traces-dans-la-neige",
+"lea-01-winter-lace-sous-les-grands-pins",
+"lea-01-winter-lace-a-la-lisiere",
+"lea-01-winter-lace-droit-devant",
+"lea-01-winter-lace-seule-dans-la-foret-blanche"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-25T11:11:33.000Z",
+"count": 12,
+"cover": "lea-01-winter-lace-premiers-flocons"
+},
+{
 "slug": "lea-01-le-palais-demeraude",
 "name": "Léa 01 — Le Palais d’Émeraude",
 "photos": [
@@ -34318,7 +34534,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1453
+"count": 1465
 },
 {
 "name": "Vénus",
@@ -34670,6 +34886,10 @@
 {
 "slug": "lea-01-glamrock-london-collection-privee",
 "name": "Léa 01 — Glamrock London · Collection privée"
+},
+{
+"slug": "lea-01-winter-lace-collection-privee",
+"name": "Léa 01 — Winter Lace · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
