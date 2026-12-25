@@ -1,6 +1,70 @@
 {
 "photos": [
 {
+"slug": "lea-01-black-offroad-accoudee-au-capot",
+"img": "lea-01-black-offroad-accoudee-au-capot",
+"title": "Accoudée au capot",
+"shoot": "Léa 01 — Black Offroad",
+"shootSlug": "lea-01-black-offroad",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée au capot perlé d’eau, l’éponge sous la main, Léa fixe l’objectif, la joue posée sur ses doigts.",
+"aff": "",
+"date": "2026-12-25T11:46:18.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-black-offroad-contre-la-portiere",
+"img": "lea-01-black-offroad-contre-la-portiere",
+"title": "Contre la portière",
+"shoot": "Léa 01 — Black Offroad",
+"shootSlug": "lea-01-black-offroad",
+"models": [
+"Léa 01"
+],
+"desc": "Debout contre la portière du 4x4 noir, en une-pièce noir zippé, Léa joue avec une mèche de cheveux.",
+"aff": "",
+"date": "2026-12-25T11:46:18.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-black-offroad-cote-conducteur",
+"img": "lea-01-black-offroad-cote-conducteur",
+"title": "Côté conducteur",
+"shoot": "Léa 01 — Black Offroad",
+"shootSlug": "lea-01-black-offroad",
+"models": [
+"Léa 01"
+],
+"desc": "Portière ouverte, Léa est assise côté conducteur, une main dans ses boucles rousses.",
+"aff": "",
+"date": "2026-12-25T11:46:18.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-black-offroad-le-seau-et-la-mousse",
+"img": "lea-01-black-offroad-le-seau-et-la-mousse",
+"title": "Le seau et la mousse",
+"shoot": "Léa 01 — Black Offroad",
+"shootSlug": "lea-01-black-offroad",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie près de la roue couverte de mousse, Léa presse son éponge au-dessus du seau en souriant.",
+"aff": "",
+"date": "2026-12-25T11:46:18.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-greenhouse-billiards-le-regard-avant-le-coup",
 "img": "lea-01-greenhouse-billiards-le-regard-avant-le-coup",
 "title": "Le regard avant le coup",
@@ -31425,6 +31489,22 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-black-offroad",
+"name": "Léa 01 — Black Offroad",
+"photos": [
+"lea-01-black-offroad-accoudee-au-capot",
+"lea-01-black-offroad-contre-la-portiere",
+"lea-01-black-offroad-cote-conducteur",
+"lea-01-black-offroad-le-seau-et-la-mousse"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-25T11:46:18.000Z",
+"count": 4,
+"cover": "lea-01-black-offroad-accoudee-au-capot"
+},
+{
 "slug": "lea-01-greenhouse-billiards",
 "name": "Léa 01 — Greenhouse Billiards",
 "photos": [
@@ -34886,7 +34966,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1485
+"count": 1489
 },
 {
 "name": "Vénus",
