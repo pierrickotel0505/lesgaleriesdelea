@@ -1,6 +1,326 @@
 {
 "photos": [
 {
+"slug": "lea-01-glamrock-london-pluie-de-neons-a-soho",
+"img": "lea-01-glamrock-london-pluie-de-neons-a-soho",
+"title": "Pluie de néons à Soho",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Perfecto clouté, jupe écossaise et résille, Léa s’accoude à une rambarde de Soho sous la pluie, un bus rouge derrière elle.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-la-cabine-rouge",
+"img": "lea-01-glamrock-london-la-cabine-rouge",
+"title": "La cabine rouge",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Debout contre une cabine téléphonique rouge, une main sur la hanche, Léa pose dans une rue londonienne luisante de pluie.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-adossee-au-taxi-noir",
+"img": "lea-01-glamrock-london-adossee-au-taxi-noir",
+"title": "Adossée au taxi noir",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans ses boucles rousses, Léa s’appuie sur l’aile d’un taxi noir constellé de gouttes, sous les enseignes de Soho.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-micro-ouvert",
+"img": "lea-01-glamrock-london-micro-ouvert",
+"title": "Micro ouvert",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Seule sur la scène d’un club, Léa tient le pied de micro sous les projecteurs rouges, bottes lacées et perfecto clouté.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-traversee-a-piccadilly",
+"img": "lea-01-glamrock-london-traversee-a-piccadilly",
+"title": "Traversée à Piccadilly",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Perfecto à franges et jupe écossaise, Léa traverse le passage piéton devant les écrans géants de Piccadilly.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-sur-le-quai-du-metro",
+"img": "lea-01-glamrock-london-sur-le-quai-du-metro",
+"title": "Sur le quai du métro",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Bras étendu sur le dossier d’un banc en bois, Léa attend sur un quai de métro londonien carrelé de blanc.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-chez-le-disquaire",
+"img": "lea-01-glamrock-london-chez-le-disquaire",
+"title": "Chez le disquaire",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Devant une boutique de vinyles, Léa laisse courir ses doigts sur les bacs de disques posés sur le trottoir.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-sourire-au-comptoir",
+"img": "lea-01-glamrock-london-sourire-au-comptoir",
+"title": "Sourire au comptoir",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées sur un tabouret de velours bordeaux, Léa sourit au bar d’un pub couvert d’affiches rock.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-mur-damplis",
+"img": "lea-01-glamrock-london-mur-damplis",
+"title": "Mur d'amplis",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Dans une salle de répétition en brique, Léa s’adosse à une pile d’amplis, un doigt effleurant ses lèvres.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-jupe-argentee-de-nuit",
+"img": "lea-01-glamrock-london-jupe-argentee-de-nuit",
+"title": "Jupe argentée de nuit",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Jupe plissée argentée, tee-shirt de rock et trait de maquillage pailleté sur la joue, Léa marche dans la nuit londonienne.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-top-argente-a-camden",
+"img": "lea-01-glamrock-london-top-argente-a-camden",
+"title": "Top argenté à Camden",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Top argenté satiné et perfecto à franges, Léa s’adosse à un mur de brique couvert d’affiches à Camden.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-crepuscule-sur-les-toits",
+"img": "lea-01-glamrock-london-crepuscule-sur-les-toits",
+"title": "Crépuscule sur les toits",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Le perfecto glissé d’une épaule, Léa pose sur un escalier extérieur au-dessus des rues, sous un ciel violet.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-passage-pieton",
+"img": "lea-01-glamrock-london-passage-pieton",
+"title": "Passage piéton",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Bottes hautes lacées et jupe écossaise, Léa avance sur un passage piéton londonien par un jour gris.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-regard-par-dessus-lepaule",
+"img": "lea-01-glamrock-london-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "De dos sur le pavé mouillé, Léa se retourne avec un léger sourire, les néons de Soho reflétés à ses pieds.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-couloir-carrele",
+"img": "lea-01-glamrock-london-couloir-carrele",
+"title": "Couloir carrelé",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied contre le mur, les pouces à la ceinture, Léa pose dans un couloir de métro au carrelage crème.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-devant-le-pub",
+"img": "lea-01-glamrock-london-devant-le-pub",
+"title": "Devant le pub",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un banc vert devant un pub aux vitres gravées, Léa croise les jambes à la lueur des lanternes.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-letui-a-guitare",
+"img": "lea-01-glamrock-london-letui-a-guitare",
+"title": "L'étui à guitare",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur des marches, la joue sur le poing, Léa patiente à côté d’un étui à guitare couvert d’autocollants.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-escalier-de-metal",
+"img": "lea-01-glamrock-london-escalier-de-metal",
+"title": "Escalier de métal",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Installée sur un escalier de secours en métal noir, Léa pose la tempe sur sa main, les cheminées de Londres derrière elle.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-accroupie-sur-les-paves",
+"img": "lea-01-glamrock-london-accroupie-sur-les-paves",
+"title": "Accroupie sur les pavés",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie au milieu d’une ruelle pavée aux reflets roses, Léa sourit à l’objectif entre les murs tagués.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
+"slug": "lea-01-glamrock-london-pause-backstage",
+"img": "lea-01-glamrock-london-pause-backstage",
+"title": "Pause backstage",
+"shoot": "Léa 01 — Glamrock London",
+"shootSlug": "lea-01-glamrock-london",
+"models": [
+"Léa 01"
+],
+"desc": "Dans les coulisses d’un club, Léa s’assoit sur une caisse de matériel, collier clouté et gourde en métal à la main.",
+"aff": "",
+"date": "2026-12-25T09:13:48.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-glamrock-london-collection-privee"
+},
+{
 "slug": "lea-01-denim-col-doux-sourire-en-denim",
 "img": "lea-01-denim-col-doux-sourire-en-denim",
 "title": "Sourire en denim",
@@ -30465,6 +30785,38 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-glamrock-london",
+"name": "Léa 01 — Glamrock London",
+"photos": [
+"lea-01-glamrock-london-pluie-de-neons-a-soho",
+"lea-01-glamrock-london-la-cabine-rouge",
+"lea-01-glamrock-london-adossee-au-taxi-noir",
+"lea-01-glamrock-london-micro-ouvert",
+"lea-01-glamrock-london-traversee-a-piccadilly",
+"lea-01-glamrock-london-sur-le-quai-du-metro",
+"lea-01-glamrock-london-chez-le-disquaire",
+"lea-01-glamrock-london-sourire-au-comptoir",
+"lea-01-glamrock-london-mur-damplis",
+"lea-01-glamrock-london-jupe-argentee-de-nuit",
+"lea-01-glamrock-london-top-argente-a-camden",
+"lea-01-glamrock-london-crepuscule-sur-les-toits",
+"lea-01-glamrock-london-passage-pieton",
+"lea-01-glamrock-london-regard-par-dessus-lepaule",
+"lea-01-glamrock-london-couloir-carrele",
+"lea-01-glamrock-london-devant-le-pub",
+"lea-01-glamrock-london-letui-a-guitare",
+"lea-01-glamrock-london-escalier-de-metal",
+"lea-01-glamrock-london-accroupie-sur-les-paves",
+"lea-01-glamrock-london-pause-backstage"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-25T09:13:48.000Z",
+"count": 20,
+"cover": "lea-01-glamrock-london-pluie-de-neons-a-soho"
+},
+{
 "slug": "lea-01-denim-col-doux",
 "name": "Léa 01 — Denim & Col doux",
 "photos": [
@@ -33818,7 +34170,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1425
+"count": 1445
 },
 {
 "name": "Vénus",
@@ -34166,6 +34518,10 @@
 {
 "slug": "lea-01-golden-courchevel-collection-privee",
 "name": "Léa 01 — Golden Courchevel · Collection privée"
+},
+{
+"slug": "lea-01-glamrock-london-collection-privee",
+"name": "Léa 01 — Glamrock London · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
