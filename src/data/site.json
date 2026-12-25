@@ -1,6 +1,326 @@
 {
 "photos": [
 {
+"slug": "lea-01-terracotta-flowers-sourire-terracotta",
+"img": "lea-01-terracotta-flowers-sourire-terracotta",
+"title": "Sourire terracotta",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait souriant de Léa, les doigts posés près de son médaillon doré, manches ballon fleuries et boucles rousses sur fond taupe.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-le-pas-danse",
+"img": "lea-01-terracotta-flowers-le-pas-danse",
+"title": "Le pas dansé",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse le studio d’un pas dansé, les bras ouverts, les boucles en plein mouvement et les sandales dorées croisées.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-le-fauteuil-clair",
+"img": "lea-01-terracotta-flowers-le-fauteuil-clair",
+"title": "Le fauteuil clair",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Installée de biais dans un fauteuil crème, une jambe tendue et l’autre repliée, Léa fixe l’objectif avec assurance.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 896,
+"h": 1108,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-par-dessus-lepaule",
+"img": "lea-01-terracotta-flowers-par-dessus-lepaule",
+"title": "Par-dessus l'épaule",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou sur les cubes de bois, Léa se retourne vers l’objectif avec un sourire complice.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 896,
+"h": 1112,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-regard-franc",
+"img": "lea-01-terracotta-flowers-regard-franc",
+"title": "Regard franc",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré, regard droit et taches de rousseur, une main effleurant la chaîne dorée.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-assise-sur-le-cube",
+"img": "lea-01-terracotta-flowers-assise-sur-le-cube",
+"title": "Assise sur le cube",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées au bord d’un cube de pierre, Léa penche légèrement la tête, une main sur le genou.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-boucles-au-vent",
+"img": "lea-01-terracotta-flowers-boucles-au-vent",
+"title": "Boucles au vent",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans les cheveux, Léa rit en marchant, l’imprimé fleuri soulevé par le mouvement.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-genou-a-terre",
+"img": "lea-01-terracotta-flowers-genou-a-terre",
+"title": "Genou à terre",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou au sol, le bras posé sur l’autre, Léa tourne vers l’objectif un regard calme.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 864,
+"h": 1157,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-accoudee-au-cube",
+"img": "lea-01-terracotta-flowers-accoudee-au-cube",
+"title": "Accoudée au cube",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie derrière un cube de pierre, Léa s’y accoude, le menton près de la main.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-main-dans-les-boucles",
+"img": "lea-01-terracotta-flowers-main-dans-les-boucles",
+"title": "Main dans les boucles",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au sol, un genou relevé, Léa passe une main dans ses boucles cuivrées, sandales dorées aux pieds.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 895,
+"h": 1120,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-ombres-de-fenetre",
+"img": "lea-01-terracotta-flowers-ombres-de-fenetre",
+"title": "Ombres de fenêtre",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Les ombres d’une fenêtre se dessinent sur le mur, Léa sourit doucement, un doigt au bord des lèvres.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1244,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-eclat-de-rire",
+"img": "lea-01-terracotta-flowers-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Debout face à l’objectif, Léa rit franchement en jouant avec une mèche.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-douceur-au-sol",
+"img": "lea-01-terracotta-flowers-douceur-au-sol",
+"title": "Douceur au sol",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Assise pieds nus, les jambes repliées sur le côté, Léa sourit en ramenant une boucle derrière elle.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-le-menton-dans-la-main",
+"img": "lea-01-terracotta-flowers-le-menton-dans-la-main",
+"title": "Le menton dans la main",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées sur le cube, Léa pose le menton dans sa main, un léger sourire aux lèvres.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-sandales-dorees",
+"img": "lea-01-terracotta-flowers-sandales-dorees",
+"title": "Sandales dorées",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un socle clair, le bras tendu sur les genoux, Léa met en valeur ses sandales dorées à talon carré.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-a-genoux-sur-le-comptoir",
+"img": "lea-01-terracotta-flowers-a-genoux-sur-le-comptoir",
+"title": "À genoux sur le comptoir",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux sur un plan de pierre bordé de bois, une main dans les cheveux, Léa étire la silhouette.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 672,
+"h": 1456,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-les-yeux-baisses",
+"img": "lea-01-terracotta-flowers-les-yeux-baisses",
+"title": "Les yeux baissés",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au sol, un genou relevé, Léa baisse les yeux dans un moment suspendu.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-de-dos",
+"img": "lea-01-terracotta-flowers-de-dos",
+"title": "De dos",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "De dos en sandales dorées, une main sur la hanche, Léa tourne le visage vers l’objectif.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-accroupie-pieds-nus",
+"img": "lea-01-terracotta-flowers-accroupie-pieds-nus",
+"title": "Accroupie pieds nus",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie pieds nus sur le sol du studio, un bras posé sur les genoux, Léa soutient le regard.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
+"slug": "lea-01-terracotta-flowers-le-tabouret",
+"img": "lea-01-terracotta-flowers-le-tabouret",
+"title": "Le tabouret",
+"shoot": "Léa 01 — Terracotta Flowers",
+"shootSlug": "lea-01-terracotta-flowers",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées sur un tabouret de bois, le visage au creux de la main, Léa sourit.",
+"aff": "",
+"date": "2026-12-25T12:21:49.000Z",
+"w": 832,
+"h": 1248,
+"priv": "lea-01-terracotta-flowers-collection-privee"
+},
+{
 "slug": "lea-01-black-offroad-accoudee-au-capot",
 "img": "lea-01-black-offroad-accoudee-au-capot",
 "title": "Accoudée au capot",
@@ -31489,6 +31809,38 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-terracotta-flowers",
+"name": "Léa 01 — Terracotta Flowers",
+"photos": [
+"lea-01-terracotta-flowers-sourire-terracotta",
+"lea-01-terracotta-flowers-le-pas-danse",
+"lea-01-terracotta-flowers-le-fauteuil-clair",
+"lea-01-terracotta-flowers-par-dessus-lepaule",
+"lea-01-terracotta-flowers-regard-franc",
+"lea-01-terracotta-flowers-assise-sur-le-cube",
+"lea-01-terracotta-flowers-boucles-au-vent",
+"lea-01-terracotta-flowers-genou-a-terre",
+"lea-01-terracotta-flowers-accoudee-au-cube",
+"lea-01-terracotta-flowers-main-dans-les-boucles",
+"lea-01-terracotta-flowers-ombres-de-fenetre",
+"lea-01-terracotta-flowers-eclat-de-rire",
+"lea-01-terracotta-flowers-douceur-au-sol",
+"lea-01-terracotta-flowers-le-menton-dans-la-main",
+"lea-01-terracotta-flowers-sandales-dorees",
+"lea-01-terracotta-flowers-a-genoux-sur-le-comptoir",
+"lea-01-terracotta-flowers-les-yeux-baisses",
+"lea-01-terracotta-flowers-de-dos",
+"lea-01-terracotta-flowers-accroupie-pieds-nus",
+"lea-01-terracotta-flowers-le-tabouret"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-25T12:21:49.000Z",
+"count": 20,
+"cover": "lea-01-terracotta-flowers-sourire-terracotta"
+},
+{
 "slug": "lea-01-black-offroad",
 "name": "Léa 01 — Black Offroad",
 "photos": [
@@ -34966,7 +35318,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1489
+"count": 1509
 },
 {
 "name": "Vénus",
@@ -35326,6 +35678,10 @@
 {
 "slug": "lea-01-greenhouse-billiards-collection-privee",
 "name": "Léa 01 — Greenhouse Billiards · Collection privée"
+},
+{
+"slug": "lea-01-terracotta-flowers-collection-privee",
+"name": "Léa 01 — Terracotta Flowers · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
