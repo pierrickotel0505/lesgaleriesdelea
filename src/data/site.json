@@ -1,6 +1,134 @@
 {
 "photos": [
 {
+"slug": "lea-01-le-palais-demeraude-marche-dans-la-galerie",
+"img": "lea-01-le-palais-demeraude-marche-dans-la-galerie",
+"title": "Marche dans la galerie",
+"shoot": "Léa 01 — Le Palais d’Émeraude",
+"shootSlug": "lea-01-le-palais-demeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance sous les arcades de marbre, voile émeraude à la main, en satin violet et chaînes d’argent.",
+"aff": "",
+"date": "2026-12-25T09:43:21.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-le-palais-demeraude-a-la-balustrade",
+"img": "lea-01-le-palais-demeraude-a-la-balustrade",
+"title": "À la balustrade",
+"shoot": "Léa 01 — Le Palais d’Émeraude",
+"shootSlug": "lea-01-le-palais-demeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à la balustrade de pierre, Léa laisse tomber son long voile émeraude jusqu’au sol.",
+"aff": "",
+"date": "2026-12-25T09:43:21.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-le-palais-demeraude-le-grand-escalier",
+"img": "lea-01-le-palais-demeraude-le-grand-escalier",
+"title": "Le grand escalier",
+"shoot": "Léa 01 — Le Palais d’Émeraude",
+"shootSlug": "lea-01-le-palais-demeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches du grand escalier, Léa pose entre les bougies et la lueur d’un brasero.",
+"aff": "",
+"date": "2026-12-25T09:43:21.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-le-palais-demeraude-au-bord-de-la-fontaine",
+"img": "lea-01-le-palais-demeraude-au-bord-de-la-fontaine",
+"title": "Au bord de la fontaine",
+"shoot": "Léa 01 — Le Palais d’Émeraude",
+"shootSlug": "lea-01-le-palais-demeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s’assoit sur la margelle de la fontaine, son voile émeraude étalé sur le marbre.",
+"aff": "",
+"date": "2026-12-25T09:43:21.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-le-palais-demeraude-contre-la-colonne",
+"img": "lea-01-le-palais-demeraude-contre-la-colonne",
+"title": "Contre la colonne",
+"shoot": "Léa 01 — Le Palais d’Émeraude",
+"shootSlug": "lea-01-le-palais-demeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la colonne cannelée, Léa se tient debout dans la lumière douce du cloître.",
+"aff": "",
+"date": "2026-12-25T09:43:21.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-le-palais-demeraude-sur-le-muret-du-jardin",
+"img": "lea-01-le-palais-demeraude-sur-le-muret-du-jardin",
+"title": "Sur le muret du jardin",
+"shoot": "Léa 01 — Le Palais d’Émeraude",
+"shootSlug": "lea-01-le-palais-demeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le muret face au jardin, un genou relevé, Léa porte un bustier violet et des chaînes d’argent.",
+"aff": "",
+"date": "2026-12-25T09:43:21.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-le-palais-demeraude-main-sur-la-hanche",
+"img": "lea-01-le-palais-demeraude-main-sur-la-hanche",
+"title": "Main sur la hanche",
+"shoot": "Léa 01 — Le Palais d’Émeraude",
+"shootSlug": "lea-01-le-palais-demeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sous les arches couvertes de lierre, main sur la hanche, Léa fixe l’objectif.",
+"aff": "",
+"date": "2026-12-25T09:43:21.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-le-palais-demeraude-le-banc-de-velours",
+"img": "lea-01-le-palais-demeraude-le-banc-de-velours",
+"title": "Le banc de velours",
+"shoot": "Léa 01 — Le Palais d’Émeraude",
+"shootSlug": "lea-01-le-palais-demeraude",
+"models": [
+"Léa 01"
+],
+"desc": "Léa prend place sur un banc de pierre sculptée garni de velours violet, son voile émeraude glissant au sol.",
+"aff": "",
+"date": "2026-12-25T09:43:21.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-glamrock-london-pluie-de-neons-a-soho",
 "img": "lea-01-glamrock-london-pluie-de-neons-a-soho",
 "title": "Pluie de néons à Soho",
@@ -30785,6 +30913,26 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-le-palais-demeraude",
+"name": "Léa 01 — Le Palais d’Émeraude",
+"photos": [
+"lea-01-le-palais-demeraude-marche-dans-la-galerie",
+"lea-01-le-palais-demeraude-a-la-balustrade",
+"lea-01-le-palais-demeraude-le-grand-escalier",
+"lea-01-le-palais-demeraude-au-bord-de-la-fontaine",
+"lea-01-le-palais-demeraude-contre-la-colonne",
+"lea-01-le-palais-demeraude-sur-le-muret-du-jardin",
+"lea-01-le-palais-demeraude-main-sur-la-hanche",
+"lea-01-le-palais-demeraude-le-banc-de-velours"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-25T09:43:21.000Z",
+"count": 8,
+"cover": "lea-01-le-palais-demeraude-marche-dans-la-galerie"
+},
+{
 "slug": "lea-01-glamrock-london",
 "name": "Léa 01 — Glamrock London",
 "photos": [
@@ -34170,7 +34318,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1445
+"count": 1453
 },
 {
 "name": "Vénus",
