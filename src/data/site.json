@@ -1,6 +1,294 @@
 {
 "photos": [
 {
+"slug": "lea-01-salon-haussmannien-portrait-aux-chandelles",
+"img": "lea-01-salon-haussmannien-portrait-aux-chandelles",
+"title": "Portrait aux chandelles",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa, boucles rousses et boucles d'oreilles dorées, manteau brun glissé sur les épaules, à la lueur des appliques.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-le-manteau-qui-senvole",
+"img": "lea-01-salon-haussmannien-le-manteau-qui-senvole",
+"title": "Le manteau qui s'envole",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse le salon, le manteau ouvert en mouvement et le petit sac noir au bout des doigts.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-reflet-au-miroir-dore",
+"img": "lea-01-salon-haussmannien-reflet-au-miroir-dore",
+"title": "Reflet au miroir doré",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "De profil devant le grand miroir doré, Léa croise l'objectif dans son reflet, un verre de vin rouge posé sur le marbre.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-balcon-sur-la-nuit",
+"img": "lea-01-salon-haussmannien-balcon-sur-la-nuit",
+"title": "Balcon sur la nuit",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Sur le balcon, la nuit tombée, Léa ouvre la porte du salon éclairé derrière elle.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-assise-sur-la-cheminee",
+"img": "lea-01-salon-haussmannien-assise-sur-la-cheminee",
+"title": "Assise sur la cheminée",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la cheminée de marbre, entre chandeliers et miroir, collants fleuris et escarpins vernis.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-accoudee-au-fauteuil",
+"img": "lea-01-salon-haussmannien-accoudee-au-fauteuil",
+"title": "Accoudée au fauteuil",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'accoude au dossier d'un fauteuil en velours, les bougies allumées tout autour.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-fenetre-ouverte-sur-les-toits",
+"img": "lea-01-salon-haussmannien-fenetre-ouverte-sur-les-toits",
+"title": "Fenêtre ouverte sur les toits",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied sur le seuil de la fenêtre, Léa pose devant les toits de Paris endormis.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-sous-le-lustre",
+"img": "lea-01-salon-haussmannien-sous-le-lustre",
+"title": "Sous le lustre",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Vue en contre-plongée, Léa avance sous le lustre en cristal, manteau ouvert sur la robe de satin noir.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-pause-sur-le-parquet",
+"img": "lea-01-salon-haussmannien-pause-sur-le-parquet",
+"title": "Pause sur le parquet",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Assise contre les boiseries, Léa fait une pause sur le parquet, le sac et le verre à côté d'elle.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-le-long-des-fenetres",
+"img": "lea-01-salon-haussmannien-le-long-des-fenetres",
+"title": "Le long des fenêtres",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche le long des hautes fenêtres du salon, le sac noir à la main.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-repos-sur-la-meridienne",
+"img": "lea-01-salon-haussmannien-repos-sur-la-meridienne",
+"title": "Repos sur la méridienne",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Vue de dessus, Léa s'allonge dans le velours, une main dans ses boucles rousses.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-plafond-dore",
+"img": "lea-01-salon-haussmannien-plafond-dore",
+"title": "Plafond doré",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Main sur la hanche sous les moulures dorées, le manteau déployé autour d'elle.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-traversee-du-salon",
+"img": "lea-01-salon-haussmannien-traversee-du-salon",
+"title": "Traversée du salon",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Un grand pas sur le point de Hongrie, regard droit et manteau long entrouvert.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-un-verre-a-la-main",
+"img": "lea-01-salon-haussmannien-un-verre-a-la-main",
+"title": "Un verre à la main",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au pied de la banquette, Léa tient un verre de vin rouge à la lumière du chandelier.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-silhouette-au-lustre",
+"img": "lea-01-salon-haussmannien-silhouette-au-lustre",
+"title": "Silhouette au lustre",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Debout face à l'objectif, une main sur la hanche, le manteau évasé sous les pampilles du lustre.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-main-sur-la-hanche",
+"img": "lea-01-salon-haussmannien-main-sur-la-hanche",
+"title": "Main sur la hanche",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose dans le grand salon, le manteau tombé d'une épaule et le sac vintage à la main.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-premier-pas",
+"img": "lea-01-salon-haussmannien-premier-pas",
+"title": "Premier pas",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'avance dans la lumière des appliques, manteau long et collants à fleurs.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-salon-haussmannien-face-au-grand-salon",
+"img": "lea-01-salon-haussmannien-face-au-grand-salon",
+"title": "Face au grand salon",
+"shoot": "Léa 01 — Salon Haussmannien",
+"shootSlug": "lea-01-salon-haussmannien",
+"models": [
+"Léa 01"
+],
+"desc": "Bien campée sur le parquet, Léa fait face à l'objectif, épaules dégagées sous le manteau brun.",
+"aff": "",
+"date": "2026-12-26T12:29:04.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-terracotta-flowers-sourire-terracotta",
 "img": "lea-01-terracotta-flowers-sourire-terracotta",
 "title": "Sourire terracotta",
@@ -31809,6 +32097,36 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-salon-haussmannien",
+"name": "Léa 01 — Salon Haussmannien",
+"photos": [
+"lea-01-salon-haussmannien-portrait-aux-chandelles",
+"lea-01-salon-haussmannien-le-manteau-qui-senvole",
+"lea-01-salon-haussmannien-reflet-au-miroir-dore",
+"lea-01-salon-haussmannien-balcon-sur-la-nuit",
+"lea-01-salon-haussmannien-assise-sur-la-cheminee",
+"lea-01-salon-haussmannien-accoudee-au-fauteuil",
+"lea-01-salon-haussmannien-fenetre-ouverte-sur-les-toits",
+"lea-01-salon-haussmannien-sous-le-lustre",
+"lea-01-salon-haussmannien-pause-sur-le-parquet",
+"lea-01-salon-haussmannien-le-long-des-fenetres",
+"lea-01-salon-haussmannien-repos-sur-la-meridienne",
+"lea-01-salon-haussmannien-plafond-dore",
+"lea-01-salon-haussmannien-traversee-du-salon",
+"lea-01-salon-haussmannien-un-verre-a-la-main",
+"lea-01-salon-haussmannien-silhouette-au-lustre",
+"lea-01-salon-haussmannien-main-sur-la-hanche",
+"lea-01-salon-haussmannien-premier-pas",
+"lea-01-salon-haussmannien-face-au-grand-salon"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-26T12:29:04.000Z",
+"count": 18,
+"cover": "lea-01-salon-haussmannien-portrait-aux-chandelles"
+},
+{
 "slug": "lea-01-terracotta-flowers",
 "name": "Léa 01 — Terracotta Flowers",
 "photos": [
@@ -35318,7 +35636,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1509
+"count": 1527
 },
 {
 "name": "Vénus",
