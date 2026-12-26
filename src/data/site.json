@@ -1,6 +1,390 @@
 {
 "photos": [
 {
+"slug": "lea-01-denim-crochet-eclat-de-rire-en-denim",
+"img": "lea-01-denim-crochet-eclat-de-rire-en-denim",
+"title": "Éclat de rire en denim",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa qui rit, boucles rousses éclairées à contre-jour, veste en jean ouverte sur une brassière à lanières.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-regard-vert",
+"img": "lea-01-denim-crochet-regard-vert",
+"title": "Regard vert",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, regard vert franc et main près du visage, col de veste en jean.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-sourire-de-cote",
+"img": "lea-01-denim-crochet-sourire-de-cote",
+"title": "Sourire de côté",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit en regardant sur le côté, la veste en jean glissée d'une épaule.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-accoudee-au-bloc-gris",
+"img": "lea-01-denim-crochet-accoudee-au-bloc-gris",
+"title": "Accoudée au bloc gris",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à un bloc gris, la main sous le menton, veste en jean posée sur les épaules.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-pensive-sur-le-tabouret",
+"img": "lea-01-denim-crochet-pensive-sur-le-tabouret",
+"title": "Pensive sur le tabouret",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un tabouret en bois, la joue dans la main, en veste en jean et jupe longue en crochet écru.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-le-tabouret-haut",
+"img": "lea-01-denim-crochet-le-tabouret-haut",
+"title": "Le tabouret haut",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa perchée sur un tabouret haut, veste en jean sur les épaules et sandales hautes à lanières.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-le-banc-gris",
+"img": "lea-01-denim-crochet-le-banc-gris",
+"title": "Le banc gris",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un banc de bois gris, une main sur le genou, jupe en crochet fendue.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-jambes-croisees-sur-le-cube",
+"img": "lea-01-denim-crochet-jambes-croisees-sur-le-cube",
+"title": "Jambes croisées sur le cube",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise jambes croisées sur un cube de pierre, la joue posée sur la main.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-le-visage-entre-les-mains",
+"img": "lea-01-denim-crochet-le-visage-entre-les-mains",
+"title": "Le visage entre les mains",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa allongée sur le ventre, le visage entre les mains et les talons levés derrière elle.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-assise-au-sol-grand-sourire",
+"img": "lea-01-denim-crochet-assise-au-sol-grand-sourire",
+"title": "Assise au sol, grand sourire",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol dans un grand sourire, la jupe en crochet étalée autour d'elle.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-fou-rire-en-studio",
+"img": "lea-01-denim-crochet-fou-rire-en-studio",
+"title": "Fou rire en studio",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa rit, assise au sol, une main posée derrière elle et la veste en jean tombée d'une épaule.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-appuyee-sur-les-mains",
+"img": "lea-01-denim-crochet-appuyee-sur-les-mains",
+"title": "Appuyée sur les mains",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa éclate de rire, assise au sol en appui sur ses deux mains.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-contre-le-bloc",
+"img": "lea-01-denim-crochet-contre-le-bloc",
+"title": "Contre le bloc",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au sol, accoudée à un bloc gris, un sourire aux lèvres.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-en-tailleur",
+"img": "lea-01-denim-crochet-en-tailleur",
+"title": "En tailleur",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise en tailleur, les mains jointes devant elle, tout sourire.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-la-veste-sur-lepaule",
+"img": "lea-01-denim-crochet-la-veste-sur-lepaule",
+"title": "La veste sur l'épaule",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance d'un pas, la veste en jean jetée sur l'épaule, en jupe longue de crochet.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-lescabeau",
+"img": "lea-01-denim-crochet-lescabeau",
+"title": "L'escabeau",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa appuyée sur un vieil escabeau en bois taché de peinture, en veste en jean et jupe en crochet.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-pres-de-la-verriere",
+"img": "lea-01-denim-crochet-pres-de-la-verriere",
+"title": "Près de la verrière",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout contre un mur blanc, près d'une grande verrière d'atelier baignée de soleil.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-rire-a-la-fenetre",
+"img": "lea-01-denim-crochet-rire-a-la-fenetre",
+"title": "Rire à la fenêtre",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa qui rit près d'une fenêtre, en débardeur blanc côtelé.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-les-yeux-fermes",
+"img": "lea-01-denim-crochet-les-yeux-fermes",
+"title": "Les yeux fermés",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa les yeux fermés, la joue dans la main, dans la lumière douce de l'atelier.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-le-clin-d-il",
+"img": "lea-01-denim-crochet-le-clin-d-il",
+"title": "Le clin d'œil",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa fait un clin d'œil, la joue posée sur la main, en débardeur blanc.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-accoudee-a-la-table-blanche",
+"img": "lea-01-denim-crochet-accoudee-a-la-table-blanche",
+"title": "Accoudée à la table blanche",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à une table blanche, le visage entre les mains.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-tete-penchee",
+"img": "lea-01-denim-crochet-tete-penchee",
+"title": "Tête penchée",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa la tête posée sur ses mains jointes, devant une fenêtre d'atelier.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-taches-de-rousseur",
+"img": "lea-01-denim-crochet-taches-de-rousseur",
+"title": "Taches de rousseur",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Très gros plan sur le visage de Léa, yeux verts et taches de rousseur.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-denim-crochet-boucles-de-dos",
+"img": "lea-01-denim-crochet-boucles-de-dos",
+"title": "Boucles de dos",
+"shoot": "Léa 01 — Denim & Crochet",
+"shootSlug": "lea-01-denim-crochet",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de dos, longues boucles rousses tombant sur un débardeur blanc.",
+"aff": "",
+"date": "2026-12-26T13:39:35.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-salon-haussmannien-portrait-aux-chandelles",
 "img": "lea-01-salon-haussmannien-portrait-aux-chandelles",
 "title": "Portrait aux chandelles",
@@ -32097,6 +32481,42 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-denim-crochet",
+"name": "Léa 01 — Denim & Crochet",
+"photos": [
+"lea-01-denim-crochet-eclat-de-rire-en-denim",
+"lea-01-denim-crochet-regard-vert",
+"lea-01-denim-crochet-sourire-de-cote",
+"lea-01-denim-crochet-accoudee-au-bloc-gris",
+"lea-01-denim-crochet-pensive-sur-le-tabouret",
+"lea-01-denim-crochet-le-tabouret-haut",
+"lea-01-denim-crochet-le-banc-gris",
+"lea-01-denim-crochet-jambes-croisees-sur-le-cube",
+"lea-01-denim-crochet-le-visage-entre-les-mains",
+"lea-01-denim-crochet-assise-au-sol-grand-sourire",
+"lea-01-denim-crochet-fou-rire-en-studio",
+"lea-01-denim-crochet-appuyee-sur-les-mains",
+"lea-01-denim-crochet-contre-le-bloc",
+"lea-01-denim-crochet-en-tailleur",
+"lea-01-denim-crochet-la-veste-sur-lepaule",
+"lea-01-denim-crochet-lescabeau",
+"lea-01-denim-crochet-pres-de-la-verriere",
+"lea-01-denim-crochet-rire-a-la-fenetre",
+"lea-01-denim-crochet-les-yeux-fermes",
+"lea-01-denim-crochet-le-clin-d-il",
+"lea-01-denim-crochet-accoudee-a-la-table-blanche",
+"lea-01-denim-crochet-tete-penchee",
+"lea-01-denim-crochet-taches-de-rousseur",
+"lea-01-denim-crochet-boucles-de-dos"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-26T13:39:35.000Z",
+"count": 24,
+"cover": "lea-01-denim-crochet-eclat-de-rire-en-denim"
+},
+{
 "slug": "lea-01-salon-haussmannien",
 "name": "Léa 01 — Salon Haussmannien",
 "photos": [
@@ -35636,7 +36056,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1527
+"count": 1551
 },
 {
 "name": "Vénus",
