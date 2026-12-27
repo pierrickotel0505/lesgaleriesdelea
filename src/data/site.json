@@ -1,6 +1,320 @@
 {
 "photos": [
 {
+"slug": "lea-01-vichy-rouge-le-cheval-alezan",
+"img": "lea-01-vichy-rouge-le-cheval-alezan",
+"title": "Le cheval alezan",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa contre la tête d'un cheval alezan, robe vichy rouge à bretelles tombées, ranch en arrière-plan.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-sur-le-sentier-du-ranch",
+"img": "lea-01-vichy-rouge-sur-le-sentier-du-ranch",
+"title": "Sur le sentier du ranch",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche entre cactus et barrières, robe vichy courte, bottes en cuir et chapeau de cowboy à la main.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-devant-la-grange",
+"img": "lea-01-vichy-rouge-devant-la-grange",
+"title": "Devant la grange",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à une barrière en bois, robe vichy rouge à épaules dénudées, lasso et selle derrière elle.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-assise-sur-la-barriere",
+"img": "lea-01-vichy-rouge-assise-sur-la-barriere",
+"title": "Assise sur la barrière",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur la barrière du ranch au coucher du soleil, robe vichy et bottes brodées, un cheval au loin.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-le-vieux-moulin-a-vent",
+"img": "lea-01-vichy-rouge-le-vieux-moulin-a-vent",
+"title": "Le vieux moulin à vent",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur une poutre, robe vichy à bretelles tombées, éolienne et montagnes en arrière-plan.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-la-voiture-ancienne",
+"img": "lea-01-vichy-rouge-la-voiture-ancienne",
+"title": "La voiture ancienne",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise devant une voiture rouge ancienne, robe vichy, décor de ville western.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-le-chemin-des-bles",
+"img": "lea-01-vichy-rouge-le-chemin-des-bles",
+"title": "Le chemin des blés",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout près de son vélo rouge, robe vichy à fines bretelles, panier de coquelicots et de marguerites.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-accoudee-au-velo",
+"img": "lea-01-vichy-rouge-accoudee-au-velo",
+"title": "Accoudée au vélo",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée au guidon de son vélo rouge, tête posée sur la main, champ de blé au soleil couchant.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-sourire-au-guidon",
+"img": "lea-01-vichy-rouge-sourire-au-guidon",
+"title": "Sourire au guidon",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit, penchée sur le guidon de son vélo, robe vichy à volant et panier fleuri.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-lumiere-du-soir",
+"img": "lea-01-vichy-rouge-lumiere-du-soir",
+"title": "Lumière du soir",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tient son vélo d'une main et le bord de sa robe vichy de l'autre, champ de blé et ciel nuageux.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-pause-dans-les-bles",
+"img": "lea-01-vichy-rouge-pause-dans-les-bles",
+"title": "Pause dans les blés",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée au guidon, menton sur la main, robe vichy à volant et panier de fleurs des champs.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-penchee-sur-le-guidon",
+"img": "lea-01-vichy-rouge-penchee-sur-le-guidon",
+"title": "Penchée sur le guidon",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa penchée sur le guidon de son vélo rouge, robe vichy à volant, soleil bas sur les blés.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-sur-la-botte-de-paille",
+"img": "lea-01-vichy-rouge-sur-la-botte-de-paille",
+"title": "Sur la botte de paille",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa penchée en avant sur une botte de paille, robe vichy rouge, champ moissonné au coucher du soleil.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-regard-par-dessus-lepaule",
+"img": "lea-01-vichy-rouge-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l’épaule",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa penchée sur la selle de son vélo, sourire en coin, robe vichy relevée par le mouvement.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-dans-la-grange",
+"img": "lea-01-vichy-rouge-dans-la-grange",
+"title": "Dans la grange",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur une botte de paille dans la grange, robe vichy relevée, bidon de lait et roue en bois.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-contre-le-foin",
+"img": "lea-01-vichy-rouge-contre-le-foin",
+"title": "Contre le foin",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée au foin, une main dans les cheveux, robe vichy relevée d'un côté.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-rayons-dans-la-grange",
+"img": "lea-01-vichy-rouge-rayons-dans-la-grange",
+"title": "Rayons dans la grange",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche dans la grange traversée de lumière, un pan de sa robe vichy relevé.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-balade-a-velo",
+"img": "lea-01-vichy-rouge-balade-a-velo",
+"title": "Balade à vélo",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [],
+"desc": "Une femme brune marche à côté de son vélo sur un chemin de blés, robe vichy et sandales beiges.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-cheveux-au-vent",
+"img": "lea-01-vichy-rouge-cheveux-au-vent",
+"title": "Cheveux au vent",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [],
+"desc": "Une femme brune souriante près de son vélo, robe vichy à bretelles tombées, soleil couchant.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vichy-rouge-en-selle",
+"img": "lea-01-vichy-rouge-en-selle",
+"title": "En selle",
+"shoot": "Léa 01 — Vichy Rouge",
+"shootSlug": "lea-01-vichy-rouge",
+"models": [],
+"desc": "Une femme brune souriante à vélo, robe vichy rouge et grand panier de fleurs des champs.",
+"aff": "",
+"date": "2026-12-27T10:59:42.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
 "slug": "lea-01-denim-crochet-eclat-de-rire-en-denim",
 "img": "lea-01-denim-crochet-eclat-de-rire-en-denim",
 "title": "Éclat de rire en denim",
@@ -32481,6 +32795,38 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-vichy-rouge",
+"name": "Léa 01 — Vichy Rouge",
+"photos": [
+"lea-01-vichy-rouge-le-cheval-alezan",
+"lea-01-vichy-rouge-sur-le-sentier-du-ranch",
+"lea-01-vichy-rouge-devant-la-grange",
+"lea-01-vichy-rouge-assise-sur-la-barriere",
+"lea-01-vichy-rouge-le-vieux-moulin-a-vent",
+"lea-01-vichy-rouge-la-voiture-ancienne",
+"lea-01-vichy-rouge-le-chemin-des-bles",
+"lea-01-vichy-rouge-accoudee-au-velo",
+"lea-01-vichy-rouge-sourire-au-guidon",
+"lea-01-vichy-rouge-lumiere-du-soir",
+"lea-01-vichy-rouge-pause-dans-les-bles",
+"lea-01-vichy-rouge-penchee-sur-le-guidon",
+"lea-01-vichy-rouge-sur-la-botte-de-paille",
+"lea-01-vichy-rouge-regard-par-dessus-lepaule",
+"lea-01-vichy-rouge-dans-la-grange",
+"lea-01-vichy-rouge-contre-le-foin",
+"lea-01-vichy-rouge-rayons-dans-la-grange",
+"lea-01-vichy-rouge-balade-a-velo",
+"lea-01-vichy-rouge-cheveux-au-vent",
+"lea-01-vichy-rouge-en-selle"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-27T10:59:42.000Z",
+"count": 20,
+"cover": "lea-01-vichy-rouge-sur-le-sentier-du-ranch"
+},
+{
 "slug": "lea-01-denim-crochet",
 "name": "Léa 01 — Denim & Crochet",
 "photos": [
@@ -36056,7 +36402,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1551
+"count": 1568
 },
 {
 "name": "Vénus",
