@@ -1,6 +1,838 @@
 {
 "photos": [
 {
+"slug": "lea-01-bottes-bordeaux-sous-larche-fleurie",
+"img": "lea-01-bottes-bordeaux-sous-larche-fleurie",
+"title": "Sous l'arche fleurie",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa devant une arche de pierre couverte de bougainvilliers, top bordeaux, jupe à volants crème et bottes hautes.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-une-main-dans-les-boucles",
+"img": "lea-01-bottes-bordeaux-une-main-dans-les-boucles",
+"title": "Une main dans les boucles",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une marche au soleil, Léa ramène ses boucles rousses derrière l'oreille.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-velo-au-panier-fleuri",
+"img": "lea-01-bottes-bordeaux-le-velo-au-panier-fleuri",
+"title": "Le vélo au panier fleuri",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tient un vieux vélo au panier garni de fleurs, contre un mur de pierre.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-eclat-de-rire-dans-lescalier",
+"img": "lea-01-bottes-bordeaux-eclat-de-rire-dans-lescalier",
+"title": "Éclat de rire dans l'escalier",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa rit, assise sur la rampe d'un escalier de pierre bordé de fleurs.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-banc-de-pierre",
+"img": "lea-01-bottes-bordeaux-le-banc-de-pierre",
+"title": "Le banc de pierre",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Installée sur un banc de pierre, une jambe repliée, Léa pose le bras sur le dossier.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-rire-au-bord-du-puits",
+"img": "lea-01-bottes-bordeaux-rire-au-bord-du-puits",
+"title": "Rire au bord du puits",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa éclate de rire, assise sur la margelle d'un vieux puits en fer forgé.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-un-cafe-a-lombre",
+"img": "lea-01-bottes-bordeaux-un-cafe-a-lombre",
+"title": "Un café à l'ombre",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées à une table de bistrot, Léa profite d'un café sous les oliviers en pot.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-pas-de-danse-dans-la-cour",
+"img": "lea-01-bottes-bordeaux-pas-de-danse-dans-la-cour",
+"title": "Pas de danse dans la cour",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse la cour en souriant, les volants de sa jupe en mouvement.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-traversee-de-la-cour",
+"img": "lea-01-bottes-bordeaux-traversee-de-la-cour",
+"title": "Traversée de la cour",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance face à l'objectif sur les pavés, entre géraniums et olivier.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-accroupie-sous-les-bougainvilliers",
+"img": "lea-01-bottes-bordeaux-accroupie-sous-les-bougainvilliers",
+"title": "Accroupie sous les bougainvilliers",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur les dalles, une main dans les cheveux, Léa pose devant un passage voûté.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-sur-les-marches-chaudes",
+"img": "lea-01-bottes-bordeaux-sur-les-marches-chaudes",
+"title": "Sur les marches chaudes",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se détend sur un escalier de pierre, accoudée à une marche.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-a-lombre-de-lolivier",
+"img": "lea-01-bottes-bordeaux-a-lombre-de-lolivier",
+"title": "À l'ombre de l'olivier",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un muret, Léa pose sous les branches d'un vieil olivier.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-sourire-sur-la-rampe",
+"img": "lea-01-bottes-bordeaux-sourire-sur-la-rampe",
+"title": "Sourire sur la rampe",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit franchement, assise au bas d'une balustrade en pierre.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-un-genou-a-terre",
+"img": "lea-01-bottes-bordeaux-un-genou-a-terre",
+"title": "Un genou à terre",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou au sol et la main sur la hanche, Léa fixe l'objectif dans la cour ensoleillée.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-regard-par-dessus-lepaule",
+"img": "lea-01-bottes-bordeaux-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur un muret, Léa se retourne vers l'objectif, bottes bordeaux en évidence.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-assise-sur-les-dalles",
+"img": "lea-01-bottes-bordeaux-assise-sur-les-dalles",
+"title": "Assise sur les dalles",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa est assise à même la pierre chaude, le regard baissé.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-pensive-sur-les-marches",
+"img": "lea-01-bottes-bordeaux-pensive-sur-les-marches",
+"title": "Pensive sur les marches",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Le menton sur la main, Léa pose assise en haut de quelques marches.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-vieux-banc-en-bois",
+"img": "lea-01-bottes-bordeaux-le-vieux-banc-en-bois",
+"title": "Le vieux banc en bois",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit, le bras posé sur le dossier d'un banc en bois patiné.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-pres-de-la-fontaine",
+"img": "lea-01-bottes-bordeaux-pres-de-la-fontaine",
+"title": "Près de la fontaine",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa effleure le bord d'une fontaine de pierre, un pot de géraniums rouges au premier plan.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-la-porte-entrouverte",
+"img": "lea-01-bottes-bordeaux-la-porte-entrouverte",
+"title": "La porte entrouverte",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient dans l'embrasure d'une lourde porte en bois, la main sur le battant.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-sous-la-treille",
+"img": "lea-01-bottes-bordeaux-sous-la-treille",
+"title": "Sous la treille",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Lumière filtrée par les feuilles de vigne, Léa pose sous une pergola.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-les-arcades",
+"img": "lea-01-bottes-bordeaux-les-arcades",
+"title": "Les arcades",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "La main contre une colonne, Léa regarde au loin sous les arcades.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-contre-le-mur-en-fleurs",
+"img": "lea-01-bottes-bordeaux-contre-le-mur-en-fleurs",
+"title": "Contre le mur en fleurs",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée à un pilier de pierre, entourée de bougainvilliers violets.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-descente-de-lescalier",
+"img": "lea-01-bottes-bordeaux-descente-de-lescalier",
+"title": "Descente de l'escalier",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend les marches, une main sur la rampe de pierre.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-face-a-la-cour",
+"img": "lea-01-bottes-bordeaux-face-a-la-cour",
+"title": "Face à la cour",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait en pied de Léa dans la cour, top bordeaux et ceinture à fleurs.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-entre-les-oliviers-en-pot",
+"img": "lea-01-bottes-bordeaux-entre-les-oliviers-en-pot",
+"title": "Entre les oliviers en pot",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche d'un pas tranquille devant une rangée d'oliviers en pot.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-accoudee-a-la-balustrade",
+"img": "lea-01-bottes-bordeaux-accoudee-a-la-balustrade",
+"title": "Accoudée à la balustrade",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'appuie sur une balustrade en pierre, dans l'ombre rayée du soleil.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-citronnier",
+"img": "lea-01-bottes-bordeaux-le-citronnier",
+"title": "Le citronnier",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose près d'un citronnier en pot, devant une maison aux volets clairs.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-lallee-des-pots-en-terre-cuite",
+"img": "lea-01-bottes-bordeaux-lallee-des-pots-en-terre-cuite",
+"title": "L'allée des pots en terre cuite",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance le long d'une façade fleurie, entre les grands pots en terre cuite.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-accoudee-au-puits",
+"img": "lea-01-bottes-bordeaux-accoudee-au-puits",
+"title": "Accoudée au puits",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'accoude à la margelle d'un puits, une jambe croisée devant l'autre.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-balcon-sur-les-arcades",
+"img": "lea-01-bottes-bordeaux-le-balcon-sur-les-arcades",
+"title": "Le balcon sur les arcades",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée à une balustrade, toits de tuiles et arcades derrière elle.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-la-ruelle-au-jasmin",
+"img": "lea-01-bottes-bordeaux-la-ruelle-au-jasmin",
+"title": "La ruelle au jasmin",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche dans une ruelle pavée où le jasmin grimpe sur les murs.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-dans-larche-de-verdure",
+"img": "lea-01-bottes-bordeaux-dans-larche-de-verdure",
+"title": "Dans l'arche de verdure",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Le bras contre la pierre, Léa pose sous une arche envahie de feuillage.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-sous-le-vieil-olivier",
+"img": "lea-01-bottes-bordeaux-sous-le-vieil-olivier",
+"title": "Sous le vieil olivier",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur un muret rond, à l'ombre d'un olivier centenaire.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-passage-du-jardin",
+"img": "lea-01-bottes-bordeaux-le-passage-du-jardin",
+"title": "Le passage du jardin",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'arrête dans un passage voûté ouvert sur un jardin fleuri.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-murmure-de-la-fontaine",
+"img": "lea-01-bottes-bordeaux-le-murmure-de-la-fontaine",
+"title": "Le murmure de la fontaine",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "La main au bord de l'eau, Léa pose à côté d'une fontaine ancienne.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-sourire-a-la-balustrade",
+"img": "lea-01-bottes-bordeaux-sourire-a-la-balustrade",
+"title": "Sourire à la balustrade",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit doucement, le bras posé sur une balustrade en pierre.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-lescalier-de-la-vigne",
+"img": "lea-01-bottes-bordeaux-lescalier-de-la-vigne",
+"title": "L'escalier de la vigne",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend un escalier de pierre encadré de feuillages.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-au-ras-des-paves",
+"img": "lea-01-bottes-bordeaux-au-ras-des-paves",
+"title": "Au ras des pavés",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie dans la cour, Léa pose une main au sol et l'autre dans ses boucles.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-a-genoux-au-soleil",
+"img": "lea-01-bottes-bordeaux-a-genoux-au-soleil",
+"title": "À genoux au soleil",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux sur un tapis de jute, Léa pose bien droite dans la lumière du matin.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-bras-leve",
+"img": "lea-01-bottes-bordeaux-le-bras-leve",
+"title": "Le bras levé",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur un muret, Léa tend le bras vers la lumière.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-pres-de-la-porte-ancienne",
+"img": "lea-01-bottes-bordeaux-pres-de-la-porte-ancienne",
+"title": "Près de la porte ancienne",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée à un mur de pierre, une main près du cou, à côté d'une porte en bois.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-promenade-dans-la-cour",
+"img": "lea-01-bottes-bordeaux-promenade-dans-la-cour",
+"title": "Promenade dans la cour",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance le regard ailleurs, un rai de soleil sur les pavés.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-muret-aux-geraniums",
+"img": "lea-01-bottes-bordeaux-le-muret-aux-geraniums",
+"title": "Le muret aux géraniums",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un muret, les mains croisées, Léa pose parmi les fleurs en pot.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-la-demarche",
+"img": "lea-01-bottes-bordeaux-la-demarche",
+"title": "La démarche",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en pleine marche sur les dalles, bottes bordeaux vernies au soleil.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-autour-de-lolivier",
+"img": "lea-01-bottes-bordeaux-autour-de-lolivier",
+"title": "Autour de l'olivier",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au pied d'un olivier au tronc noueux, sur une margelle ronde.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-portail-ouvert",
+"img": "lea-01-bottes-bordeaux-le-portail-ouvert",
+"title": "Le portail ouvert",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa dans l'encadrement d'un portail en bois, la cour lumineuse derrière elle.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-leau-et-les-geraniums",
+"img": "lea-01-bottes-bordeaux-leau-et-les-geraniums",
+"title": "L'eau et les géraniums",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa près d'une fontaine, entourée de géraniums roses et rouges.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-la-main-sur-la-hanche",
+"img": "lea-01-bottes-bordeaux-la-main-sur-la-hanche",
+"title": "La main sur la hanche",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Pose simple et assurée, Léa debout au milieu de la cour.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-le-passage-voute",
+"img": "lea-01-bottes-bordeaux-le-passage-voute",
+"title": "Le passage voûté",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa croise le pas devant un passage voûté fleuri.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-devant-la-vieille-arche",
+"img": "lea-01-bottes-bordeaux-devant-la-vieille-arche",
+"title": "Devant la vieille arche",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie devant une arche ancienne, Léa garde une main dans les cheveux.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-bottes-bordeaux-vers-le-soleil",
+"img": "lea-01-bottes-bordeaux-vers-le-soleil",
+"title": "Vers le soleil",
+"shoot": "Léa 01 — Bottes Bordeaux",
+"shootSlug": "lea-01-bottes-bordeaux",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur l'angle d'un muret, Léa lève la main vers le soleil.",
+"aff": "",
+"date": "2026-12-27T12:51:26.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-vichy-rouge-le-cheval-alezan",
 "img": "lea-01-vichy-rouge-le-cheval-alezan",
 "title": "Le cheval alezan",
@@ -32795,6 +33627,70 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-bottes-bordeaux",
+"name": "Léa 01 — Bottes Bordeaux",
+"photos": [
+"lea-01-bottes-bordeaux-sous-larche-fleurie",
+"lea-01-bottes-bordeaux-une-main-dans-les-boucles",
+"lea-01-bottes-bordeaux-le-velo-au-panier-fleuri",
+"lea-01-bottes-bordeaux-eclat-de-rire-dans-lescalier",
+"lea-01-bottes-bordeaux-le-banc-de-pierre",
+"lea-01-bottes-bordeaux-rire-au-bord-du-puits",
+"lea-01-bottes-bordeaux-un-cafe-a-lombre",
+"lea-01-bottes-bordeaux-pas-de-danse-dans-la-cour",
+"lea-01-bottes-bordeaux-traversee-de-la-cour",
+"lea-01-bottes-bordeaux-accroupie-sous-les-bougainvilliers",
+"lea-01-bottes-bordeaux-sur-les-marches-chaudes",
+"lea-01-bottes-bordeaux-a-lombre-de-lolivier",
+"lea-01-bottes-bordeaux-sourire-sur-la-rampe",
+"lea-01-bottes-bordeaux-un-genou-a-terre",
+"lea-01-bottes-bordeaux-regard-par-dessus-lepaule",
+"lea-01-bottes-bordeaux-assise-sur-les-dalles",
+"lea-01-bottes-bordeaux-pensive-sur-les-marches",
+"lea-01-bottes-bordeaux-le-vieux-banc-en-bois",
+"lea-01-bottes-bordeaux-pres-de-la-fontaine",
+"lea-01-bottes-bordeaux-la-porte-entrouverte",
+"lea-01-bottes-bordeaux-sous-la-treille",
+"lea-01-bottes-bordeaux-les-arcades",
+"lea-01-bottes-bordeaux-contre-le-mur-en-fleurs",
+"lea-01-bottes-bordeaux-descente-de-lescalier",
+"lea-01-bottes-bordeaux-face-a-la-cour",
+"lea-01-bottes-bordeaux-entre-les-oliviers-en-pot",
+"lea-01-bottes-bordeaux-accoudee-a-la-balustrade",
+"lea-01-bottes-bordeaux-le-citronnier",
+"lea-01-bottes-bordeaux-lallee-des-pots-en-terre-cuite",
+"lea-01-bottes-bordeaux-accoudee-au-puits",
+"lea-01-bottes-bordeaux-le-balcon-sur-les-arcades",
+"lea-01-bottes-bordeaux-la-ruelle-au-jasmin",
+"lea-01-bottes-bordeaux-dans-larche-de-verdure",
+"lea-01-bottes-bordeaux-sous-le-vieil-olivier",
+"lea-01-bottes-bordeaux-le-passage-du-jardin",
+"lea-01-bottes-bordeaux-le-murmure-de-la-fontaine",
+"lea-01-bottes-bordeaux-sourire-a-la-balustrade",
+"lea-01-bottes-bordeaux-lescalier-de-la-vigne",
+"lea-01-bottes-bordeaux-au-ras-des-paves",
+"lea-01-bottes-bordeaux-a-genoux-au-soleil",
+"lea-01-bottes-bordeaux-le-bras-leve",
+"lea-01-bottes-bordeaux-pres-de-la-porte-ancienne",
+"lea-01-bottes-bordeaux-promenade-dans-la-cour",
+"lea-01-bottes-bordeaux-le-muret-aux-geraniums",
+"lea-01-bottes-bordeaux-la-demarche",
+"lea-01-bottes-bordeaux-autour-de-lolivier",
+"lea-01-bottes-bordeaux-le-portail-ouvert",
+"lea-01-bottes-bordeaux-leau-et-les-geraniums",
+"lea-01-bottes-bordeaux-la-main-sur-la-hanche",
+"lea-01-bottes-bordeaux-le-passage-voute",
+"lea-01-bottes-bordeaux-devant-la-vieille-arche",
+"lea-01-bottes-bordeaux-vers-le-soleil"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-27T12:51:26.000Z",
+"count": 52,
+"cover": "lea-01-bottes-bordeaux-sous-larche-fleurie"
+},
+{
 "slug": "lea-01-vichy-rouge",
 "name": "Léa 01 — Vichy Rouge",
 "photos": [
@@ -36402,7 +37298,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1568
+"count": 1620
 },
 {
 "name": "Vénus",
