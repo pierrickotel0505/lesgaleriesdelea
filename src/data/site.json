@@ -1,6 +1,678 @@
 {
 "photos": [
 {
+"slug": "lea-01-emerald-palazzo-face-a-la-mer",
+"img": "lea-01-emerald-palazzo-face-a-la-mer",
+"title": "Face à la mer",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose près d'une balustrade fleurie de bougainvilliers, la mer et les pins derrière elle.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-pause-sur-le-banc",
+"img": "lea-01-emerald-palazzo-pause-sur-le-banc",
+"title": "Pause sur le banc",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées sur un banc de pierre, le menton sur la main, Léa sourit doucement.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-portrait-en-satin-emeraude",
+"img": "lea-01-emerald-palazzo-portrait-en-satin-emeraude",
+"title": "Portrait en satin émeraude",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa contre un mur de pierre blonde, boucles rousses et top en satin vert émeraude.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-le-grand-escalier",
+"img": "lea-01-emerald-palazzo-le-grand-escalier",
+"title": "Le grand escalier",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend l'escalier monumental d'un palais, une main sur la rampe, sous un ciel de fin de journée.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-la-fontaine-du-jardin",
+"img": "lea-01-emerald-palazzo-la-fontaine-du-jardin",
+"title": "La fontaine du jardin",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Sous la glycine, Léa s'appuie à la balustrade devant une fontaine à vasques.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-a-meme-les-paves",
+"img": "lea-01-emerald-palazzo-a-meme-les-paves",
+"title": "À même les pavés",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les pavés de la cour, une main dans ses boucles, Léa fixe l'objectif.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-le-bras-sur-la-balustrade",
+"img": "lea-01-emerald-palazzo-le-bras-sur-la-balustrade",
+"title": "Le bras sur la balustrade",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un banc de pierre, Léa s'accoude à la balustrade, sac de velours vert à ses côtés.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-sous-larc-de-triomphe",
+"img": "lea-01-emerald-palazzo-sous-larc-de-triomphe",
+"title": "Sous l'arc de triomphe",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s'avance sous un arc sculpté, la jupe en satin fleurie ouverte sur le pas.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-vue-sur-le-dome",
+"img": "lea-01-emerald-palazzo-vue-sur-le-dome",
+"title": "Vue sur le dôme",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord d'une balustrade, Léa pose devant un dôme et de hauts cyprès.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-la-jupe-au-vent",
+"img": "lea-01-emerald-palazzo-la-jupe-au-vent",
+"title": "La jupe au vent",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse la cour d'un pas décidé, la jupe en satin soulevée par le mouvement.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-bras-croises-sur-les-genoux",
+"img": "lea-01-emerald-palazzo-bras-croises-sur-les-genoux",
+"title": "Bras croisés sur les genoux",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un banc de pierre, Léa pose la tête penchée, les bras croisés sur les genoux.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-descente-vers-la-cour",
+"img": "lea-01-emerald-palazzo-descente-vers-la-cour",
+"title": "Descente vers la cour",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Vue plongeante sur Léa qui descend les marches d'un palais entre les oliviers en pot.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-au-bord-de-la-vasque",
+"img": "lea-01-emerald-palazzo-au-bord-de-la-vasque",
+"title": "Au bord de la vasque",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la margelle d'une vasque ancienne, Léa croise les jambes dans la cour à arcades.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-le-n-ud-dans-le-dos",
+"img": "lea-01-emerald-palazzo-le-n-ud-dans-le-dos",
+"title": "Le nœud dans le dos",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa se retourne par-dessus l'épaule et dévoile le nœud de son top en satin.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-sur-les-remparts",
+"img": "lea-01-emerald-palazzo-sur-les-remparts",
+"title": "Sur les remparts",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa longe un rempart de pierre, la vieille ville dans la brume dorée derrière elle.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-assise-sur-les-marches",
+"img": "lea-01-emerald-palazzo-assise-sur-les-marches",
+"title": "Assise sur les marches",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Sur les marches de la cour, le menton sur la main, Léa prend la pose avec son sac de velours.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-rayons-sous-les-voutes",
+"img": "lea-01-emerald-palazzo-rayons-sous-les-voutes",
+"title": "Rayons sous les voûtes",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche sous des voûtes anciennes traversées de rayons de soleil.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-le-portail-en-fer-forge",
+"img": "lea-01-emerald-palazzo-le-portail-en-fer-forge",
+"title": "Le portail en fer forgé",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la grille ouverte, Léa se tient à l'entrée d'un jardin fleuri.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-la-porte-ancienne",
+"img": "lea-01-emerald-palazzo-la-porte-ancienne",
+"title": "La porte ancienne",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose devant une lourde porte en bois clouté, la main sur la pierre.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-le-bras-vers-le-soleil",
+"img": "lea-01-emerald-palazzo-le-bras-vers-le-soleil",
+"title": "Le bras vers le soleil",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur un muret, Léa lève un bras vers la lumière sous les arcades.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-le-long-de-la-galerie",
+"img": "lea-01-emerald-palazzo-le-long-de-la-galerie",
+"title": "Le long de la galerie",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts, Léa s'arrête près d'une balustrade face à une galerie d'arcades.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-au-pied-des-colonnes",
+"img": "lea-01-emerald-palazzo-au-pied-des-colonnes",
+"title": "Au pied des colonnes",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance devant une haute colonnade, la jupe flottant derrière elle.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-alanguie-sur-le-banc",
+"img": "lea-01-emerald-palazzo-alanguie-sur-le-banc",
+"title": "Alanguie sur le banc",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée au dossier d'un banc sculpté, Léa étend une jambe dans la fente de sa jupe.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-les-toits-de-la-vieille-ville",
+"img": "lea-01-emerald-palazzo-les-toits-de-la-vieille-ville",
+"title": "Les toits de la vieille ville",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée à la balustrade, Léa pose devant les clochers et les dômes au couchant.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-pres-de-la-fontaine",
+"img": "lea-01-emerald-palazzo-pres-de-la-fontaine",
+"title": "Près de la fontaine",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches d'une fontaine, Léa s'accoude à la vasque, lunettes à la main.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-une-main-dans-les-cheveux",
+"img": "lea-01-emerald-palazzo-une-main-dans-les-cheveux",
+"title": "Une main dans les cheveux",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Agenouillée sur les pavés, Léa relève ses boucles rousses d'une main.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-lescalier-de-pierre",
+"img": "lea-01-emerald-palazzo-lescalier-de-pierre",
+"title": "L'escalier de pierre",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Au bas d'un escalier de pierre, Léa laisse glisser sa main sur la rampe.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-sous-la-grande-voute",
+"img": "lea-01-emerald-palazzo-sous-la-grande-voute",
+"title": "Sous la grande voûte",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa seule sous une haute galerie voûtée, entre ombres et rais de lumière.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-assise-sur-la-balustrade",
+"img": "lea-01-emerald-palazzo-assise-sur-la-balustrade",
+"title": "Assise sur la balustrade",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la balustrade, une jambe sortie de la fente, Léa pose son sac à côté d'elle.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-le-sourire-de-la-cour",
+"img": "lea-01-emerald-palazzo-le-sourire-de-la-cour",
+"title": "Le sourire de la cour",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit franchement au milieu de la cour, sac de velours vert à la main.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-accroupie-au-soleil",
+"img": "lea-01-emerald-palazzo-accroupie-au-soleil",
+"title": "Accroupie au soleil",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie au milieu de la cour, Léa effleure son menton du bout des doigts.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-regard-par-dessus-lepaule",
+"img": "lea-01-emerald-palazzo-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, Léa tourne le visage vers l'objectif et montre le dos nu de son top.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-repos-sur-les-paves",
+"img": "lea-01-emerald-palazzo-repos-sur-les-paves",
+"title": "Repos sur les pavés",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Installée au sol, un bras sur le genou, Léa se laisse aller en arrière au soleil.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-a-lombre-de-la-colonne",
+"img": "lea-01-emerald-palazzo-a-lombre-de-la-colonne",
+"title": "À l'ombre de la colonne",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à un pilier de pierre, Léa joue avec une boucle à l'entrée de la galerie.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-la-main-au-menton",
+"img": "lea-01-emerald-palazzo-la-main-au-menton",
+"title": "La main au menton",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans la cour, un bras replié, Léa pose la main près du visage.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-la-ruelle-voutee",
+"img": "lea-01-emerald-palazzo-la-ruelle-voutee",
+"title": "La ruelle voûtée",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche dans une ruelle pavée, encadrée par une arche de pierre.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-etirement-sur-les-paves",
+"img": "lea-01-emerald-palazzo-etirement-sur-les-paves",
+"title": "Étirement sur les pavés",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Les bras tendus loin devant elle, Léa s'étire au sol, regard vers l'objectif.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-le-n-ud-de-la-jupe",
+"img": "lea-01-emerald-palazzo-le-n-ud-de-la-jupe",
+"title": "Le nœud de la jupe",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Les yeux baissés, Léa ajuste le nœud de sa jupe portefeuille en satin.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-contre-le-muret",
+"img": "lea-01-emerald-palazzo-contre-le-muret",
+"title": "Contre le muret",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Les mains posées en arrière sur un muret, Léa se tient face à l'objectif.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-les-bras-ouverts",
+"img": "lea-01-emerald-palazzo-les-bras-ouverts",
+"title": "Les bras ouverts",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa écarte légèrement les bras, son sac posé à ses pieds sur les pavés.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-dans-la-cour-aux-oliviers",
+"img": "lea-01-emerald-palazzo-dans-la-cour-aux-oliviers",
+"title": "Dans la cour aux oliviers",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout entre les oliviers en pot, top en satin vert et longue jupe fleurie.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-emerald-palazzo-silhouette-emeraude",
+"img": "lea-01-emerald-palazzo-silhouette-emeraude",
+"title": "Silhouette émeraude",
+"shoot": "Léa 01 — Emerald Palazzo",
+"shootSlug": "lea-01-emerald-palazzo",
+"models": [
+"Léa 01"
+],
+"desc": "Bien droite au centre de la cour, Léa présente la tenue complète, sac au sol.",
+"aff": "",
+"date": "2026-12-27T22:50:37.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-roman-empress-au-milieu-du-forum",
 "img": "lea-01-roman-empress-au-milieu-du-forum",
 "title": "Au milieu du forum",
@@ -35083,6 +35755,60 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-emerald-palazzo",
+"name": "Léa 01 — Emerald Palazzo",
+"photos": [
+"lea-01-emerald-palazzo-face-a-la-mer",
+"lea-01-emerald-palazzo-pause-sur-le-banc",
+"lea-01-emerald-palazzo-portrait-en-satin-emeraude",
+"lea-01-emerald-palazzo-le-grand-escalier",
+"lea-01-emerald-palazzo-la-fontaine-du-jardin",
+"lea-01-emerald-palazzo-a-meme-les-paves",
+"lea-01-emerald-palazzo-le-bras-sur-la-balustrade",
+"lea-01-emerald-palazzo-sous-larc-de-triomphe",
+"lea-01-emerald-palazzo-vue-sur-le-dome",
+"lea-01-emerald-palazzo-la-jupe-au-vent",
+"lea-01-emerald-palazzo-bras-croises-sur-les-genoux",
+"lea-01-emerald-palazzo-descente-vers-la-cour",
+"lea-01-emerald-palazzo-au-bord-de-la-vasque",
+"lea-01-emerald-palazzo-le-n-ud-dans-le-dos",
+"lea-01-emerald-palazzo-sur-les-remparts",
+"lea-01-emerald-palazzo-assise-sur-les-marches",
+"lea-01-emerald-palazzo-rayons-sous-les-voutes",
+"lea-01-emerald-palazzo-le-portail-en-fer-forge",
+"lea-01-emerald-palazzo-la-porte-ancienne",
+"lea-01-emerald-palazzo-le-bras-vers-le-soleil",
+"lea-01-emerald-palazzo-le-long-de-la-galerie",
+"lea-01-emerald-palazzo-au-pied-des-colonnes",
+"lea-01-emerald-palazzo-alanguie-sur-le-banc",
+"lea-01-emerald-palazzo-les-toits-de-la-vieille-ville",
+"lea-01-emerald-palazzo-pres-de-la-fontaine",
+"lea-01-emerald-palazzo-une-main-dans-les-cheveux",
+"lea-01-emerald-palazzo-lescalier-de-pierre",
+"lea-01-emerald-palazzo-sous-la-grande-voute",
+"lea-01-emerald-palazzo-assise-sur-la-balustrade",
+"lea-01-emerald-palazzo-le-sourire-de-la-cour",
+"lea-01-emerald-palazzo-accroupie-au-soleil",
+"lea-01-emerald-palazzo-regard-par-dessus-lepaule",
+"lea-01-emerald-palazzo-repos-sur-les-paves",
+"lea-01-emerald-palazzo-a-lombre-de-la-colonne",
+"lea-01-emerald-palazzo-la-main-au-menton",
+"lea-01-emerald-palazzo-la-ruelle-voutee",
+"lea-01-emerald-palazzo-etirement-sur-les-paves",
+"lea-01-emerald-palazzo-le-n-ud-de-la-jupe",
+"lea-01-emerald-palazzo-contre-le-muret",
+"lea-01-emerald-palazzo-les-bras-ouverts",
+"lea-01-emerald-palazzo-dans-la-cour-aux-oliviers",
+"lea-01-emerald-palazzo-silhouette-emeraude"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-27T22:50:37.000Z",
+"count": 42,
+"cover": "lea-01-emerald-palazzo-face-a-la-mer"
+},
+{
 "slug": "lea-01-roman-empress",
 "name": "Léa 01 — Roman Empress",
 "photos": [
@@ -38869,7 +39595,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1711
+"count": 1753
 },
 {
 "name": "Vénus",
