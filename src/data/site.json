@@ -1,6 +1,662 @@
 {
 "photos": [
 {
+"slug": "lea-01-roman-empress-au-milieu-du-forum",
+"img": "lea-01-roman-empress-au-milieu-du-forum",
+"title": "Au milieu du forum",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur le forum, en longue robe drapée ivoire et or, devant les bannières et la statue de la louve.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-larrivee-au-temple",
+"img": "lea-01-roman-empress-larrivee-au-temple",
+"title": "L'arrivée au temple",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Marche au pied des escaliers de pierre, drapé ivoire fluide et sandales dorées lacées.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-imperatrice-songeuse",
+"img": "lea-01-roman-empress-imperatrice-songeuse",
+"title": "Impératrice songeuse",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait assis, menton posé sur la main, couronne de laurier dorée et drapé crème.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-loffrande-de-petales",
+"img": "lea-01-roman-empress-loffrande-de-petales",
+"title": "L'offrande de pétales",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Couronne de fleurs blanches, elle laisse tomber des pétales rouges dans une vasque de bronze.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-au-bord-des-thermes",
+"img": "lea-01-roman-empress-au-bord-des-thermes",
+"title": "Au bord des thermes",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord du bassin, elle effleure l'eau du bout des doigts entre les colonnes de marbre.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-vapeurs-des-thermes",
+"img": "lea-01-roman-empress-vapeurs-des-thermes",
+"title": "Vapeurs des thermes",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Main contre une colonne, courte tunique drapée et ceinture dorée devant l'eau turquoise.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-sur-le-banc-de-marbre",
+"img": "lea-01-roman-empress-sur-le-banc-de-marbre",
+"title": "Sur le banc de marbre",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées près d'une statue, tunique crème bordée de lauriers dorés.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-la-voie-des-colonnes",
+"img": "lea-01-roman-empress-la-voie-des-colonnes",
+"title": "La voie des colonnes",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Marche entre les colonnes et les oliviers, collier doré et drapé au vent.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-couronne-de-fleurs-blanches",
+"img": "lea-01-roman-empress-couronne-de-fleurs-blanches",
+"title": "Couronne de fleurs blanches",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait devant le bassin d'une villa, fleurs blanches dans les cheveux et broche dorée.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-regard-dimperatrice",
+"img": "lea-01-roman-empress-regard-dimperatrice",
+"title": "Regard d'impératrice",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise, main près du visage, laurier doré et coussin de velours grenat.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-les-marches-du-palais",
+"img": "lea-01-roman-empress-les-marches-du-palais",
+"title": "Les marches du palais",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée à une colonne sur le grand escalier, main sur la hanche et ceinture dorée.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-portrait-au-laurier",
+"img": "lea-01-roman-empress-portrait-au-laurier",
+"title": "Portrait au laurier",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait en lumière douce, couronne de laurier et broche dorée sur l'épaule.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-repos-dans-la-villa",
+"img": "lea-01-roman-empress-repos-dans-la-villa",
+"title": "Repos dans la villa",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Installée sur un banc garni de coussins grenat, face au bassin de la villa.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-ombre-et-colonnes",
+"img": "lea-01-roman-empress-ombre-et-colonnes",
+"title": "Ombre et colonnes",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Bras tendu contre une colonne, tunique courte drapée et sandales lacées.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-pause-au-jardin",
+"img": "lea-01-roman-empress-pause-au-jardin",
+"title": "Pause au jardin",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à son genou, couronne de fleurs blanches et drapé léger près du bassin.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-lumiere-de-marbre",
+"img": "lea-01-roman-empress-lumiere-de-marbre",
+"title": "Lumière de marbre",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait assis, feuilles de laurier dans les cheveux et buste antique à l'arrière-plan.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-face-au-bassin",
+"img": "lea-01-roman-empress-face-au-bassin",
+"title": "Face au bassin",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées, la main dans les cheveux, coussin brodé et eau calme derrière elle.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-aupres-de-la-statue",
+"img": "lea-01-roman-empress-aupres-de-la-statue",
+"title": "Auprès de la statue",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à une grande statue drapée, au milieu des arches et des colonnes.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-sur-les-marches-du-temple",
+"img": "lea-01-roman-empress-sur-les-marches-du-temple",
+"title": "Sur les marches du temple",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la pierre, joue posée sur la main, couronne de fleurs et drapé clair.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-mosaique-et-marbre",
+"img": "lea-01-roman-empress-mosaique-et-marbre",
+"title": "Mosaïque et marbre",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un banc sculpté, sandales dorées sur un sol de mosaïque.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-parmi-les-ruines",
+"img": "lea-01-roman-empress-parmi-les-ruines",
+"title": "Parmi les ruines",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait devant les colonnes antiques et les cyprès, drapé ivoire brodé d'or.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-velours-grenat",
+"img": "lea-01-roman-empress-velours-grenat",
+"title": "Velours grenat",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus sur la mosaïque, assise sur un banc couvert de velours grenat brodé.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-sous-les-arches",
+"img": "lea-01-roman-empress-sous-les-arches",
+"title": "Sous les arches",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Main sur la hanche contre une colonne, ceinture dorée et longues ombres du soir.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-matin-dans-les-ruines",
+"img": "lea-01-roman-empress-matin-dans-les-ruines",
+"title": "Matin dans les ruines",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un banc de marbre entouré de lierre, léger sourire et laurier doré.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-clarte-doree",
+"img": "lea-01-roman-empress-clarte-doree",
+"title": "Clarté dorée",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait face à l'objectif, drapé crème et boucles rousses à contre-jour.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-bougainvilliers",
+"img": "lea-01-roman-empress-bougainvilliers",
+"title": "Bougainvilliers",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise près du bassin, la main dans les cheveux, bougainvilliers roses en arrière-plan.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-contre-la-colonne",
+"img": "lea-01-roman-empress-contre-la-colonne",
+"title": "Contre la colonne",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près d'une colonne de marbre, tunique courte drapée et bijoux dorés.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-douceur-antique",
+"img": "lea-01-roman-empress-douceur-antique",
+"title": "Douceur antique",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise face à l'objectif, fleurs blanches dans les cheveux et longue robe drapée.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-cour-de-marbre",
+"img": "lea-01-roman-empress-cour-de-marbre",
+"title": "Cour de marbre",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un banc aux coussins grenat, devant les fontaines et les statues de la cour.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-devant-laqueduc",
+"img": "lea-01-roman-empress-devant-laqueduc",
+"title": "Devant l'aqueduc",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait en plein soleil devant les arches de pierre, couronne et brassard dorés.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-sourire-au-soleil",
+"img": "lea-01-roman-empress-sourire-au-soleil",
+"title": "Sourire au soleil",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord du bassin, léger sourire, tunique crème et bracelets dorés.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-tunique-courte",
+"img": "lea-01-roman-empress-tunique-courte",
+"title": "Tunique courte",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans la galerie, tunique courte bordée d'or et ceinture de laurier.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-galerie-des-statues",
+"img": "lea-01-roman-empress-galerie-des-statues",
+"title": "Galerie des statues",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée au banc de marbre, jambes croisées, entre les statues et les palmiers.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-sur-le-marbre-poli",
+"img": "lea-01-roman-empress-sur-le-marbre-poli",
+"title": "Sur le marbre poli",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur les mains au sol, regard direct, drapé ivoire et bracelets larges.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-apres-midi-a-la-villa",
+"img": "lea-01-roman-empress-apres-midi-a-la-villa",
+"title": "Après-midi à la villa",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise pieds nus sur un banc sculpté, coussin grenat et colonnes au soleil.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-lolivier",
+"img": "lea-01-roman-empress-lolivier",
+"title": "L'olivier",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Main sur une colonne, tunique drapée, près d'un olivier en pot et d'une arche.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-banquette-de-velours",
+"img": "lea-01-roman-empress-banquette-de-velours",
+"title": "Banquette de velours",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une banquette de velours, au milieu des bustes et des marbres colorés.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-pierre-chaude",
+"img": "lea-01-roman-empress-pierre-chaude",
+"title": "Pierre chaude",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un bloc de pierre, un bras posé sur le genou, cyprès et ciel bleu.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1080,
+"h": 1446,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-drape-et-brocart",
+"img": "lea-01-roman-empress-drape-et-brocart",
+"title": "Drapé et brocart",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un banc couvert de brocart grenat, la main dans les cheveux.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-fin-du-jour-au-temple",
+"img": "lea-01-roman-empress-fin-du-jour-au-temple",
+"title": "Fin du jour au temple",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées devant une statue, tunique bordée de lauriers dorés.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-roman-empress-le-repos-de-limperatrice",
+"img": "lea-01-roman-empress-le-repos-de-limperatrice",
+"title": "Le repos de l'impératrice",
+"shoot": "Léa 01 — Roman Empress",
+"shootSlug": "lea-01-roman-empress",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur des coussins clairs, joue contre la main et laurier doré.",
+"aff": "",
+"date": "2026-12-27T20:05:12.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
 "slug": "lea-01-robe-olive-demi-tour-dans-lallee",
 "img": "lea-01-robe-olive-demi-tour-dans-lallee",
 "title": "Demi-tour dans l'allée",
@@ -34427,6 +35083,59 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-roman-empress",
+"name": "Léa 01 — Roman Empress",
+"photos": [
+"lea-01-roman-empress-au-milieu-du-forum",
+"lea-01-roman-empress-larrivee-au-temple",
+"lea-01-roman-empress-imperatrice-songeuse",
+"lea-01-roman-empress-loffrande-de-petales",
+"lea-01-roman-empress-au-bord-des-thermes",
+"lea-01-roman-empress-vapeurs-des-thermes",
+"lea-01-roman-empress-sur-le-banc-de-marbre",
+"lea-01-roman-empress-la-voie-des-colonnes",
+"lea-01-roman-empress-couronne-de-fleurs-blanches",
+"lea-01-roman-empress-regard-dimperatrice",
+"lea-01-roman-empress-les-marches-du-palais",
+"lea-01-roman-empress-portrait-au-laurier",
+"lea-01-roman-empress-repos-dans-la-villa",
+"lea-01-roman-empress-ombre-et-colonnes",
+"lea-01-roman-empress-pause-au-jardin",
+"lea-01-roman-empress-lumiere-de-marbre",
+"lea-01-roman-empress-face-au-bassin",
+"lea-01-roman-empress-aupres-de-la-statue",
+"lea-01-roman-empress-sur-les-marches-du-temple",
+"lea-01-roman-empress-mosaique-et-marbre",
+"lea-01-roman-empress-parmi-les-ruines",
+"lea-01-roman-empress-velours-grenat",
+"lea-01-roman-empress-sous-les-arches",
+"lea-01-roman-empress-matin-dans-les-ruines",
+"lea-01-roman-empress-clarte-doree",
+"lea-01-roman-empress-bougainvilliers",
+"lea-01-roman-empress-contre-la-colonne",
+"lea-01-roman-empress-douceur-antique",
+"lea-01-roman-empress-cour-de-marbre",
+"lea-01-roman-empress-devant-laqueduc",
+"lea-01-roman-empress-sourire-au-soleil",
+"lea-01-roman-empress-tunique-courte",
+"lea-01-roman-empress-galerie-des-statues",
+"lea-01-roman-empress-sur-le-marbre-poli",
+"lea-01-roman-empress-apres-midi-a-la-villa",
+"lea-01-roman-empress-lolivier",
+"lea-01-roman-empress-banquette-de-velours",
+"lea-01-roman-empress-pierre-chaude",
+"lea-01-roman-empress-drape-et-brocart",
+"lea-01-roman-empress-fin-du-jour-au-temple",
+"lea-01-roman-empress-le-repos-de-limperatrice"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-27T20:05:12.000Z",
+"count": 41,
+"cover": "lea-01-roman-empress-au-milieu-du-forum"
+},
+{
 "slug": "lea-01-robe-olive",
 "name": "Léa 01 — Robe Olive",
 "photos": [
@@ -38160,7 +38869,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1670
+"count": 1711
 },
 {
 "name": "Vénus",
