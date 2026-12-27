@@ -1,6 +1,246 @@
 {
 "photos": [
 {
+"slug": "lea-01-red-rain-dans-les-phares",
+"img": "lea-01-red-rain-dans-les-phares",
+"title": "Dans les phares",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout au milieu de la rue sous l'averse, éclairée par les phares d'une voiture, brassière rouge vernie et paréo blanc.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-mur-de-briques",
+"img": "lea-01-red-rain-mur-de-briques",
+"title": "Mur de briques",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit contre un mur de briques, les mains dans ses cheveux mouillés, la rue brillante de pluie derrière elle.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-sourire-sous-laverse",
+"img": "lea-01-red-rain-sourire-sous-laverse",
+"title": "Sourire sous l'averse",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de face sur la chaussée luisante, une main sur la hanche, les lumières de la ville floues au loin.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-vent-dorage",
+"img": "lea-01-red-rain-vent-dorage",
+"title": "Vent d'orage",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, le regard intense et les cheveux soulevés par le vent, sous une pluie battante.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-gouttes-dorees",
+"img": "lea-01-red-rain-gouttes-dorees",
+"title": "Gouttes dorées",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise de profil sur l'asphalte, une main dans les cheveux, les réverbères dorés en arrière-plan.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-au-ras-du-bitume",
+"img": "lea-01-red-rain-au-ras-du-bitume",
+"title": "Au ras du bitume",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accroupie, une main au sol et l'autre dans les cheveux, entourée d'éclaboussures.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-a-genoux-sous-la-pluie",
+"img": "lea-01-red-rain-a-genoux-sous-la-pluie",
+"title": "À genoux sous la pluie",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa à genoux près des marches, sourire doux, la rue illuminée derrière elle.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-pensive-sur-le-trottoir",
+"img": "lea-01-red-rain-pensive-sur-le-trottoir",
+"title": "Pensive sur le trottoir",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accroupie au bord du trottoir, le menton posé sur la main, talons rouges sur le sol mouillé.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-pause-sur-le-trottoir",
+"img": "lea-01-red-rain-pause-sur-le-trottoir",
+"title": "Pause sur le trottoir",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord du trottoir, appuyée en arrière, la tête inclinée sous la pluie.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-traversee-de-nuit",
+"img": "lea-01-red-rain-traversee-de-nuit",
+"title": "Traversée de nuit",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose en pied à l'angle de la rue, une main près du cou, les reflets des voitures sur la chaussée.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-eclat-de-rire",
+"img": "lea-01-red-rain-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le trottoir, une jambe tendue, le sourire franc sous l'averse.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-sur-le-capot",
+"img": "lea-01-red-rain-sur-le-capot",
+"title": "Sur le capot",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le capot d'une voiture noire perlée de pluie, une mèche mouillée entre les doigts.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-pres-de-la-voiture",
+"img": "lea-01-red-rain-pres-de-la-voiture",
+"title": "Près de la voiture",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accroupie à côté d'une voiture garée, jouant avec une mèche de cheveux.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-meche-au-vent",
+"img": "lea-01-red-rain-meche-au-vent",
+"title": "Mèche au vent",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accroupie sur le rebord du trottoir, le bras levé, une longue mèche mouillée dans la main.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-red-rain-pluie-dargent",
+"img": "lea-01-red-rain-pluie-dargent",
+"title": "Pluie d'argent",
+"shoot": "Léa 01 — Red Rain",
+"shootSlug": "lea-01-red-rain",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accroupie au bord de la rue, les cheveux ruisselants tirés vers le ciel.",
+"aff": "",
+"date": "2026-12-27T22:59:16.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-emerald-palazzo-face-a-la-mer",
 "img": "lea-01-emerald-palazzo-face-a-la-mer",
 "title": "Face à la mer",
@@ -35755,6 +35995,33 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-red-rain",
+"name": "Léa 01 — Red Rain",
+"photos": [
+"lea-01-red-rain-dans-les-phares",
+"lea-01-red-rain-mur-de-briques",
+"lea-01-red-rain-sourire-sous-laverse",
+"lea-01-red-rain-vent-dorage",
+"lea-01-red-rain-gouttes-dorees",
+"lea-01-red-rain-au-ras-du-bitume",
+"lea-01-red-rain-a-genoux-sous-la-pluie",
+"lea-01-red-rain-pensive-sur-le-trottoir",
+"lea-01-red-rain-pause-sur-le-trottoir",
+"lea-01-red-rain-traversee-de-nuit",
+"lea-01-red-rain-eclat-de-rire",
+"lea-01-red-rain-sur-le-capot",
+"lea-01-red-rain-pres-de-la-voiture",
+"lea-01-red-rain-meche-au-vent",
+"lea-01-red-rain-pluie-dargent"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-27T22:59:16.000Z",
+"count": 15,
+"cover": "lea-01-red-rain-dans-les-phares"
+},
+{
 "slug": "lea-01-emerald-palazzo",
 "name": "Léa 01 — Emerald Palazzo",
 "photos": [
@@ -39595,7 +39862,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1753
+"count": 1768
 },
 {
 "name": "Vénus",
