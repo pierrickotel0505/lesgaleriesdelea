@@ -1,6 +1,614 @@
 {
 "photos": [
 {
+"slug": "lea-01-robe-verte-portrait-aux-taches-de-rousseur",
+"img": "lea-01-robe-verte-portrait-aux-taches-de-rousseur",
+"title": "Portrait aux taches de rousseur",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, une main près de la tempe, taches de rousseur et boucles rousses en pleine lumière.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-les-mains-sur-la-taille",
+"img": "lea-01-robe-verte-les-mains-sur-la-taille",
+"title": "Les mains sur la taille",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Face au lit à baldaquin, Léa pose les deux mains sur la taille dans sa robe verte ajourée.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 1080,
+"h": 1440,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-rayon-de-fin-de-journee",
+"img": "lea-01-robe-verte-rayon-de-fin-de-journee",
+"title": "Rayon de fin de journée",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Penchée en arrière sur la banquette, une main sur l'épaule, Léa prend la lumière chaude de la fin du jour.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-debout-sur-la-banquette",
+"img": "lea-01-robe-verte-debout-sur-la-banquette",
+"title": "Debout sur la banquette",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus sur la banquette, Léa se tient aux voilages du lit et montre la robe longue en entier.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-le-bras-leve-vers-le-voile",
+"img": "lea-01-robe-verte-le-bras-leve-vers-le-voile",
+"title": "Le bras levé vers le voile",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bout du lit, un bras levé vers le voile, Léa fixe l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-ombres-tressees",
+"img": "lea-01-robe-verte-ombres-tressees",
+"title": "Ombres tressées",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur la banquette, Léa est traversée par les ombres d'un store tressé.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-derriere-le-rideau",
+"img": "lea-01-robe-verte-derriere-le-rideau",
+"title": "Derrière le rideau",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Un voilage au premier plan, un bras levé, Léa s'appuie sur la banquette dans une lumière dorée.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-du-bout-des-doigts",
+"img": "lea-01-robe-verte-du-bout-des-doigts",
+"title": "Du bout des doigts",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait buste, les doigts effleurant le cou, sous le drapé clair du baldaquin.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-a-genoux-dans-la-lumiere",
+"img": "lea-01-robe-verte-a-genoux-dans-la-lumiere",
+"title": "À genoux dans la lumière",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux sur la banquette, une main dans les cheveux, Léa se tourne vers le soleil qui traverse le voile.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-au-bord-du-lit",
+"img": "lea-01-robe-verte-au-bord-du-lit",
+"title": "Au bord du lit",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les draps blancs, une main dans son chignon bouclé, Léa se tient de trois quarts.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-soleil-sur-les-draps",
+"img": "lea-01-robe-verte-soleil-sur-les-draps",
+"title": "Soleil sur les draps",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée de côté sur le lit, Léa joue avec une boucle, des taches de soleil sur les draps.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-contre-jour-cuivre",
+"img": "lea-01-robe-verte-contre-jour-cuivre",
+"title": "Contre-jour cuivré",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Le menton sur la main, Léa se penche en avant, ses boucles éclairées en contre-jour.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-en-legere-contre-plongee",
+"img": "lea-01-robe-verte-en-legere-contre-plongee",
+"title": "En légère contre-plongée",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Vue d'un peu plus bas, une main sur la hanche, Léa se dresse sous le toit de chaume.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-le-visage-entre-les-mains",
+"img": "lea-01-robe-verte-le-visage-entre-les-mains",
+"title": "Le visage entre les mains",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée sur ses genoux, le visage entre les mains, Léa regarde droit devant elle.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-agenouillee-sur-la-banquette",
+"img": "lea-01-robe-verte-agenouillee-sur-la-banquette",
+"title": "Agenouillée sur la banquette",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes repliées sur la banquette, une main dans les cheveux, Léa se tient bien droite.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-au-pied-du-baldaquin",
+"img": "lea-01-robe-verte-au-pied-du-baldaquin",
+"title": "Au pied du baldaquin",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Debout au pied du lit, bras le long du corps, Léa avance vers l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-allongee-au-bout-du-lit",
+"img": "lea-01-robe-verte-allongee-au-bout-du-lit",
+"title": "Allongée au bout du lit",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Étendue sur la banquette, la joue posée dans la main, Léa prend son temps.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-pres-du-voilage",
+"img": "lea-01-robe-verte-pres-du-voilage",
+"title": "Près du voilage",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise près du voilage, une main à la tempe, Léa pose dans une lumière douce.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-assise-sur-le-tapis",
+"img": "lea-01-robe-verte-assise-sur-le-tapis",
+"title": "Assise sur le tapis",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Au sol contre la banquette, un genou relevé, Léa s'appuie sur une main.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-contre-le-montant-de-bois",
+"img": "lea-01-robe-verte-contre-le-montant-de-bois",
+"title": "Contre le montant de bois",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Le coude contre le montant du lit, une main près des cheveux, Léa pose debout.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-accrochee-au-montant",
+"img": "lea-01-robe-verte-accrochee-au-montant",
+"title": "Accrochée au montant",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Léa entoure des deux mains le montant de bois du baldaquin, le voilage noué à côté d'elle.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-la-joue-dans-la-main",
+"img": "lea-01-robe-verte-la-joue-dans-la-main",
+"title": "La joue dans la main",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur un bras, la joue dans la main, Léa croise les jambes au bord de la banquette.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-penchee-vers-lobjectif",
+"img": "lea-01-robe-verte-penchee-vers-lobjectif",
+"title": "Penchée vers l'objectif",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord de la banquette, un doigt près des lèvres, Léa se penche vers l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-les-bras-sur-le-dossier",
+"img": "lea-01-robe-verte-les-bras-sur-le-dossier",
+"title": "Les bras sur le dossier",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Les bras croisés sur un dossier gris, Léa se penche et soutient le regard.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-de-profil-au-pied-du-lit",
+"img": "lea-01-robe-verte-de-profil-au-pied-du-lit",
+"title": "De profil au pied du lit",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Le corps de profil et le visage tourné vers nous, Léa laisse voir la découpe de la robe.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-une-main-sur-le-voile",
+"img": "lea-01-robe-verte-une-main-sur-le-voile",
+"title": "Une main sur le voile",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, Léa retient le voilage du bout des doigts.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-une-boucle-derriere-loreille",
+"img": "lea-01-robe-verte-une-boucle-derriere-loreille",
+"title": "Une boucle derrière l'oreille",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées, Léa ramène une boucle derrière son oreille.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-lumiere-rasante",
+"img": "lea-01-robe-verte-lumiere-rasante",
+"title": "Lumière rasante",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la hanche, Léa se tient dans une lumière chaude et rasante.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-une-main-dans-le-chignon",
+"img": "lea-01-robe-verte-une-main-dans-le-chignon",
+"title": "Une main dans le chignon",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de trois quarts, Léa glisse une main dans son chignon bouclé.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-la-fente-de-la-robe",
+"img": "lea-01-robe-verte-la-fente-de-la-robe",
+"title": "La fente de la robe",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise en appui sur une main, Léa laisse la robe s'ouvrir sur le genou.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-pensive-au-bord-du-lit",
+"img": "lea-01-robe-verte-pensive-au-bord-du-lit",
+"title": "Pensive au bord du lit",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Le menton posé sur les doigts, Léa se penche en avant, pensive.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-une-main-sur-la-hanche",
+"img": "lea-01-robe-verte-une-main-sur-la-hanche",
+"title": "Une main sur la hanche",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Debout devant le lit, Léa pose une main sur la hanche, le bracelet doré au poignet.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-une-main-sur-le-c-ur",
+"img": "lea-01-robe-verte-une-main-sur-le-c-ur",
+"title": "Une main sur le cœur",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Léa effleure le tissu de la robe, une main près du cœur.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-en-appui-sur-les-deux-mains",
+"img": "lea-01-robe-verte-en-appui-sur-les-deux-mains",
+"title": "En appui sur les deux mains",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la banquette, bras écartés en appui, Léa tient la pose.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-les-doigts-sur-la-joue",
+"img": "lea-01-robe-verte-les-doigts-sur-la-joue",
+"title": "Les doigts sur la joue",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Penchée en avant, les doigts sur la joue, Léa soutient le regard.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-le-geste-dans-les-boucles",
+"img": "lea-01-robe-verte-le-geste-dans-les-boucles",
+"title": "Le geste dans les boucles",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bout du lit, Léa remet une boucle en place.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-bien-droite",
+"img": "lea-01-robe-verte-bien-droite",
+"title": "Bien droite",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Assise bien droite, les deux mains sur la banquette, Léa regarde l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-verte-toute-simple",
+"img": "lea-01-robe-verte-toute-simple",
+"title": "Toute simple",
+"shoot": "Léa 01 — Robe Verte",
+"shootSlug": "lea-01-robe-verte",
+"models": [
+"Léa 01"
+],
+"desc": "Debout, les bras relâchés, Léa pose sans artifice devant le lit à baldaquin.",
+"aff": "",
+"date": "2026-12-29T20:09:24.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-satin-nuages-le-grand-escalier-celeste",
 "img": "lea-01-satin-nuages-le-grand-escalier-celeste",
 "title": "Le grand escalier céleste",
@@ -38635,6 +39243,56 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-robe-verte",
+"name": "Léa 01 — Robe Verte",
+"photos": [
+"lea-01-robe-verte-portrait-aux-taches-de-rousseur",
+"lea-01-robe-verte-les-mains-sur-la-taille",
+"lea-01-robe-verte-rayon-de-fin-de-journee",
+"lea-01-robe-verte-debout-sur-la-banquette",
+"lea-01-robe-verte-le-bras-leve-vers-le-voile",
+"lea-01-robe-verte-ombres-tressees",
+"lea-01-robe-verte-derriere-le-rideau",
+"lea-01-robe-verte-du-bout-des-doigts",
+"lea-01-robe-verte-a-genoux-dans-la-lumiere",
+"lea-01-robe-verte-au-bord-du-lit",
+"lea-01-robe-verte-soleil-sur-les-draps",
+"lea-01-robe-verte-contre-jour-cuivre",
+"lea-01-robe-verte-en-legere-contre-plongee",
+"lea-01-robe-verte-le-visage-entre-les-mains",
+"lea-01-robe-verte-agenouillee-sur-la-banquette",
+"lea-01-robe-verte-au-pied-du-baldaquin",
+"lea-01-robe-verte-allongee-au-bout-du-lit",
+"lea-01-robe-verte-pres-du-voilage",
+"lea-01-robe-verte-assise-sur-le-tapis",
+"lea-01-robe-verte-contre-le-montant-de-bois",
+"lea-01-robe-verte-accrochee-au-montant",
+"lea-01-robe-verte-la-joue-dans-la-main",
+"lea-01-robe-verte-penchee-vers-lobjectif",
+"lea-01-robe-verte-les-bras-sur-le-dossier",
+"lea-01-robe-verte-de-profil-au-pied-du-lit",
+"lea-01-robe-verte-une-main-sur-le-voile",
+"lea-01-robe-verte-une-boucle-derriere-loreille",
+"lea-01-robe-verte-lumiere-rasante",
+"lea-01-robe-verte-une-main-dans-le-chignon",
+"lea-01-robe-verte-la-fente-de-la-robe",
+"lea-01-robe-verte-pensive-au-bord-du-lit",
+"lea-01-robe-verte-une-main-sur-la-hanche",
+"lea-01-robe-verte-une-main-sur-le-c-ur",
+"lea-01-robe-verte-en-appui-sur-les-deux-mains",
+"lea-01-robe-verte-les-doigts-sur-la-joue",
+"lea-01-robe-verte-le-geste-dans-les-boucles",
+"lea-01-robe-verte-bien-droite",
+"lea-01-robe-verte-toute-simple"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-29T20:09:24.000Z",
+"count": 38,
+"cover": "lea-01-robe-verte-portrait-aux-taches-de-rousseur"
+},
+{
 "slug": "lea-01-satin-nuages",
 "name": "Léa 01 — Satin & Nuages",
 "photos": [
@@ -42751,7 +43409,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1933
+"count": 1971
 },
 {
 "name": "Vénus",
