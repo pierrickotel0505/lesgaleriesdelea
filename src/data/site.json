@@ -1,6 +1,1446 @@
 {
 "photos": [
 {
+"slug": "lea-01-satin-nuages-le-grand-escalier-celeste",
+"img": "lea-01-satin-nuages-le-grand-escalier-celeste",
+"title": "Le grand escalier céleste",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend un escalier de marbre perdu dans les nuages, un voile blanc glissant sur les marches.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-au-bord-du-bassin",
+"img": "lea-01-satin-nuages-au-bord-du-bassin",
+"title": "Au bord du bassin",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord d'un bassin de marbre, Léa effleure l'eau sous les glycines et les roses blanches.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-cercle-dor",
+"img": "lea-01-satin-nuages-le-cercle-dor",
+"title": "Le cercle d'or",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Installée dans un grand anneau doré gravé, Léa joue avec un voile au-dessus des nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-aurore-sur-la-vallee",
+"img": "lea-01-satin-nuages-aurore-sur-la-vallee",
+"title": "Aurore sur la vallée",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée à une balustrade de pierre, Léa pose devant une vallée noyée de brume au soleil levant.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-sous-la-coupole",
+"img": "lea-01-satin-nuages-sous-la-coupole",
+"title": "Sous la coupole",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une table de marbre, Léa rêve sous la verrière d'un palais envahi par les nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-serre-aux-glycines",
+"img": "lea-01-satin-nuages-la-serre-aux-glycines",
+"title": "La serre aux glycines",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Léa patiente sur un banc en fer forgé, à la porte d'une serre blanche couverte de glycines.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-goutte-de-cristal",
+"img": "lea-01-satin-nuages-la-goutte-de-cristal",
+"title": "La goutte de cristal",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Du bout des doigts, Léa touche la pampille d'un lustre dans un salon de nuages à la nuit tombée.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-course-dans-les-nuages",
+"img": "lea-01-satin-nuages-la-course-dans-les-nuages",
+"title": "La course dans les nuages",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Un voile à bout de bras, Léa s'élance en souriant au milieu des nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-pont-au-dessus-du-ciel",
+"img": "lea-01-satin-nuages-le-pont-au-dessus-du-ciel",
+"title": "Le pont au-dessus du ciel",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée au parapet d'un vieux pont, Léa regarde l'objectif au-dessus d'une mer de nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-lit-sur-la-terrasse",
+"img": "lea-01-satin-nuages-le-lit-sur-la-terrasse",
+"title": "Le lit sur la terrasse",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur un lit en fer forgé semé de pétales, Léa se repose sur une terrasse au-dessus du ciel.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-temple-du-ciel",
+"img": "lea-01-satin-nuages-le-temple-du-ciel",
+"title": "Le temple du ciel",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur une colonne de marbre, Léa se tient dans un temple antique baigné de lumière.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-portrait-en-satin-blanc",
+"img": "lea-01-satin-nuages-portrait-en-satin-blanc",
+"title": "Portrait en satin blanc",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Les mains près du visage, Léa fixe l'objectif dans sa robe de satin ivoire à col bénitier.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-songeuse-sur-un-nuage",
+"img": "lea-01-satin-nuages-songeuse-sur-un-nuage",
+"title": "Songeuse sur un nuage",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou relevé et la tempe sur la main, Léa pose assise sur un lit de nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-voile-au-vent",
+"img": "lea-01-satin-nuages-le-voile-au-vent",
+"title": "Le voile au vent",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche les bras ouverts, un long voile blanc flottant derrière elle.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-vue-du-ciel",
+"img": "lea-01-satin-nuages-vue-du-ciel",
+"title": "Vue du ciel",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Vue de haut, Léa est allongée dans un nid de nuages, les bras au-dessus de ses boucles rousses.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-rire-au-balcon",
+"img": "lea-01-satin-nuages-rire-au-balcon",
+"title": "Rire au balcon",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Penchée sur la balustrade, Léa rit sous les lustres de cristal au crépuscule.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-debout-sous-les-lustres",
+"img": "lea-01-satin-nuages-debout-sous-les-lustres",
+"title": "Debout sous les lustres",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Silhouette en pied, Léa lève la main vers les lustres allumés.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-portrait-aux-chandelles",
+"img": "lea-01-satin-nuages-portrait-aux-chandelles",
+"title": "Portrait aux chandelles",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Une main contre la joue, Léa pose en portrait dans la lumière dorée des lustres.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-crepuscule-dore",
+"img": "lea-01-satin-nuages-crepuscule-dore",
+"title": "Crépuscule doré",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes repliées dans les nuages, Léa profite de la lumière chaude des bougies.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-les-marches-du-salon",
+"img": "lea-01-satin-nuages-les-marches-du-salon",
+"title": "Les marches du salon",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise devant quelques marches de pierre, Léa pose sous un grand lustre de cristal.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-endormie-sous-les-lustres",
+"img": "lea-01-satin-nuages-endormie-sous-les-lustres",
+"title": "Endormie sous les lustres",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le côté dans la brume, Léa s'abandonne sous les lustres.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-premiers-pas-dans-le-ciel",
+"img": "lea-01-satin-nuages-premiers-pas-dans-le-ciel",
+"title": "Premiers pas dans le ciel",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Tout sourire, Léa avance d'un pas léger entre les voilages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-main-au-rideau",
+"img": "lea-01-satin-nuages-la-main-au-rideau",
+"title": "La main au rideau",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la hanche, l'autre retenant un voilage, Léa regarde au loin.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-menton-dans-les-mains",
+"img": "lea-01-satin-nuages-le-menton-dans-les-mains",
+"title": "Le menton dans les mains",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le ventre, Léa sourit, le visage entre les mains et les talons en l'air.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-eclat-de-rire",
+"img": "lea-01-satin-nuages-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise un genou relevé, Léa éclate de rire en tournant la tête.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-regard-par-dessus-lepaule",
+"img": "lea-01-satin-nuages-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l'épaule",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "De dos et à genoux, Léa se retourne, une main sur le voilage.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-les-bras-autour-des-genoux",
+"img": "lea-01-satin-nuages-les-bras-autour-des-genoux",
+"title": "Les bras autour des genoux",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "La tête posée sur les bras, Léa se recroqueville doucement sur son nuage.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-sous-le-drape",
+"img": "lea-01-satin-nuages-sous-le-drape",
+"title": "Sous le drapé",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Debout, un bras levé, Léa touche le grand drapé blanc tendu au-dessus d'elle.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-sieste-joyeuse",
+"img": "lea-01-satin-nuages-sieste-joyeuse",
+"title": "Sieste joyeuse",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée contre les nuages, Léa rit en attrapant un voile.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-les-yeux-fermes",
+"img": "lea-01-satin-nuages-les-yeux-fermes",
+"title": "Les yeux fermés",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Le visage tourné vers la lumière, Léa ferme les yeux, assise dans les nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-drapee-de-voile",
+"img": "lea-01-satin-nuages-drapee-de-voile",
+"title": "Drapée de voile",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche en laissant traîner un voile transparent autour d'elle.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-contre-le-voilage",
+"img": "lea-01-satin-nuages-contre-le-voilage",
+"title": "Contre le voilage",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Debout, une main haute sur le rideau, Léa pose en pied devant un ciel de nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-une-meche-entre-les-doigts",
+"img": "lea-01-satin-nuages-une-meche-entre-les-doigts",
+"title": "Une mèche entre les doigts",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux dans les nuages, Léa joue avec une boucle rousse.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-main-dans-les-boucles",
+"img": "lea-01-satin-nuages-la-main-dans-les-boucles",
+"title": "La main dans les boucles",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise, Léa passe une main dans ses cheveux et soutient le regard.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-alanguie-dans-le-coton",
+"img": "lea-01-satin-nuages-alanguie-dans-le-coton",
+"title": "Alanguie dans le coton",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée dans un nuage épais, Léa se détend dans la lumière d'une fenêtre.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-un-genou-a-terre",
+"img": "lea-01-satin-nuages-un-genou-a-terre",
+"title": "Un genou à terre",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou au sol, Léa se penche vers l'objectif, le regard franc.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-sourire-sur-le-nuage",
+"img": "lea-01-satin-nuages-sourire-sur-le-nuage",
+"title": "Sourire sur le nuage",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur ses mains, Léa sourit franchement au milieu des nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-profil-en-satin",
+"img": "lea-01-satin-nuages-profil-en-satin",
+"title": "Profil en satin",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, Léa tient le bord du voilage et se tourne vers l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-jambes-allongees",
+"img": "lea-01-satin-nuages-jambes-allongees",
+"title": "Jambes allongées",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de côté, Léa étend les jambes sur un tapis de nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-talons-en-lair",
+"img": "lea-01-satin-nuages-talons-en-lair",
+"title": "Talons en l'air",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le ventre, Léa sourit, les escarpins croisés derrière elle.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-les-mains-dans-les-cheveux",
+"img": "lea-01-satin-nuages-les-mains-dans-les-cheveux",
+"title": "Les mains dans les cheveux",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Les deux mains dans ses boucles, Léa pose assise, un genou relevé.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-accoudee-a-la-brume",
+"img": "lea-01-satin-nuages-accoudee-a-la-brume",
+"title": "Accoudée à la brume",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "La joue sur la main, Léa s'accoude dans un nuage, le regard doux.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-sourire-a-genoux",
+"img": "lea-01-satin-nuages-sourire-a-genoux",
+"title": "Sourire à genoux",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux, une main au sol, Léa sourit en penchant la tête.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-etirement-gracieux",
+"img": "lea-01-satin-nuages-etirement-gracieux",
+"title": "Étirement gracieux",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux, un bras au-dessus de la tête, Léa s'étire comme une danseuse.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-pose-de-danseuse",
+"img": "lea-01-satin-nuages-pose-de-danseuse",
+"title": "Pose de danseuse",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Une jambe tendue et un bras vers le ciel, Léa dessine une longue diagonale.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-allongee-sur-le-cote",
+"img": "lea-01-satin-nuages-allongee-sur-le-cote",
+"title": "Allongée sur le côté",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur un coude, Léa s'étend de tout son long dans les nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-droit-dans-les-yeux",
+"img": "lea-01-satin-nuages-droit-dans-les-yeux",
+"title": "Droit dans les yeux",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Une main au sol, Léa s'avance vers l'objectif, un genou relevé.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-les-bras-releves",
+"img": "lea-01-satin-nuages-les-bras-releves",
+"title": "Les bras relevés",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Debout de trois quarts, Léa relève ses cheveux à deux mains.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-tout-pres",
+"img": "lea-01-satin-nuages-tout-pres",
+"title": "Tout près",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Le menton sur les mains jointes, Léa pose en gros plan, allongée dans la brume.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-assise-de-trois-quarts",
+"img": "lea-01-satin-nuages-assise-de-trois-quarts",
+"title": "Assise de trois quarts",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Les mains croisées sur le genou, Léa pose assise dans un drapé de nuages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-sourire-retenu",
+"img": "lea-01-satin-nuages-le-sourire-retenu",
+"title": "Le sourire retenu",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Les doigts près des lèvres, Léa retient un sourire.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-tete-penchee",
+"img": "lea-01-satin-nuages-la-tete-penchee",
+"title": "La tête penchée",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise un genou relevé, Léa penche la tête et sourit doucement.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-boucle-au-bout-des-doigts",
+"img": "lea-01-satin-nuages-boucle-au-bout-des-doigts",
+"title": "Boucle au bout des doigts",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Léa enroule une mèche rousse autour de ses doigts en souriant.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-mains-croisees",
+"img": "lea-01-satin-nuages-mains-croisees",
+"title": "Mains croisées",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Les mains jointes sur les genoux, Léa pose avec un sourire tranquille.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-rire-leger",
+"img": "lea-01-satin-nuages-rire-leger",
+"title": "Rire léger",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de profil, Léa rit, les cheveux dans le dos.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-une-main-sur-la-hanche",
+"img": "lea-01-satin-nuages-une-main-sur-la-hanche",
+"title": "Une main sur la hanche",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux, une main sur la hanche, Léa joue avec ses cheveux.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-clin-d-il",
+"img": "lea-01-satin-nuages-clin-d-il",
+"title": "Clin d'œil",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le ventre, la joue sur la main, Léa fait un clin d'œil.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-visage-entre-les-mains",
+"img": "lea-01-satin-nuages-le-visage-entre-les-mains",
+"title": "Le visage entre les mains",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de face, les coudes sur les genoux, Léa tient son visage entre ses mains.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-accroupie-dans-la-brume",
+"img": "lea-01-satin-nuages-accroupie-dans-la-brume",
+"title": "Accroupie dans la brume",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie, une main effleurant les nuages, Léa sourit à l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-meche-relevee",
+"img": "lea-01-satin-nuages-la-meche-relevee",
+"title": "La mèche relevée",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise un genou relevé, Léa soulève une mèche du bout des doigts.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-clin-d-il-complice",
+"img": "lea-01-satin-nuages-clin-d-il-complice",
+"title": "Clin d'œil complice",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Penchée vers l'avant, Léa adresse un clin d'œil à l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-pose-tranquille",
+"img": "lea-01-satin-nuages-pose-tranquille",
+"title": "Pose tranquille",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur ses bras, les jambes repliées, Léa pose sereinement.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-genoux-contre-soi",
+"img": "lea-01-satin-nuages-genoux-contre-soi",
+"title": "Genoux contre soi",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Les bras noués autour des jambes, Léa sourit, la tête inclinée.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-grande-fente",
+"img": "lea-01-satin-nuages-la-grande-fente",
+"title": "La grande fente",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou au sol et une jambe tendue, Léa prend la pose devant les voilages.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-en-tailleur",
+"img": "lea-01-satin-nuages-en-tailleur",
+"title": "En tailleur",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise en tailleur au centre des nuages, Léa sourit simplement.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-clin-d-il-sur-le-nuage",
+"img": "lea-01-satin-nuages-clin-d-il-sur-le-nuage",
+"title": "Clin d'œil sur le nuage",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée, le menton dans la main, Léa fait un clin d'œil, les talons levés.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-regard-de-cote",
+"img": "lea-01-satin-nuages-le-regard-de-cote",
+"title": "Le regard de côté",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de trois quarts, Léa s'appuie en arrière, un sourire au coin des lèvres.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-sur-un-pied",
+"img": "lea-01-satin-nuages-sur-un-pied",
+"title": "Sur un pied",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur une jambe, Léa pose en riant, une mèche entre les doigts.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-poignet-sous-le-menton",
+"img": "lea-01-satin-nuages-le-poignet-sous-le-menton",
+"title": "Le poignet sous le menton",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Le menton posé sur le poignet, Léa s'accoude à son genou.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-les-mains-au-sol",
+"img": "lea-01-satin-nuages-les-mains-au-sol",
+"title": "Les mains au sol",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie de face, les mains devant elle, Léa sourit à l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-allongee-dans-la-lumiere",
+"img": "lea-01-satin-nuages-allongee-dans-la-lumiere",
+"title": "Allongée dans la lumière",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée contre un nuage, Léa s'étend de tout son long, sereine.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-main-sur-le-volant",
+"img": "lea-01-satin-nuages-la-main-sur-le-volant",
+"title": "La main sur le volant",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Debout, plan américain, Léa pose la main sur le volant de sa robe satin.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1177,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-bras-ouverts",
+"img": "lea-01-satin-nuages-bras-ouverts",
+"title": "Bras ouverts",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Debout de face, Léa écarte les bras, un voile léger entre les doigts.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1180,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-la-main-sur-les-boucles",
+"img": "lea-01-satin-nuages-la-main-sur-les-boucles",
+"title": "La main sur les boucles",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux, une main dans les cheveux, Léa s'appuie sur le nuage.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1143,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-etiree-sur-les-nuages",
+"img": "lea-01-satin-nuages-etiree-sur-les-nuages",
+"title": "Étirée sur les nuages",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Les bras étendus devant elle, Léa s'étire de profil dans la brume.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-pensive-et-souriante",
+"img": "lea-01-satin-nuages-pensive-et-souriante",
+"title": "Pensive et souriante",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie, la main près du menton, Léa penche la tête en souriant.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1151,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-geste-vers-le-ciel",
+"img": "lea-01-satin-nuages-le-geste-vers-le-ciel",
+"title": "Le geste vers le ciel",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie, un bras levé, Léa prend une pose de danse.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1146,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-robe-satin-ivoire",
+"img": "lea-01-satin-nuages-robe-satin-ivoire",
+"title": "Robe satin ivoire",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Debout de face, Léa présente sa robe dos nu en satin ivoire à volant.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-jambes-croisees",
+"img": "lea-01-satin-nuages-jambes-croisees",
+"title": "Jambes croisées",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées, une main dans les cheveux, Léa fixe l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-fauteuil-de-nuages",
+"img": "lea-01-satin-nuages-le-fauteuil-de-nuages",
+"title": "Le fauteuil de nuages",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Installée sur un nuage comme dans un fauteuil, Léa étend une jambe.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-bras-sur-le-genou",
+"img": "lea-01-satin-nuages-le-bras-sur-le-genou",
+"title": "Le bras sur le genou",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de profil, le bras posé sur les genoux, Léa tourne le visage vers nous.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-au-bord-du-nuage",
+"img": "lea-01-satin-nuages-au-bord-du-nuage",
+"title": "Au bord du nuage",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord d'un nuage, Léa s'appuie en arrière et sourit.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-dos-nu",
+"img": "lea-01-satin-nuages-dos-nu",
+"title": "Dos nu",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, un genou sur le nuage, Léa se retourne avec un sourire.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-a-genoux-face-a-lobjectif",
+"img": "lea-01-satin-nuages-a-genoux-face-a-lobjectif",
+"title": "À genoux face à l'objectif",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux de face, les mains sur les cuisses, Léa pose bien droite.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-symetrie-blanche",
+"img": "lea-01-satin-nuages-symetrie-blanche",
+"title": "Symétrie blanche",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "De face entre deux voilages, Léa pose à genoux avec un léger sourire.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-lumiere-douce",
+"img": "lea-01-satin-nuages-lumiere-douce",
+"title": "Lumière douce",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux dans une lumière tamisée, Léa regarde droit devant elle.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-rire-dans-la-brume",
+"img": "lea-01-satin-nuages-rire-dans-la-brume",
+"title": "Rire dans la brume",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux de profil, Léa rit, le visage tourné vers l'objectif.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-assise-sur-les-hauteurs",
+"img": "lea-01-satin-nuages-assise-sur-les-hauteurs",
+"title": "Assise sur les hauteurs",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un haut nuage, Léa effleure son menton du bout des doigts.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-le-bras-sur-le-genou-releve",
+"img": "lea-01-satin-nuages-le-bras-sur-le-genou-releve",
+"title": "Le bras sur le genou relevé",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "Le bras posé sur le genou, Léa penche la tête, l'air songeur.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-satin-nuages-les-doigts-sur-les-levres",
+"img": "lea-01-satin-nuages-les-doigts-sur-les-levres",
+"title": "Les doigts sur les lèvres",
+"shoot": "Léa 01 — Satin & Nuages",
+"shootSlug": "lea-01-satin-nuages",
+"models": [
+"Léa 01"
+],
+"desc": "La main près des lèvres, Léa pose assise, un genou relevé.",
+"aff": "",
+"date": "2026-12-29T20:06:27.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
 "slug": "lea-01-mur-vegetal-portrait-contre-la-mousse",
 "img": "lea-01-mur-vegetal-portrait-contre-la-mousse",
 "title": "Portrait contre la mousse",
@@ -37195,6 +38635,108 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-satin-nuages",
+"name": "Léa 01 — Satin & Nuages",
+"photos": [
+"lea-01-satin-nuages-le-grand-escalier-celeste",
+"lea-01-satin-nuages-au-bord-du-bassin",
+"lea-01-satin-nuages-le-cercle-dor",
+"lea-01-satin-nuages-aurore-sur-la-vallee",
+"lea-01-satin-nuages-sous-la-coupole",
+"lea-01-satin-nuages-la-serre-aux-glycines",
+"lea-01-satin-nuages-la-goutte-de-cristal",
+"lea-01-satin-nuages-la-course-dans-les-nuages",
+"lea-01-satin-nuages-le-pont-au-dessus-du-ciel",
+"lea-01-satin-nuages-le-lit-sur-la-terrasse",
+"lea-01-satin-nuages-le-temple-du-ciel",
+"lea-01-satin-nuages-portrait-en-satin-blanc",
+"lea-01-satin-nuages-songeuse-sur-un-nuage",
+"lea-01-satin-nuages-le-voile-au-vent",
+"lea-01-satin-nuages-vue-du-ciel",
+"lea-01-satin-nuages-rire-au-balcon",
+"lea-01-satin-nuages-debout-sous-les-lustres",
+"lea-01-satin-nuages-portrait-aux-chandelles",
+"lea-01-satin-nuages-crepuscule-dore",
+"lea-01-satin-nuages-les-marches-du-salon",
+"lea-01-satin-nuages-endormie-sous-les-lustres",
+"lea-01-satin-nuages-premiers-pas-dans-le-ciel",
+"lea-01-satin-nuages-la-main-au-rideau",
+"lea-01-satin-nuages-le-menton-dans-les-mains",
+"lea-01-satin-nuages-eclat-de-rire",
+"lea-01-satin-nuages-regard-par-dessus-lepaule",
+"lea-01-satin-nuages-les-bras-autour-des-genoux",
+"lea-01-satin-nuages-sous-le-drape",
+"lea-01-satin-nuages-sieste-joyeuse",
+"lea-01-satin-nuages-les-yeux-fermes",
+"lea-01-satin-nuages-drapee-de-voile",
+"lea-01-satin-nuages-contre-le-voilage",
+"lea-01-satin-nuages-une-meche-entre-les-doigts",
+"lea-01-satin-nuages-la-main-dans-les-boucles",
+"lea-01-satin-nuages-alanguie-dans-le-coton",
+"lea-01-satin-nuages-un-genou-a-terre",
+"lea-01-satin-nuages-sourire-sur-le-nuage",
+"lea-01-satin-nuages-profil-en-satin",
+"lea-01-satin-nuages-jambes-allongees",
+"lea-01-satin-nuages-talons-en-lair",
+"lea-01-satin-nuages-les-mains-dans-les-cheveux",
+"lea-01-satin-nuages-accoudee-a-la-brume",
+"lea-01-satin-nuages-sourire-a-genoux",
+"lea-01-satin-nuages-etirement-gracieux",
+"lea-01-satin-nuages-pose-de-danseuse",
+"lea-01-satin-nuages-allongee-sur-le-cote",
+"lea-01-satin-nuages-droit-dans-les-yeux",
+"lea-01-satin-nuages-les-bras-releves",
+"lea-01-satin-nuages-tout-pres",
+"lea-01-satin-nuages-assise-de-trois-quarts",
+"lea-01-satin-nuages-le-sourire-retenu",
+"lea-01-satin-nuages-la-tete-penchee",
+"lea-01-satin-nuages-boucle-au-bout-des-doigts",
+"lea-01-satin-nuages-mains-croisees",
+"lea-01-satin-nuages-rire-leger",
+"lea-01-satin-nuages-une-main-sur-la-hanche",
+"lea-01-satin-nuages-clin-d-il",
+"lea-01-satin-nuages-le-visage-entre-les-mains",
+"lea-01-satin-nuages-accroupie-dans-la-brume",
+"lea-01-satin-nuages-la-meche-relevee",
+"lea-01-satin-nuages-clin-d-il-complice",
+"lea-01-satin-nuages-pose-tranquille",
+"lea-01-satin-nuages-genoux-contre-soi",
+"lea-01-satin-nuages-la-grande-fente",
+"lea-01-satin-nuages-en-tailleur",
+"lea-01-satin-nuages-clin-d-il-sur-le-nuage",
+"lea-01-satin-nuages-le-regard-de-cote",
+"lea-01-satin-nuages-sur-un-pied",
+"lea-01-satin-nuages-le-poignet-sous-le-menton",
+"lea-01-satin-nuages-les-mains-au-sol",
+"lea-01-satin-nuages-allongee-dans-la-lumiere",
+"lea-01-satin-nuages-la-main-sur-le-volant",
+"lea-01-satin-nuages-bras-ouverts",
+"lea-01-satin-nuages-la-main-sur-les-boucles",
+"lea-01-satin-nuages-etiree-sur-les-nuages",
+"lea-01-satin-nuages-pensive-et-souriante",
+"lea-01-satin-nuages-le-geste-vers-le-ciel",
+"lea-01-satin-nuages-robe-satin-ivoire",
+"lea-01-satin-nuages-jambes-croisees",
+"lea-01-satin-nuages-le-fauteuil-de-nuages",
+"lea-01-satin-nuages-le-bras-sur-le-genou",
+"lea-01-satin-nuages-au-bord-du-nuage",
+"lea-01-satin-nuages-dos-nu",
+"lea-01-satin-nuages-a-genoux-face-a-lobjectif",
+"lea-01-satin-nuages-symetrie-blanche",
+"lea-01-satin-nuages-lumiere-douce",
+"lea-01-satin-nuages-rire-dans-la-brume",
+"lea-01-satin-nuages-assise-sur-les-hauteurs",
+"lea-01-satin-nuages-le-bras-sur-le-genou-releve",
+"lea-01-satin-nuages-les-doigts-sur-les-levres"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-29T20:06:27.000Z",
+"count": 90,
+"cover": "lea-01-satin-nuages-le-grand-escalier-celeste"
+},
+{
 "slug": "lea-01-mur-vegetal",
 "name": "Léa 01 — Mur Végétal",
 "photos": [
@@ -41209,7 +42751,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 1843
+"count": 1933
 },
 {
 "name": "Vénus",
