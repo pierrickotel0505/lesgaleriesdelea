@@ -1,6 +1,502 @@
 {
 "photos": [
 {
+"slug": "lea-01-bles-dores-assise-sur-la-barriere",
+"img": "lea-01-bles-dores-assise-sur-la-barriere",
+"title": "Assise sur la barrière",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une barrière en bois, bottes western aux pieds, Léa regarde l’objectif devant un champ doré au soleil couchant.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-sur-le-chemin-de-terre",
+"img": "lea-01-bles-dores-sur-le-chemin-de-terre",
+"title": "Sur le chemin de terre",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance sur un chemin de terre entre les herbes hautes, en salopette courte en jean et bottes western.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-grand-sourire-dans-les-bles",
+"img": "lea-01-bles-dores-grand-sourire-dans-les-bles",
+"title": "Grand sourire dans les blés",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Face à l’objectif, Léa sourit au milieu des herbes dorées, les collines dans la brume du soir derrière elle.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-adossee-a-la-cloture",
+"img": "lea-01-bles-dores-adossee-a-la-cloture",
+"title": "Adossée à la clôture",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Un bras posé sur la clôture en bois, une main dans la poche, Léa prend la pose en salopette en jean délavé.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-debout-sur-la-botte-de-foin",
+"img": "lea-01-bles-dores-debout-sur-la-botte-de-foin",
+"title": "Debout sur la botte de foin",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Perchée sur une botte de foin ronde, une main sur la hanche, Léa rit face aux collines dorées.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-contre-le-vieux-pick-up",
+"img": "lea-01-bles-dores-contre-le-vieux-pick-up",
+"title": "Contre le vieux pick-up",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s’appuie sur le capot d’un vieux pick-up rouillé, au bord du champ, dans la lumière du soir.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-sourire-sur-la-barriere",
+"img": "lea-01-bles-dores-sourire-sur-la-barriere",
+"title": "Sourire sur la barrière",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de biais sur la barrière, une main sur le poteau, Léa sourit en salopette et bottes en cuir.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-les-mains-sur-les-hanches",
+"img": "lea-01-bles-dores-les-mains-sur-les-hanches",
+"title": "Les mains sur les hanches",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Mains sur les hanches et sourire franc, Léa pose devant le soleil qui passe derrière les collines.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-assise-dans-la-paille",
+"img": "lea-01-bles-dores-assise-dans-la-paille",
+"title": "Assise dans la paille",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au pied des blés mûrs, les bras posés sur les genoux, Léa regarde calmement l’objectif.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-tourbillon-dans-le-champ",
+"img": "lea-01-bles-dores-tourbillon-dans-le-champ",
+"title": "Tourbillon dans le champ",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Bras ouverts et boucles au vent, Léa tourne sur elle-même au milieu des herbes hautes.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-salopette-en-jean-au-couchant",
+"img": "lea-01-bles-dores-salopette-en-jean-au-couchant",
+"title": "Salopette en jean au couchant",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts dans le champ doré, Léa porte une salopette courte en jean effiloché, le soleil dans les boucles.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-au-bord-des-epis",
+"img": "lea-01-bles-dores-au-bord-des-epis",
+"title": "Au bord des épis",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Assise près des épis, une main dans les cheveux, Léa esquisse un sourire dans la lumière douce.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-la-main-dans-les-herbes",
+"img": "lea-01-bles-dores-la-main-dans-les-herbes",
+"title": "La main dans les herbes",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se retourne en souriant et effleure les herbes hautes du bout des doigts.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-portrait-aux-taches-de-rousseur",
+"img": "lea-01-bles-dores-portrait-aux-taches-de-rousseur",
+"title": "Portrait aux taches de rousseur",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, regard clair et taches de rousseur, bretelles en jean et champ flou derrière elle.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-le-regard-au-loin",
+"img": "lea-01-bles-dores-le-regard-au-loin",
+"title": "Le regard au loin",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tourne la tête vers le fond du champ, le profil éclairé par le soleil rasant.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-une-meche-entre-les-doigts",
+"img": "lea-01-bles-dores-une-meche-entre-les-doigts",
+"title": "Une mèche entre les doigts",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Léa joue avec une mèche de ses boucles rousses, en salopette en jean devant les collines.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-seule-au-milieu-du-champ",
+"img": "lea-01-bles-dores-seule-au-milieu-du-champ",
+"title": "Seule au milieu du champ",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Plan large : Léa debout dans les herbes blondes, bottines aux pieds, sous un ciel de fin de journée.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-les-yeux-mi-clos",
+"img": "lea-01-bles-dores-les-yeux-mi-clos",
+"title": "Les yeux mi-clos",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Visage levé et yeux mi-clos, Léa profite des derniers rayons au milieu du champ.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-par-dessus-lepaule",
+"img": "lea-01-bles-dores-par-dessus-lepaule",
+"title": "Par-dessus l’épaule",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa regarde par-dessus son épaule, boucles rousses et salopette en jean dans la lumière dorée.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-une-main-dans-la-poche",
+"img": "lea-01-bles-dores-une-main-dans-la-poche",
+"title": "Une main dans la poche",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans la poche de sa salopette, Léa fixe l’objectif devant le champ en contre-jour.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-ciel-de-fin-dete",
+"img": "lea-01-bles-dores-ciel-de-fin-dete",
+"title": "Ciel de fin d’été",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Regard droit et boucles éclairées à contre-jour, Léa pose sous un ciel pastel de fin d’été.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-eclat-de-rire-au-soleil",
+"img": "lea-01-bles-dores-eclat-de-rire-au-soleil",
+"title": "Éclat de rire au soleil",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Cheveux au vent, Léa rit en marchant dans les herbes dorées.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-le-soleil-dans-le-dos",
+"img": "lea-01-bles-dores-le-soleil-dans-le-dos",
+"title": "Le soleil dans le dos",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Le soleil bas derrière elle, Léa penche légèrement la tête, boucles rousses et jean effiloché.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-la-main-sur-la-bretelle",
+"img": "lea-01-bles-dores-la-main-sur-la-bretelle",
+"title": "La main sur la bretelle",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché : Léa tient la bretelle de sa salopette, le visage dans une lumière douce.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-portrait-a-lheure-doree",
+"img": "lea-01-bles-dores-portrait-a-lheure-doree",
+"title": "Portrait à l’heure dorée",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa à l’heure dorée, les boucles bordées de lumière et le regard posé.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-un-sourire-discret",
+"img": "lea-01-bles-dores-un-sourire-discret",
+"title": "Un sourire discret",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Léa sourit à peine, face à l’objectif, le champ doré flou derrière elle.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-le-rire-en-gros-plan",
+"img": "lea-01-bles-dores-le-rire-en-gros-plan",
+"title": "Le rire en gros plan",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan sur le rire de Léa, les boucles rousses illuminées par le soleil couchant.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-boucles-en-contre-jour",
+"img": "lea-01-bles-dores-boucles-en-contre-jour",
+"title": "Boucles en contre-jour",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Le soleil couchant dessine le contour des boucles rousses de Léa, regard calme et bretelle en jean.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-au-plus-pres",
+"img": "lea-01-bles-dores-au-plus-pres",
+"title": "Au plus près",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait très rapproché de Léa, taches de rousseur et yeux clairs dans la lumière du soir.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-face-au-soleil-couchant",
+"img": "lea-01-bles-dores-face-au-soleil-couchant",
+"title": "Face au soleil couchant",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "De face, bras le long du corps, Léa pose en salopette en jean devant les collines dorées.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-bles-dores-lumiere-du-dernier-quart-dheure",
+"img": "lea-01-bles-dores-lumiere-du-dernier-quart-dheure",
+"title": "Lumière du dernier quart d’heure",
+"shoot": "Léa 01 — Blés Dorés",
+"shootSlug": "lea-01-bles-dores",
+"models": [
+"Léa 01"
+],
+"desc": "Buste de trois quarts, Léa regarde l’objectif dans les toutes dernières lueurs du jour.",
+"aff": "",
+"date": "2026-12-30T21:40:27.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
 "slug": "lea-01-satin-chocolat-sourire-sur-les-toits",
 "img": "lea-01-satin-chocolat-sourire-sur-les-toits",
 "title": "Sourire sur les toits",
@@ -43899,6 +44395,49 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-bles-dores",
+"name": "Léa 01 — Blés Dorés",
+"photos": [
+"lea-01-bles-dores-assise-sur-la-barriere",
+"lea-01-bles-dores-sur-le-chemin-de-terre",
+"lea-01-bles-dores-grand-sourire-dans-les-bles",
+"lea-01-bles-dores-adossee-a-la-cloture",
+"lea-01-bles-dores-debout-sur-la-botte-de-foin",
+"lea-01-bles-dores-contre-le-vieux-pick-up",
+"lea-01-bles-dores-sourire-sur-la-barriere",
+"lea-01-bles-dores-les-mains-sur-les-hanches",
+"lea-01-bles-dores-assise-dans-la-paille",
+"lea-01-bles-dores-tourbillon-dans-le-champ",
+"lea-01-bles-dores-salopette-en-jean-au-couchant",
+"lea-01-bles-dores-au-bord-des-epis",
+"lea-01-bles-dores-la-main-dans-les-herbes",
+"lea-01-bles-dores-portrait-aux-taches-de-rousseur",
+"lea-01-bles-dores-le-regard-au-loin",
+"lea-01-bles-dores-une-meche-entre-les-doigts",
+"lea-01-bles-dores-seule-au-milieu-du-champ",
+"lea-01-bles-dores-les-yeux-mi-clos",
+"lea-01-bles-dores-par-dessus-lepaule",
+"lea-01-bles-dores-une-main-dans-la-poche",
+"lea-01-bles-dores-ciel-de-fin-dete",
+"lea-01-bles-dores-eclat-de-rire-au-soleil",
+"lea-01-bles-dores-le-soleil-dans-le-dos",
+"lea-01-bles-dores-la-main-sur-la-bretelle",
+"lea-01-bles-dores-portrait-a-lheure-doree",
+"lea-01-bles-dores-un-sourire-discret",
+"lea-01-bles-dores-le-rire-en-gros-plan",
+"lea-01-bles-dores-boucles-en-contre-jour",
+"lea-01-bles-dores-au-plus-pres",
+"lea-01-bles-dores-face-au-soleil-couchant",
+"lea-01-bles-dores-lumiere-du-dernier-quart-dheure"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T21:40:27.000Z",
+"count": 31,
+"cover": "lea-01-bles-dores-assise-sur-la-barriere"
+},
+{
 "slug": "lea-01-satin-chocolat",
 "name": "Léa 01 — Satin Chocolat",
 "photos": [
@@ -48476,7 +49015,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2262
+"count": 2293
 },
 {
 "name": "Vénus",
