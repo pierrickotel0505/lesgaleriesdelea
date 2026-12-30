@@ -1,6 +1,806 @@
 {
 "photos": [
 {
+"slug": "lea-01-barcelone-devant-la-sagrada-familia",
+"img": "lea-01-barcelone-devant-la-sagrada-familia",
+"title": "Devant la Sagrada Família",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied posé sur un muret, la main dans les boucles, Léa prend la pose devant les tours de la Sagrada Família et les bougainvilliers.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-facade-gaudi",
+"img": "lea-01-barcelone-facade-gaudi",
+"title": "Façade Gaudí",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Jupe fleurie déployée d’une main, Léa pose en contre-plongée devant les balcons ondulés et les vitraux de la façade.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-la-salamandre-du-parc-guell",
+"img": "lea-01-barcelone-la-salamandre-du-parc-guell",
+"title": "La salamandre du parc Güell",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches du parc Güell, Léa sourit à côté de la célèbre salamandre en mosaïque.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-cafe-sur-la-place",
+"img": "lea-01-barcelone-cafe-sur-la-place",
+"title": "Café sur la place",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à une table de terrasse, un café devant elle, Léa sourit au soleil sous les palmiers de la place.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-serviette-sur-le-sable",
+"img": "lea-01-barcelone-serviette-sur-le-sable",
+"title": "Serviette sur le sable",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur une serviette colorée, la joue dans la main, Léa profite de la plage, la mer et la ville derrière elle.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-barcelone-a-ses-pieds",
+"img": "lea-01-barcelone-barcelone-a-ses-pieds",
+"title": "Barcelone à ses pieds",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur un belvédère de pierre, Léa domine les toits de Barcelone, la Sagrada Família au loin.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-une-glace-sur-la-rambla",
+"img": "lea-01-barcelone-une-glace-sur-la-rambla",
+"title": "Une glace sur la Rambla",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Cornet de glace à la main, Léa éclate de rire sur la promenade illuminée.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-ruelle-apres-la-pluie",
+"img": "lea-01-barcelone-ruelle-apres-la-pluie",
+"title": "Ruelle après la pluie",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Une main contre le vieux mur, Léa s’arrête dans une ruelle aux pavés mouillés, éclairée par les lanternes.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-entre-les-vieux-murs",
+"img": "lea-01-barcelone-entre-les-vieux-murs",
+"title": "Entre les vieux murs",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à une façade ancienne, un pied sur la pierre, Léa se tient dans une ruelle dorée, les tours de la Sagrada Família au fond.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 1025,
+"h": 1535,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-sous-les-palmiers-de-la-place",
+"img": "lea-01-barcelone-sous-les-palmiers-de-la-place",
+"title": "Sous les palmiers de la place",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Vue en contre-plongée, Léa avance sur la place bordée d’arcades, entre palmiers et réverbères.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-jupe-au-vent",
+"img": "lea-01-barcelone-jupe-au-vent",
+"title": "Jupe au vent",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Le tissu fleuri soulevé par la marche, Léa descend quelques marches devant un immeuble moderniste.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-mosaiques-et-tourelles",
+"img": "lea-01-barcelone-mosaiques-et-tourelles",
+"title": "Mosaïques et tourelles",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "La main dans les cheveux, Léa pose devant les maisons de conte et les mosaïques du parc Güell.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-le-pont-gothique",
+"img": "lea-01-barcelone-le-pont-gothique",
+"title": "Le pont gothique",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Au milieu de la ruelle, Léa pose sous la passerelle de pierre ciselée du quartier gothique.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-larc-de-brique-rouge",
+"img": "lea-01-barcelone-larc-de-brique-rouge",
+"title": "L’arc de brique rouge",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche vers l’objectif sur l’esplanade, le grand arc de brique rouge et ses palmiers derrière elle.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-promenade-en-bord-de-mer",
+"img": "lea-01-barcelone-promenade-en-bord-de-mer",
+"title": "Promenade en bord de mer",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur le muret de la promenade, Léa laisse flotter sa jupe entre la plage et les palmiers.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-sur-le-toit-de-gaudi",
+"img": "lea-01-barcelone-sur-le-toit-de-gaudi",
+"title": "Sur le toit de Gaudí",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la hanche, Léa pose parmi les cheminées sculptées et les escaliers du toit.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-les-marches-de-montjuic",
+"img": "lea-01-barcelone-les-marches-de-montjuic",
+"title": "Les marches de Montjuïc",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend le grand escalier de pierre, la coupole du palais dressée dans le ciel bleu.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-belvedere-au-soleil-doux",
+"img": "lea-01-barcelone-belvedere-au-soleil-doux",
+"title": "Belvédère au soleil doux",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur un mur de pierre, Léa surplombe la ville qui s’étend jusqu’à la mer.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-la-grande-cascade",
+"img": "lea-01-barcelone-la-grande-cascade",
+"title": "La grande cascade",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance devant la fontaine monumentale et ses chevaux dorés, au cœur du parc.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-contre-la-pierre-blonde",
+"img": "lea-01-barcelone-contre-la-pierre-blonde",
+"title": "Contre la pierre blonde",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Dos au mur et un pied replié, Léa s’appuie contre la pierre chaude près de l’église gothique.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-a-lentree-du-marche",
+"img": "lea-01-barcelone-a-lentree-du-marche",
+"title": "À l’entrée du marché",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "La main dans les boucles, Léa pose devant l’entrée colorée du marché couvert.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-le-long-du-port",
+"img": "lea-01-barcelone-le-long-du-port",
+"title": "Le long du port",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche au bord du quai, les voiliers d’un côté et les palmiers de l’autre.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-sourire-sur-les-marches",
+"img": "lea-01-barcelone-sourire-sur-les-marches",
+"title": "Sourire sur les marches",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches d’une place médiévale, Léa sourit de bon cœur.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-balcon-de-mosaique",
+"img": "lea-01-barcelone-balcon-de-mosaique",
+"title": "Balcon de mosaïque",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée au banc de mosaïque, Léa se retourne en souriant, la ville et la mer à l’horizon.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-la-fontaine-de-la-petite-place",
+"img": "lea-01-barcelone-la-fontaine-de-la-petite-place",
+"title": "La fontaine de la petite place",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord d’une fontaine, Léa profite de l’ombre légère d’une placette pavée.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-accroupie-dans-la-ruelle",
+"img": "lea-01-barcelone-accroupie-dans-la-ruelle",
+"title": "Accroupie dans la ruelle",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur les pavés, sa jupe étalée autour d’elle, Léa sourit dans une ruelle silencieuse.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-en-tailleur-dans-lherbe",
+"img": "lea-01-barcelone-en-tailleur-dans-lherbe",
+"title": "En tailleur dans l’herbe",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise en tailleur sur la pelouse, Léa sourit franchement sous les palmiers du parc.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-sieste-au-parc",
+"img": "lea-01-barcelone-sieste-au-parc",
+"title": "Sieste au parc",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée dans l’herbe, la joue dans la main et les pieds en l’air, Léa fait une pause au parc.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-assise-face-aux-voiliers",
+"img": "lea-01-barcelone-assise-face-aux-voiliers",
+"title": "Assise face aux voiliers",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le muret du port, Léa sourit devant les mâts et les palmiers.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-pause-au-pied-du-palais",
+"img": "lea-01-barcelone-pause-au-pied-du-palais",
+"title": "Pause au pied du palais",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Installée sur les marches, Léa se repose devant les cascades et le palais de Montjuïc.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-allongee-sur-le-ponton",
+"img": "lea-01-barcelone-allongee-sur-le-ponton",
+"title": "Allongée sur le ponton",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "À plat ventre sur les planches du ponton, Léa regarde l’objectif, le port derrière elle.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-le-patio-aux-azulejos",
+"img": "lea-01-barcelone-le-patio-aux-azulejos",
+"title": "Le patio aux azulejos",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise contre un muret de carreaux peints, Léa sourit dans un patio de pierre et de verdure.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-dernier-cafe-du-soir",
+"img": "lea-01-barcelone-dernier-cafe-du-soir",
+"title": "Dernier café du soir",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à une petite table ronde, un café glacé à la main, Léa pose dans la lumière des guirlandes.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-le-banc-sous-le-reverbere",
+"img": "lea-01-barcelone-le-banc-sous-le-reverbere",
+"title": "Le banc sous le réverbère",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées sur un banc en fer forgé, Léa rit sous la lumière du réverbère.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-bouquet-du-kiosque",
+"img": "lea-01-barcelone-bouquet-du-kiosque",
+"title": "Bouquet du kiosque",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Un bouquet à la main, Léa sourit devant le kiosque à fleurs de la promenade, à la nuit tombée.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-contre-le-reverbere",
+"img": "lea-01-barcelone-contre-le-reverbere",
+"title": "Contre le réverbère",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée contre un réverbère ancien, Léa pose au milieu de la promenade illuminée.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-sangria-en-terrasse",
+"img": "lea-01-barcelone-sangria-en-terrasse",
+"title": "Sangria en terrasse",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "La joue dans la main, Léa s’attarde en terrasse devant un verre et quelques tapas.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-le-plan-de-la-ville",
+"img": "lea-01-barcelone-le-plan-de-la-ville",
+"title": "Le plan de la ville",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Un plan à la main, Léa sourit devant les cartes postales d’un kiosque encore ouvert.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-la-balustrade-de-pierre",
+"img": "lea-01-barcelone-la-balustrade-de-pierre",
+"title": "La balustrade de pierre",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la balustrade de la fontaine, Léa pose dans la lumière chaude des lampadaires.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-fou-rire-au-pied-de-la-fontaine",
+"img": "lea-01-barcelone-fou-rire-au-pied-de-la-fontaine",
+"title": "Fou rire au pied de la fontaine",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une marche de pierre, Léa rit pendant que la promenade s’anime derrière elle.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-reverie-sur-la-promenade",
+"img": "lea-01-barcelone-reverie-sur-la-promenade",
+"title": "Rêverie sur la promenade",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à une rambarde en fer forgé, Léa penche la tête, les guirlandes floues derrière elle.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-sous-les-arcades-gothiques",
+"img": "lea-01-barcelone-sous-les-arcades-gothiques",
+"title": "Sous les arcades gothiques",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à un pilier, Léa attend sous les voûtes éclairées par une seule lanterne.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-le-parvis-a-minuit",
+"img": "lea-01-barcelone-le-parvis-a-minuit",
+"title": "Le parvis à minuit",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches d’une église gothique, Léa fixe l’objectif dans la pénombre.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-paves-et-lanterne",
+"img": "lea-01-barcelone-paves-et-lanterne",
+"title": "Pavés et lanterne",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur les pavés humides, Léa pose sous la lanterne d’une ruelle déserte.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-reflets-sur-le-port",
+"img": "lea-01-barcelone-reflets-sur-le-port",
+"title": "Reflets sur le port",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Au bord du quai, Léa se tient devant les lumières du port qui se reflètent dans l’eau noire.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-arcades-de-nuit",
+"img": "lea-01-barcelone-arcades-de-nuit",
+"title": "Arcades de nuit",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "La main près du visage, Léa avance sous les arcades de la place, à la lueur des lanternes.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-ciel-dorage-sur-la-ville",
+"img": "lea-01-barcelone-ciel-dorage-sur-la-ville",
+"title": "Ciel d’orage sur la ville",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un muret, Léa domine Barcelone sous un ciel lourd, à l’heure où les lumières s’allument.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-la-grille-du-jardin",
+"img": "lea-01-barcelone-la-grille-du-jardin",
+"title": "La grille du jardin",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la grille en fer forgé, Léa pose à l’entrée d’un jardin plongé dans la nuit.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-plage-a-lheure-bleue",
+"img": "lea-01-barcelone-plage-a-lheure-bleue",
+"title": "Plage à l’heure bleue",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur le sable mouillé, Léa fixe l’objectif sous un ciel d’orage, la ville au loin.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-barcelone-larc-dans-la-nuit",
+"img": "lea-01-barcelone-larc-dans-la-nuit",
+"title": "L’arc dans la nuit",
+"shoot": "Léa 01 — Barcelone",
+"shootSlug": "lea-01-barcelone",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près d’un réverbère, Léa pose devant le grand arc de brique éclairé dans la nuit.",
+"aff": "",
+"date": "2026-12-30T21:31:57.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-desert-rouge-larche-de-gres",
 "img": "lea-01-desert-rouge-larche-de-gres",
 "title": "L’arche de grès",
@@ -42075,6 +42875,68 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-barcelone",
+"name": "Léa 01 — Barcelone",
+"photos": [
+"lea-01-barcelone-devant-la-sagrada-familia",
+"lea-01-barcelone-facade-gaudi",
+"lea-01-barcelone-la-salamandre-du-parc-guell",
+"lea-01-barcelone-cafe-sur-la-place",
+"lea-01-barcelone-serviette-sur-le-sable",
+"lea-01-barcelone-barcelone-a-ses-pieds",
+"lea-01-barcelone-une-glace-sur-la-rambla",
+"lea-01-barcelone-ruelle-apres-la-pluie",
+"lea-01-barcelone-entre-les-vieux-murs",
+"lea-01-barcelone-sous-les-palmiers-de-la-place",
+"lea-01-barcelone-jupe-au-vent",
+"lea-01-barcelone-mosaiques-et-tourelles",
+"lea-01-barcelone-le-pont-gothique",
+"lea-01-barcelone-larc-de-brique-rouge",
+"lea-01-barcelone-promenade-en-bord-de-mer",
+"lea-01-barcelone-sur-le-toit-de-gaudi",
+"lea-01-barcelone-les-marches-de-montjuic",
+"lea-01-barcelone-belvedere-au-soleil-doux",
+"lea-01-barcelone-la-grande-cascade",
+"lea-01-barcelone-contre-la-pierre-blonde",
+"lea-01-barcelone-a-lentree-du-marche",
+"lea-01-barcelone-le-long-du-port",
+"lea-01-barcelone-sourire-sur-les-marches",
+"lea-01-barcelone-balcon-de-mosaique",
+"lea-01-barcelone-la-fontaine-de-la-petite-place",
+"lea-01-barcelone-accroupie-dans-la-ruelle",
+"lea-01-barcelone-en-tailleur-dans-lherbe",
+"lea-01-barcelone-sieste-au-parc",
+"lea-01-barcelone-assise-face-aux-voiliers",
+"lea-01-barcelone-pause-au-pied-du-palais",
+"lea-01-barcelone-allongee-sur-le-ponton",
+"lea-01-barcelone-le-patio-aux-azulejos",
+"lea-01-barcelone-dernier-cafe-du-soir",
+"lea-01-barcelone-le-banc-sous-le-reverbere",
+"lea-01-barcelone-bouquet-du-kiosque",
+"lea-01-barcelone-contre-le-reverbere",
+"lea-01-barcelone-sangria-en-terrasse",
+"lea-01-barcelone-le-plan-de-la-ville",
+"lea-01-barcelone-la-balustrade-de-pierre",
+"lea-01-barcelone-fou-rire-au-pied-de-la-fontaine",
+"lea-01-barcelone-reverie-sur-la-promenade",
+"lea-01-barcelone-sous-les-arcades-gothiques",
+"lea-01-barcelone-le-parvis-a-minuit",
+"lea-01-barcelone-paves-et-lanterne",
+"lea-01-barcelone-reflets-sur-le-port",
+"lea-01-barcelone-arcades-de-nuit",
+"lea-01-barcelone-ciel-dorage-sur-la-ville",
+"lea-01-barcelone-la-grille-du-jardin",
+"lea-01-barcelone-plage-a-lheure-bleue",
+"lea-01-barcelone-larc-dans-la-nuit"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T21:31:57.000Z",
+"count": 50,
+"cover": "lea-01-barcelone-devant-la-sagrada-familia"
+},
+{
 "slug": "lea-01-desert-rouge",
 "name": "Léa 01 — Désert Rouge",
 "photos": [
@@ -46514,7 +47376,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2148
+"count": 2198
 },
 {
 "name": "Vénus",
