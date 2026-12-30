@@ -1,6 +1,774 @@
 {
 "photos": [
 {
+"slug": "lea-01-cour-champagne-contre-la-pierre-doree",
+"img": "lea-01-cour-champagne-contre-la-pierre-doree",
+"title": "Contre la pierre dorée",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée au vieux mur, Léa tient son sac brodé à deux mains, le haut champagne éclairé par la lumière rasante.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-pause-sur-les-marches",
+"img": "lea-01-cour-champagne-pause-sur-les-marches",
+"title": "Pause sur les marches",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur l’escalier de pierre, la joue posée sur la main, Léa a laissé son sac à côté d’elle.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-la-main-dans-les-boucles",
+"img": "lea-01-cour-champagne-la-main-dans-les-boucles",
+"title": "La main dans les boucles",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur les dalles, une main dans ses boucles rousses relevées, Léa pose le sac brodé à ses pieds.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-grand-sourire-au-soleil",
+"img": "lea-01-cour-champagne-grand-sourire-au-soleil",
+"title": "Grand sourire au soleil",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré : Léa rit franchement, créoles dorées et taches de rousseur bien visibles.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-traversee-de-la-cour",
+"img": "lea-01-cour-champagne-traversee-de-la-cour",
+"title": "Traversée de la cour",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance de trois quarts sur les pavés, le sac au bout des doigts et la jupe drapée en mouvement.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-jambes-croisees-sur-le-banc",
+"img": "lea-01-cour-champagne-jambes-croisees-sur-le-banc",
+"title": "Jambes croisées sur le banc",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes croisées sur le banc de pierre, Léa a posé son sac derrière elle.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-la-joue-dans-la-main",
+"img": "lea-01-cour-champagne-la-joue-dans-la-main",
+"title": "La joue dans la main",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché, les doigts le long de la joue et deux bracelets dorés au poignet.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-accroupie-sur-les-paves",
+"img": "lea-01-cour-champagne-accroupie-sur-les-paves",
+"title": "Accroupie sur les pavés",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient accroupie, le menton près de la main, talons fins et sac brodé au premier plan.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-pensive-sur-lescalier",
+"img": "lea-01-cour-champagne-pensive-sur-lescalier",
+"title": "Pensive sur l’escalier",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de côté sur les marches, Léa réfléchit, les doigts au menton et le haut fluide sur les genoux.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-sous-larche",
+"img": "lea-01-cour-champagne-sous-larche",
+"title": "Sous l’arche",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près de l’arche, une main posée sur la pierre, Léa croise les jambes dans son ensemble beige.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-le-dos-nu",
+"img": "lea-01-cour-champagne-le-dos-nu",
+"title": "Le dos nu",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Vue de dos, Léa tourne la tête et dévoile les fines attaches du haut champagne.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-sur-le-banc-de-pierre",
+"img": "lea-01-cour-champagne-sur-le-banc-de-pierre",
+"title": "Sur le banc de pierre",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord du banc sculpté, une main en appui, Léa garde son sac contre elle.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-portrait-de-trois-quarts",
+"img": "lea-01-cour-champagne-portrait-de-trois-quarts",
+"title": "Portrait de trois quarts",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tourne légèrement les épaules, les boucles cuivrées tombant sur la nuque.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-un-sourire-discret",
+"img": "lea-01-cour-champagne-un-sourire-discret",
+"title": "Un sourire discret",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Une main près de l’attache du haut, Léa esquisse un sourire dans la lumière de fin de journée.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-le-coude-sur-le-genou",
+"img": "lea-01-cour-champagne-le-coude-sur-le-genou",
+"title": "Le coude sur le genou",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Installée sur les marches, Léa appuie la tête sur sa main, les talons posés deux marches plus bas.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-le-sac-brode-a-deux-mains",
+"img": "lea-01-cour-champagne-le-sac-brode-a-deux-mains",
+"title": "Le sac brodé à deux mains",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Près du mur ensoleillé, Léa présente son sac rose poudré, brodé de petites fleurs.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-les-doigts-au-menton",
+"img": "lea-01-cour-champagne-les-doigts-au-menton",
+"title": "Les doigts au menton",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait face à l’objectif, la main sous le menton et le bracelet doré qui accroche la lumière.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-la-pierre-sous-les-doigts",
+"img": "lea-01-cour-champagne-la-pierre-sous-les-doigts",
+"title": "La pierre sous les doigts",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa effleure le montant de l’arche, le sac tenu bas dans l’autre main.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-un-regard-en-arriere",
+"img": "lea-01-cour-champagne-un-regard-en-arriere",
+"title": "Un regard en arrière",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "De dos dans la cour, Léa se retourne, le sac brodé au bout du bras.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-assise-dans-la-cour",
+"img": "lea-01-cour-champagne-assise-dans-la-cour",
+"title": "Assise dans la cour",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Bien droite sur le banc de pierre, Léa pose près des fougères et des pots en terre cuite.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-une-boucle-derriere-loreille",
+"img": "lea-01-cour-champagne-une-boucle-derriere-loreille",
+"title": "Une boucle derrière l’oreille",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré, la main qui remonte vers l’oreille et ses boucles rousses.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-le-sac-au-bout-des-doigts",
+"img": "lea-01-cour-champagne-le-sac-au-bout-des-doigts",
+"title": "Le sac au bout des doigts",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout, jambes croisées, Léa laisse pendre son sac brodé le long de la jupe drapée.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-pres-de-lolivier",
+"img": "lea-01-cour-champagne-pres-de-lolivier",
+"title": "Près de l’olivier",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de trois quarts dans la cour, le haut champagne noué autour du cou.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-de-dos-sur-les-paves",
+"img": "lea-01-cour-champagne-de-dos-sur-les-paves",
+"title": "De dos sur les pavés",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s’éloigne de quelques pas puis tourne le visage vers l’objectif.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-la-main-sur-la-bandouliere",
+"img": "lea-01-cour-champagne-la-main-sur-la-bandouliere",
+"title": "La main sur la bandoulière",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Le sac porté à l’épaule, Léa pose la main sur l’anse près de sa clavicule.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-boucles-et-vieille-pierre",
+"img": "lea-01-cour-champagne-boucles-et-vieille-pierre",
+"title": "Boucles et vieille pierre",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de face, le mur doré juste derrière l’épaule.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-une-meche-a-replacer",
+"img": "lea-01-cour-champagne-une-meche-a-replacer",
+"title": "Une mèche à replacer",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout au centre de la cour, Léa remet en place une boucle rousse.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-a-lombre-de-larche",
+"img": "lea-01-cour-champagne-a-lombre-de-larche",
+"title": "À l’ombre de l’arche",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "En pied sous l’arche de pierre, la jupe courte drapée et le haut fluide en satin champagne.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-la-main-sur-lepaule",
+"img": "lea-01-cour-champagne-la-main-sur-lepaule",
+"title": "La main sur l’épaule",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait calme, les doigts posés sur l’épaule nue et les créoles dorées.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-sourire-dans-la-cour",
+"img": "lea-01-cour-champagne-sourire-dans-la-cour",
+"title": "Sourire dans la cour",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout, le sac tenu à la main, Léa sourit doucement devant le lierre.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-portrait-champagne",
+"img": "lea-01-cour-champagne-portrait-champagne",
+"title": "Portrait champagne",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Face à l’objectif, chignon bouclé et haut satiné beige, dans une lumière chaude.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-un-air-complice",
+"img": "lea-01-cour-champagne-un-air-complice",
+"title": "Un air complice",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Le sac au creux du bras, Léa adresse un léger sourire à l’objectif.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-taches-de-rousseur",
+"img": "lea-01-cour-champagne-taches-de-rousseur",
+"title": "Taches de rousseur",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré et symétrique qui met en valeur le regard clair et la peau dorée de Léa.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-paves-et-talons-fins",
+"img": "lea-01-cour-champagne-paves-et-talons-fins",
+"title": "Pavés et talons fins",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "En pied sur les dalles, un pied devant l’autre, sandales nude et sac brodé.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-les-mains-jointes",
+"img": "lea-01-cour-champagne-les-mains-jointes",
+"title": "Les mains jointes",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout, les mains réunies devant la taille, le sac glissé au creux du coude.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-le-geste-vers-loreille",
+"img": "lea-01-cour-champagne-le-geste-vers-loreille",
+"title": "Le geste vers l’oreille",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Une main levée vers les boucles, l’autre à la taille, Léa pose devant la porte cintrée.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-le-tombe-du-satin",
+"img": "lea-01-cour-champagne-le-tombe-du-satin",
+"title": "Le tombé du satin",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées, Léa laisse tomber le haut asymétrique en longs plis souples.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-le-sac-a-lepaule",
+"img": "lea-01-cour-champagne-le-sac-a-lepaule",
+"title": "Le sac à l’épaule",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa retient l’anse de son sac contre l’épaule, les bracelets dorés au poignet.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-un-pas-en-avant",
+"img": "lea-01-cour-champagne-un-pas-en-avant",
+"title": "Un pas en avant",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied avancé sur les pavés, Léa porte le total look beige avec des sandales fines.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-devant-le-lierre",
+"img": "lea-01-cour-champagne-devant-le-lierre",
+"title": "Devant le lierre",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout devant le mur couvert de verdure, le sac au bras et un demi-sourire.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-boucles-relevees",
+"img": "lea-01-cour-champagne-boucles-relevees",
+"title": "Boucles relevées",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Une main près du visage, Léa montre son chignon bouclé et ses créoles.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-la-jupe-drapee",
+"img": "lea-01-cour-champagne-la-jupe-drapee",
+"title": "La jupe drapée",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "En pied, jambes légèrement croisées, la jupe froncée soulignée par la lumière.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-lensemble-beige",
+"img": "lea-01-cour-champagne-lensemble-beige",
+"title": "L’ensemble beige",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "La tenue complète de face : haut dos nu, jupe drapée, sandales et sac brodé.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-lumiere-sur-les-dalles",
+"img": "lea-01-cour-champagne-lumiere-sur-les-dalles",
+"title": "Lumière sur les dalles",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans la cour, Léa pose à la limite de l’ombre et du soleil.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-face-a-la-porte-cintree",
+"img": "lea-01-cour-champagne-face-a-la-porte-cintree",
+"title": "Face à la porte cintrée",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Bien droite, le sac au creux du bras, devant la vieille porte en bois.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-fin-dapres-midi-au-patio",
+"img": "lea-01-cour-champagne-fin-dapres-midi-au-patio",
+"title": "Fin d’après-midi au patio",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose entre les pots de terre cuite, le poids sur une jambe.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-bracelets-dores",
+"img": "lea-01-cour-champagne-bracelets-dores",
+"title": "Bracelets dorés",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Une main à la taille, Léa laisse voir ses deux bracelets et l’anse perlée du sac.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-cour-champagne-derniere-pose-dans-la-cour",
+"img": "lea-01-cour-champagne-derniere-pose-dans-la-cour",
+"title": "Dernière pose dans la cour",
+"shoot": "Léa 01 — Cour Champagne",
+"shootSlug": "lea-01-cour-champagne",
+"models": [
+"Léa 01"
+],
+"desc": "Une pose simple en pied, pour finir la série dans la lumière dorée.",
+"aff": "",
+"date": "2026-12-30T22:33:10.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-vent-du-large-la-robe-au-vent",
 "img": "lea-01-vent-du-large-la-robe-au-vent",
 "title": "La robe au vent",
@@ -44827,6 +45595,66 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-cour-champagne",
+"name": "Léa 01 — Cour Champagne",
+"photos": [
+"lea-01-cour-champagne-contre-la-pierre-doree",
+"lea-01-cour-champagne-pause-sur-les-marches",
+"lea-01-cour-champagne-la-main-dans-les-boucles",
+"lea-01-cour-champagne-grand-sourire-au-soleil",
+"lea-01-cour-champagne-traversee-de-la-cour",
+"lea-01-cour-champagne-jambes-croisees-sur-le-banc",
+"lea-01-cour-champagne-la-joue-dans-la-main",
+"lea-01-cour-champagne-accroupie-sur-les-paves",
+"lea-01-cour-champagne-pensive-sur-lescalier",
+"lea-01-cour-champagne-sous-larche",
+"lea-01-cour-champagne-le-dos-nu",
+"lea-01-cour-champagne-sur-le-banc-de-pierre",
+"lea-01-cour-champagne-portrait-de-trois-quarts",
+"lea-01-cour-champagne-un-sourire-discret",
+"lea-01-cour-champagne-le-coude-sur-le-genou",
+"lea-01-cour-champagne-le-sac-brode-a-deux-mains",
+"lea-01-cour-champagne-les-doigts-au-menton",
+"lea-01-cour-champagne-la-pierre-sous-les-doigts",
+"lea-01-cour-champagne-un-regard-en-arriere",
+"lea-01-cour-champagne-assise-dans-la-cour",
+"lea-01-cour-champagne-une-boucle-derriere-loreille",
+"lea-01-cour-champagne-le-sac-au-bout-des-doigts",
+"lea-01-cour-champagne-pres-de-lolivier",
+"lea-01-cour-champagne-de-dos-sur-les-paves",
+"lea-01-cour-champagne-la-main-sur-la-bandouliere",
+"lea-01-cour-champagne-boucles-et-vieille-pierre",
+"lea-01-cour-champagne-une-meche-a-replacer",
+"lea-01-cour-champagne-a-lombre-de-larche",
+"lea-01-cour-champagne-la-main-sur-lepaule",
+"lea-01-cour-champagne-sourire-dans-la-cour",
+"lea-01-cour-champagne-portrait-champagne",
+"lea-01-cour-champagne-un-air-complice",
+"lea-01-cour-champagne-taches-de-rousseur",
+"lea-01-cour-champagne-paves-et-talons-fins",
+"lea-01-cour-champagne-les-mains-jointes",
+"lea-01-cour-champagne-le-geste-vers-loreille",
+"lea-01-cour-champagne-le-tombe-du-satin",
+"lea-01-cour-champagne-le-sac-a-lepaule",
+"lea-01-cour-champagne-un-pas-en-avant",
+"lea-01-cour-champagne-devant-le-lierre",
+"lea-01-cour-champagne-boucles-relevees",
+"lea-01-cour-champagne-la-jupe-drapee",
+"lea-01-cour-champagne-lensemble-beige",
+"lea-01-cour-champagne-lumiere-sur-les-dalles",
+"lea-01-cour-champagne-face-a-la-porte-cintree",
+"lea-01-cour-champagne-fin-dapres-midi-au-patio",
+"lea-01-cour-champagne-bracelets-dores",
+"lea-01-cour-champagne-derniere-pose-dans-la-cour"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T22:33:10.000Z",
+"count": 48,
+"cover": "lea-01-cour-champagne-contre-la-pierre-doree"
+},
+{
 "slug": "lea-01-vent-du-large",
 "name": "Léa 01 — Vent du Large",
 "photos": [
@@ -49486,7 +50314,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2320
+"count": 2368
 },
 {
 "name": "Vénus",
