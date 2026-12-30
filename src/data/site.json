@@ -1,6 +1,166 @@
 {
 "photos": [
 {
+"slug": "lea-01-portraits-cuivres-le-pull-creme",
+"img": "lea-01-portraits-cuivres-le-pull-creme",
+"title": "Le pull crème",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "Le menton posé sur le poing, Léa regarde l’objectif dans son pull crème, les boucles traversées par le soleil du matin.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 1080,
+"h": 1440,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-le-chignon-defait",
+"img": "lea-01-portraits-cuivres-le-chignon-defait",
+"title": "Le chignon défait",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "De profil près de la fenêtre, Léa a relevé ses boucles en chignon lâche, une boucle d’oreille dorée au creux du cou.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-eclat-de-rire",
+"img": "lea-01-portraits-cuivres-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "En noir et blanc, Léa rit franchement, une main glissée dans ses cheveux.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-jour-de-pluie",
+"img": "lea-01-portraits-cuivres-jour-de-pluie",
+"title": "Jour de pluie",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "Les deux mains autour d’une tasse, Léa se réchauffe en gilet de laine devant une vitre couverte de gouttes.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-la-table-du-cafe",
+"img": "lea-01-portraits-cuivres-la-table-du-cafe",
+"title": "La table du café",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée près de la vitre d’un café, Léa porte un pull vert sapin qui réveille le roux de ses cheveux.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-au-coin-du-feu",
+"img": "lea-01-portraits-cuivres-au-coin-du-feu",
+"title": "Au coin du feu",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "La joue dans la main, Léa pose en laine brune à la lumière des bougies et de la cheminée.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-dans-les-bles",
+"img": "lea-01-portraits-cuivres-dans-les-bles",
+"title": "Dans les blés",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se tient face à l’objectif au milieu d’un champ doré, dans un pull couleur rouille.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-la-serre",
+"img": "lea-01-portraits-cuivres-la-serre",
+"title": "La serre",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "Entre les fougères et les monsteras d’une serre, Léa porte un simple débardeur côtelé beige.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-sous-le-chene",
+"img": "lea-01-portraits-cuivres-sous-le-chene",
+"title": "Sous le chêne",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à un arbre, Léa esquisse un sourire en chemise de lin, le visage tacheté de soleil.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
+"slug": "lea-01-portraits-cuivres-face-a-la-mer",
+"img": "lea-01-portraits-cuivres-face-a-la-mer",
+"title": "Face à la mer",
+"shoot": "Léa 01 — Portraits Cuivrés",
+"shootSlug": "lea-01-portraits-cuivres",
+"models": [
+"Léa 01"
+],
+"desc": "Chemise de lin ouverte au col, Léa pose sur la plage à l’heure où le ciel devient pêche.",
+"aff": "",
+"date": "2026-12-30T15:36:29.000Z",
+"w": 864,
+"h": 1156,
+"priv": ""
+},
+{
 "slug": "lea-01-noir-rebelle-paves-mouilles",
 "img": "lea-01-noir-rebelle-paves-mouilles",
 "title": "Pavés mouillés",
@@ -41115,6 +41275,28 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-portraits-cuivres",
+"name": "Léa 01 — Portraits Cuivrés",
+"photos": [
+"lea-01-portraits-cuivres-le-pull-creme",
+"lea-01-portraits-cuivres-le-chignon-defait",
+"lea-01-portraits-cuivres-eclat-de-rire",
+"lea-01-portraits-cuivres-jour-de-pluie",
+"lea-01-portraits-cuivres-la-table-du-cafe",
+"lea-01-portraits-cuivres-au-coin-du-feu",
+"lea-01-portraits-cuivres-dans-les-bles",
+"lea-01-portraits-cuivres-la-serre",
+"lea-01-portraits-cuivres-sous-le-chene",
+"lea-01-portraits-cuivres-face-a-la-mer"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T15:36:29.000Z",
+"count": 10,
+"cover": "lea-01-portraits-cuivres-le-pull-creme"
+},
+{
 "slug": "lea-01-noir-rebelle",
 "name": "Léa 01 — Noir Rebelle",
 "photos": [
@@ -45470,7 +45652,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2088
+"count": 2098
 },
 {
 "name": "Vénus",
