@@ -1,6 +1,166 @@
 {
 "photos": [
 {
+"slug": "lea-01-noir-rebelle-paves-mouilles",
+"img": "lea-01-noir-rebelle-paves-mouilles",
+"title": "Pavés mouillés",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie au milieu d’une ruelle de briques encore humide, Léa porte une chemise noire transparente sur une brassière en dentelle.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-la-vieille-americaine",
+"img": "lea-01-noir-rebelle-la-vieille-americaine",
+"title": "La vieille américaine",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur le capot d’une voiture ancienne, Léa pose de nuit dans une rue éclairée par les néons.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-sous-larcade-de-pierre",
+"img": "lea-01-noir-rebelle-sous-larcade-de-pierre",
+"title": "Sous l’arcade de pierre",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à une arcade de pierre blonde, Léa croise les jambes, jean noir déchiré et escarpins en daim.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-assise-sur-lampli",
+"img": "lea-01-noir-rebelle-assise-sur-lampli",
+"title": "Assise sur l’ampli",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un caisson d’ampli, Léa fixe l’objectif avec une moue rebelle dans un local de répétition.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-balcon-haussmannien",
+"img": "lea-01-noir-rebelle-balcon-haussmannien",
+"title": "Balcon haussmannien",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans la poche, Léa pose sur un balcon en fer forgé devant les toits de Paris.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-cri-de-rock",
+"img": "lea-01-noir-rebelle-cri-de-rock",
+"title": "Cri de rock",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Sur un escalier de secours rouillé, Léa crie et lève la main en signe rock.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-le-banc-sculpte",
+"img": "lea-01-noir-rebelle-le-banc-sculpte",
+"title": "Le banc sculpté",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées sur un banc de pierre sculpté, Léa pose sa pochette noire à côté d’elle.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-sous-le-pont",
+"img": "lea-01-noir-rebelle-sous-le-pont",
+"title": "Sous le pont",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans ses boucles rousses, Léa s’adosse à un pilier de béton couvert de graffitis.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-la-porte-en-bois",
+"img": "lea-01-noir-rebelle-la-porte-en-bois",
+"title": "La porte en bois",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Devant une grande porte en bois sculpté, Léa pose bras croisé, collier de perles noires et lèvres prune.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-noir-rebelle-coup-de-pied-dans-lescalier",
+"img": "lea-01-noir-rebelle-coup-de-pied-dans-lescalier",
+"title": "Coup de pied dans l’escalier",
+"shoot": "Léa 01 — Noir Rebelle",
+"shootSlug": "lea-01-noir-rebelle",
+"models": [
+"Léa 01"
+],
+"desc": "Léa lance la jambe en riant dans un escalier souterrain aux murs tagués.",
+"aff": "",
+"date": "2026-12-30T13:13:54.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-soir-dete-a-paris-la-vespa-creme",
 "img": "lea-01-soir-dete-a-paris-la-vespa-creme",
 "title": "La Vespa crème",
@@ -41259,6 +41419,28 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-noir-rebelle",
+"name": "Léa 01 — Noir Rebelle",
+"photos": [
+"lea-01-noir-rebelle-paves-mouilles",
+"lea-01-noir-rebelle-la-vieille-americaine",
+"lea-01-noir-rebelle-sous-larcade-de-pierre",
+"lea-01-noir-rebelle-assise-sur-lampli",
+"lea-01-noir-rebelle-balcon-haussmannien",
+"lea-01-noir-rebelle-cri-de-rock",
+"lea-01-noir-rebelle-le-banc-sculpte",
+"lea-01-noir-rebelle-sous-le-pont",
+"lea-01-noir-rebelle-la-porte-en-bois",
+"lea-01-noir-rebelle-coup-de-pied-dans-lescalier"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T13:13:54.000Z",
+"count": 10,
+"cover": "lea-01-noir-rebelle-paves-mouilles"
+},
+{
 "slug": "lea-01-soir-dete-a-paris",
 "name": "Léa 01 — Soir d’été à Paris",
 "photos": [
@@ -45611,7 +45793,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2097
+"count": 2107
 },
 {
 "name": "Vénus",
