@@ -1,6 +1,438 @@
 {
 "photos": [
 {
+"slug": "lea-01-vent-du-large-la-robe-au-vent",
+"img": "lea-01-vent-du-large-la-robe-au-vent",
+"title": "La robe au vent",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Cheveux et voile noir emportés par le vent, Léa avance pieds nus sur la plage, le regard droit.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 1024,
+"h": 1536,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-premier-eclat-de-rire",
+"img": "lea-01-vent-du-large-premier-eclat-de-rire",
+"title": "Premier éclat de rire",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Un grand sourire tourné vers le large, Léa court au bord de l’eau en tenant un pan de sa robe noire.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-profil-au-soleil-couchant",
+"img": "lea-01-vent-du-large-profil-au-soleil-couchant",
+"title": "Profil au soleil couchant",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "De profil dans les vaguelettes, Léa pose en robe noire dans la lumière dorée du soir.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-assise-dans-les-dunes",
+"img": "lea-01-vent-du-large-assise-dans-les-dunes",
+"title": "Assise dans les dunes",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur le sable entre les herbes hautes, Léa incline la tête, l’océan derrière elle.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-sur-le-bois-flotte",
+"img": "lea-01-vent-du-large-sur-le-bois-flotte",
+"title": "Sur le bois flotté",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un tronc blanchi par la mer, Léa croise les mains sur son genou, bracelet doré au poignet.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-seule-sur-la-plage",
+"img": "lea-01-vent-du-large-seule-sur-la-plage",
+"title": "Seule sur la plage",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Au loin sur le sable mouillé, Léa marche vers l’objectif sous un grand ciel bleu.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-sur-les-rochers",
+"img": "lea-01-vent-du-large-sur-les-rochers",
+"title": "Sur les rochers",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un rocher battu par l’écume, Léa se penche en avant, les bras posés sur les genoux.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-portrait-face-au-large",
+"img": "lea-01-vent-du-large-portrait-face-au-large",
+"title": "Portrait face au large",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait rapproché de Léa, taches de rousseur au soleil et boucles cuivrées soulevées d’une main.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-dos-nu-au-bord-de-leau",
+"img": "lea-01-vent-du-large-dos-nu-au-bord-de-leau",
+"title": "Dos nu au bord de l’eau",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "De dos sur la ligne des vagues, Léa se retourne par-dessus l’épaule, sa robe noire relevée d’une main.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-la-ligne-des-vagues",
+"img": "lea-01-vent-du-large-la-ligne-des-vagues",
+"title": "La ligne des vagues",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Vue en légère plongée, Léa remonte la plage le long de l’écume, un pan de voile à la main.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-les-mains-dans-les-boucles",
+"img": "lea-01-vent-du-large-les-mains-dans-les-boucles",
+"title": "Les mains dans les boucles",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Les deux mains dans les cheveux, Léa rit franchement devant les vagues.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-lumiere-de-fin-de-journee",
+"img": "lea-01-vent-du-large-lumiere-de-fin-de-journee",
+"title": "Lumière de fin de journée",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans ses boucles, l’autre sur la hanche, Léa fixe l’objectif dans une lumière douce.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-pause-sur-le-sable",
+"img": "lea-01-vent-du-large-pause-sur-le-sable",
+"title": "Pause sur le sable",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le sable, la robe noire étalée autour d’elle, Léa pose une main sur son genou.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-eclaboussures",
+"img": "lea-01-vent-du-large-eclaboussures",
+"title": "Éclaboussures",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche en riant dans les vagues, le voile noir déployé et l’eau qui jaillit sous ses pas.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-sourire-dans-lecume",
+"img": "lea-01-vent-du-large-sourire-dans-lecume",
+"title": "Sourire dans l’écume",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Les deux mains tenant sa robe, Léa sourit en avançant dans l’écume.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-regard-par-dessus-lepaule",
+"img": "lea-01-vent-du-large-regard-par-dessus-lepaule",
+"title": "Regard par-dessus l’épaule",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "De dos face aux vagues, Léa s’éloigne et se retourne une dernière fois.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-le-regard-au-loin",
+"img": "lea-01-vent-du-large-le-regard-au-loin",
+"title": "Le regard au loin",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Une main près du front, Léa regarde vers le large, son bracelet doré au soleil.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-pose-dans-le-vent",
+"img": "lea-01-vent-du-large-pose-dans-le-vent",
+"title": "Pose dans le vent",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans les cheveux, l’autre à la taille, Léa prend la pose au bord de l’eau.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-pas-a-pas-dans-leau",
+"img": "lea-01-vent-du-large-pas-a-pas-dans-leau",
+"title": "Pas à pas dans l’eau",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Les yeux baissés vers les vagues, Léa avance doucement en tenant sa robe.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-danse-sur-le-rivage",
+"img": "lea-01-vent-du-large-danse-sur-le-rivage",
+"title": "Danse sur le rivage",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Bras ouverts et voile soulevé, Léa danse sur le sable mouillé.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-les-pieds-dans-locean",
+"img": "lea-01-vent-du-large-les-pieds-dans-locean",
+"title": "Les pieds dans l’océan",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts dos, la traîne de sa robe flottant dans l’eau, Léa se tourne vers l’objectif.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-les-mains-sur-les-hanches",
+"img": "lea-01-vent-du-large-les-mains-sur-les-hanches",
+"title": "Les mains sur les hanches",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Bien campée sur le sable mouillé, mains sur les hanches, Léa défie le vent du large.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-marche-au-bord-de-leau",
+"img": "lea-01-vent-du-large-marche-au-bord-de-leau",
+"title": "Marche au bord de l’eau",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Léa longe les vagues, le regard sur le côté, un pan de robe entre les doigts.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-trois-quarts-face-au-vent",
+"img": "lea-01-vent-du-large-trois-quarts-face-au-vent",
+"title": "Trois quarts face au vent",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Cadrée à mi-corps, Léa regarde l’objectif, les boucles soulevées par le vent.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-un-pas-vers-lobjectif",
+"img": "lea-01-vent-du-large-un-pas-vers-lobjectif",
+"title": "Un pas vers l’objectif",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la hanche, l’autre sur sa robe, Léa sort de l’eau d’un pas assuré.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-la-main-a-lepaule",
+"img": "lea-01-vent-du-large-la-main-a-lepaule",
+"title": "La main à l’épaule",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Une main posée près de l’épaule, Léa s’avance dans les vagues, la fente de sa robe au vent.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-vent-du-large-silhouette-de-trois-quarts",
+"img": "lea-01-vent-du-large-silhouette-de-trois-quarts",
+"title": "Silhouette de trois quarts",
+"shoot": "Léa 01 — Vent du Large",
+"shootSlug": "lea-01-vent-du-large",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la hanche, Léa pose de trois quarts sur le sable, face au soleil.",
+"aff": "",
+"date": "2026-12-30T22:26:44.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
 "slug": "lea-01-bles-dores-assise-sur-la-barriere",
 "img": "lea-01-bles-dores-assise-sur-la-barriere",
 "title": "Assise sur la barrière",
@@ -44395,6 +44827,45 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-vent-du-large",
+"name": "Léa 01 — Vent du Large",
+"photos": [
+"lea-01-vent-du-large-la-robe-au-vent",
+"lea-01-vent-du-large-premier-eclat-de-rire",
+"lea-01-vent-du-large-profil-au-soleil-couchant",
+"lea-01-vent-du-large-assise-dans-les-dunes",
+"lea-01-vent-du-large-sur-le-bois-flotte",
+"lea-01-vent-du-large-seule-sur-la-plage",
+"lea-01-vent-du-large-sur-les-rochers",
+"lea-01-vent-du-large-portrait-face-au-large",
+"lea-01-vent-du-large-dos-nu-au-bord-de-leau",
+"lea-01-vent-du-large-la-ligne-des-vagues",
+"lea-01-vent-du-large-les-mains-dans-les-boucles",
+"lea-01-vent-du-large-lumiere-de-fin-de-journee",
+"lea-01-vent-du-large-pause-sur-le-sable",
+"lea-01-vent-du-large-eclaboussures",
+"lea-01-vent-du-large-sourire-dans-lecume",
+"lea-01-vent-du-large-regard-par-dessus-lepaule",
+"lea-01-vent-du-large-le-regard-au-loin",
+"lea-01-vent-du-large-pose-dans-le-vent",
+"lea-01-vent-du-large-pas-a-pas-dans-leau",
+"lea-01-vent-du-large-danse-sur-le-rivage",
+"lea-01-vent-du-large-les-pieds-dans-locean",
+"lea-01-vent-du-large-les-mains-sur-les-hanches",
+"lea-01-vent-du-large-marche-au-bord-de-leau",
+"lea-01-vent-du-large-trois-quarts-face-au-vent",
+"lea-01-vent-du-large-un-pas-vers-lobjectif",
+"lea-01-vent-du-large-la-main-a-lepaule",
+"lea-01-vent-du-large-silhouette-de-trois-quarts"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T22:26:44.000Z",
+"count": 27,
+"cover": "lea-01-vent-du-large-la-robe-au-vent"
+},
+{
 "slug": "lea-01-bles-dores",
 "name": "Léa 01 — Blés Dorés",
 "photos": [
@@ -49015,7 +49486,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2293
+"count": 2320
 },
 {
 "name": "Vénus",
