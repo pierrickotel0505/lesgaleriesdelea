@@ -1,6 +1,214 @@
 {
 "photos": [
 {
+"slug": "lea-01-robe-doree-voile-en-mouvement",
+"img": "lea-01-robe-doree-voile-en-mouvement",
+"title": "Voile en mouvement",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois quarts dos déploie le voile de tulle doré de sa robe, le regard tourné vers la lumière.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-corolle-de-dentelle",
+"img": "lea-01-robe-doree-corolle-de-dentelle",
+"title": "Corolle de dentelle",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au sol, Léa est entourée de sa traîne de tulle brodé étalée en corolle.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-la-grande-traine",
+"img": "lea-01-robe-doree-la-grande-traine",
+"title": "La grande traîne",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "En pied, Léa tient son voile d'une main, la longue traîne dorée déployée sur le sol sombre.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-assise-sur-le-cube-noir",
+"img": "lea-01-robe-doree-assise-sur-le-cube-noir",
+"title": "Assise sur le cube noir",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à un cube noir, Léa pose assise, robe et cape de dentelle dorée tombant jusqu'au sol.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-le-pan-du-voile",
+"img": "lea-01-robe-doree-le-pan-du-voile",
+"title": "Le pan du voile",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, cadrée aux genoux, soulève un pan de sa cape de tulle dans une lumière ambrée.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-au-sol-regard-au-loin",
+"img": "lea-01-robe-doree-au-sol-regard-au-loin",
+"title": "Au sol, regard au loin",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au sol, appuyée sur une main, Léa regarde au loin dans sa robe de dentelle dorée.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-main-pres-de-lepaule",
+"img": "lea-01-robe-doree-main-pres-de-lepaule",
+"title": "Main près de l'épaule",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "De face, Léa lève une main près de l'épaule et retient de l'autre sa cape transparente.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-de-dos-en-contre-jour",
+"img": "lea-01-robe-doree-de-dos-en-contre-jour",
+"title": "De dos en contre-jour",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Vue de dos en pied, Léa se retourne dans un halo doré, traîne de tulle au sol.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-seule-dans-la-lumiere",
+"img": "lea-01-robe-doree-seule-dans-la-lumiere",
+"title": "Seule dans la lumière",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Plan large de Léa debout au centre du studio obscur, un halo doré derrière elle.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-profil-cuivre",
+"img": "lea-01-robe-doree-profil-cuivre",
+"title": "Profil cuivré",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa de profil, boucles rousses et taches de rousseur sur fond noir.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-clair-obscur",
+"img": "lea-01-robe-doree-clair-obscur",
+"title": "Clair-obscur",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Léa, visage tourné vers l'ombre, la robe dorée soulignée par un contre-jour chaud.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-main-au-decollete",
+"img": "lea-01-robe-doree-main-au-decollete",
+"title": "Main au décolleté",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose une main sous son cou, le regard de côté, dans un clair-obscur doré.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-robe-doree-regard-ambre",
+"img": "lea-01-robe-doree-regard-ambre",
+"title": "Regard ambré",
+"shoot": "Léa 01 — Robe Dorée",
+"shootSlug": "lea-01-robe-doree",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout en robe de dentelle dorée, le visage éclairé et le voile illuminé par derrière.",
+"aff": "",
+"date": "2026-12-30T12:52:57.000Z",
+"w": 832,
+"h": 1248,
+"priv": ""
+},
+{
 "slug": "lea-01-bunny-neon-double-victoire",
 "img": "lea-01-bunny-neon-double-victoire",
 "title": "Double victoire",
@@ -40347,6 +40555,31 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-robe-doree",
+"name": "Léa 01 — Robe Dorée",
+"photos": [
+"lea-01-robe-doree-voile-en-mouvement",
+"lea-01-robe-doree-corolle-de-dentelle",
+"lea-01-robe-doree-la-grande-traine",
+"lea-01-robe-doree-assise-sur-le-cube-noir",
+"lea-01-robe-doree-le-pan-du-voile",
+"lea-01-robe-doree-au-sol-regard-au-loin",
+"lea-01-robe-doree-main-pres-de-lepaule",
+"lea-01-robe-doree-de-dos-en-contre-jour",
+"lea-01-robe-doree-seule-dans-la-lumiere",
+"lea-01-robe-doree-profil-cuivre",
+"lea-01-robe-doree-clair-obscur",
+"lea-01-robe-doree-main-au-decollete",
+"lea-01-robe-doree-regard-ambre"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T12:52:57.000Z",
+"count": 13,
+"cover": "lea-01-robe-doree-voile-en-mouvement"
+},
+{
 "slug": "lea-01-bunny-neon",
 "name": "Léa 01 — Bunny Neon",
 "photos": [
@@ -44606,7 +44839,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2040
+"count": 2053
 },
 {
 "name": "Vénus",
