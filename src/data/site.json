@@ -1,6 +1,246 @@
 {
 "photos": [
 {
+"slug": "lea-01-manoir-gothique-la-maitresse-du-manoir",
+"img": "lea-01-manoir-gothique-la-maitresse-du-manoir",
+"title": "La maîtresse du manoir",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "En pied près de la cheminée sculptée, Léa porte une longue robe noire à sequins fendue, une chaîne dorée à la taille.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-le-fauteuil-de-velours",
+"img": "lea-01-manoir-gothique-le-fauteuil-de-velours",
+"title": "Le fauteuil de velours",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Installée dans un fauteuil de velours bordeaux, Léa tient un verre de cristal, la joue posée sur la main.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-derriere-les-rideaux",
+"img": "lea-01-manoir-gothique-derriere-les-rideaux",
+"title": "Derrière les rideaux",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Léa écarte un lourd rideau bordeaux devant la fenêtre gothique, dans la lumière bleue de la nuit.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-la-flamme",
+"img": "lea-01-manoir-gothique-la-flamme",
+"title": "La flamme",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Léa approche la main d'un chandelier allumé, le visage éclairé par la lueur des bougies.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-double-reflet",
+"img": "lea-01-manoir-gothique-double-reflet",
+"title": "Double reflet",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée au grand miroir doré, Léa et son reflet croisent le regard du photographe.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-clair-de-lune",
+"img": "lea-01-manoir-gothique-clair-de-lune",
+"title": "Clair de lune",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le rebord de la fenêtre en ogive, Léa pose entre le clair de lune et les bougies.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-eclat-de-rire",
+"img": "lea-01-manoir-gothique-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus sur le tapis persan, Léa rit aux éclats, une main posée sur la cheminée de marbre noir.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-a-la-coiffeuse",
+"img": "lea-01-manoir-gothique-a-la-coiffeuse",
+"title": "À la coiffeuse",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Assise devant une coiffeuse ancienne, Léa se retourne, ses boucles rousses reflétées dans le miroir.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-le-miroir-a-main",
+"img": "lea-01-manoir-gothique-le-miroir-a-main",
+"title": "Le miroir à main",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur la méridienne, Léa tient un miroir ancien en laiton et relève les yeux vers l'objectif.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-accoudee-a-la-cheminee",
+"img": "lea-01-manoir-gothique-accoudee-a-la-cheminee",
+"title": "Accoudée à la cheminée",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Un bras posé sur le manteau de bois sculpté, Léa pose sous les chandeliers et le miroir doré.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-le-grand-candelabre",
+"img": "lea-01-manoir-gothique-le-grand-candelabre",
+"title": "Le grand candélabre",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Debout près d'un haut candélabre, Léa joint les mains sur sa ceinture de chaînes dorées.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-la-nuit-tombe",
+"img": "lea-01-manoir-gothique-la-nuit-tombe",
+"title": "La nuit tombe",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "De profil devant la haute fenêtre, Léa tourne le regard vers l'objectif tandis que la nuit tombe.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-soiree-sur-le-tapis",
+"img": "lea-01-manoir-gothique-soiree-sur-le-tapis",
+"title": "Soirée sur le tapis",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le tapis persan contre le canapé de velours, Léa sourit, un verre à la main.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-face-au-miroir",
+"img": "lea-01-manoir-gothique-face-au-miroir",
+"title": "Face au miroir",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts dos, Léa effleure le cadre d'un grand miroir doré, sa robe à dos nu dévoilée.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
+"slug": "lea-01-manoir-gothique-au-pied-du-canape",
+"img": "lea-01-manoir-gothique-au-pied-du-canape",
+"title": "Au pied du canapé",
+"shoot": "Léa 01 — Manoir Gothique",
+"shootSlug": "lea-01-manoir-gothique",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au sol devant le canapé bordeaux, Léa laisse sa robe à sequins s'étaler sur le tapis.",
+"aff": "",
+"date": "2026-12-30T12:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-manoir-gothique-collection-privee"
+},
+{
 "slug": "lea-01-robe-doree-voile-en-mouvement",
 "img": "lea-01-robe-doree-voile-en-mouvement",
 "title": "Voile en mouvement",
@@ -40555,6 +40795,33 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-manoir-gothique",
+"name": "Léa 01 — Manoir Gothique",
+"photos": [
+"lea-01-manoir-gothique-la-maitresse-du-manoir",
+"lea-01-manoir-gothique-le-fauteuil-de-velours",
+"lea-01-manoir-gothique-derriere-les-rideaux",
+"lea-01-manoir-gothique-la-flamme",
+"lea-01-manoir-gothique-double-reflet",
+"lea-01-manoir-gothique-clair-de-lune",
+"lea-01-manoir-gothique-eclat-de-rire",
+"lea-01-manoir-gothique-a-la-coiffeuse",
+"lea-01-manoir-gothique-le-miroir-a-main",
+"lea-01-manoir-gothique-accoudee-a-la-cheminee",
+"lea-01-manoir-gothique-le-grand-candelabre",
+"lea-01-manoir-gothique-la-nuit-tombe",
+"lea-01-manoir-gothique-soiree-sur-le-tapis",
+"lea-01-manoir-gothique-face-au-miroir",
+"lea-01-manoir-gothique-au-pied-du-canape"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T12:58:03.000Z",
+"count": 15,
+"cover": "lea-01-manoir-gothique-la-maitresse-du-manoir"
+},
+{
 "slug": "lea-01-robe-doree",
 "name": "Léa 01 — Robe Dorée",
 "photos": [
@@ -44839,7 +45106,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2053
+"count": 2068
 },
 {
 "name": "Vénus",
@@ -45231,6 +45498,10 @@
 {
 "slug": "lea-01-bunny-neon-collection-privee",
 "name": "Léa 01 — Bunny Neon · Collection privée"
+},
+{
+"slug": "lea-01-manoir-gothique-collection-privee",
+"name": "Léa 01 — Manoir Gothique · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
