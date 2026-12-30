@@ -1,6 +1,486 @@
 {
 "photos": [
 {
+"slug": "lea-01-sauge-pierre-sous-laqueduc",
+"img": "lea-01-sauge-pierre-sous-laqueduc",
+"title": "Sous l’aqueduc",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Léa traverse la place à grands pas au pied d’un aqueduc de pierre, capuche vert sauge et jupe fendue portées par le vent.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-la-maison-sur-la-falaise",
+"img": "lea-01-sauge-pierre-la-maison-sur-la-falaise",
+"title": "La maison sur la falaise",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Debout face à la mer, Léa pose devant une maison de béton suspendue au-dessus des vagues, la manche au vent.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-au-dessus-du-theatre",
+"img": "lea-01-sauge-pierre-au-dessus-du-theatre",
+"title": "Au-dessus du théâtre",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Sur un muret de pierre, Léa domine un théâtre antique et une vallée embrumée au coucher du soleil.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-le-puits-de-lumiere",
+"img": "lea-01-sauge-pierre-le-puits-de-lumiere",
+"title": "Le puits de lumière",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Les yeux clos, Léa se tient dans un rond de lumière au centre d’une citerne à colonnes.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-la-rosace",
+"img": "lea-01-sauge-pierre-la-rosace",
+"title": "La rosace",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Vue du dessus, Léa est allongée bras ouverts au centre d’une grande rosace de pierre, ses boucles rousses en éventail.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-le-canyon",
+"img": "lea-01-sauge-pierre-le-canyon",
+"title": "Le canyon",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur la roche rouge, Léa est éclairée par un rayon de soleil qui descend entre les parois du canyon.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-lescalier-de-la-serre",
+"img": "lea-01-sauge-pierre-lescalier-de-la-serre",
+"title": "L’escalier de la serre",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend l’escalier d’une grande serre tropicale, entre palmiers et rayons de soleil.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-avant-lorage",
+"img": "lea-01-sauge-pierre-avant-lorage",
+"title": "Avant l’orage",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un bloc de pierre au bord de la falaise, Léa tourne le dos à un ciel chargé et à une mer agitée.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-visage-au-soleil",
+"img": "lea-01-sauge-pierre-visage-au-soleil",
+"title": "Visage au soleil",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Sous une voûte de béton, Léa lève le visage vers la lumière qui tombe du toit.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-portrait-a-la-capuche",
+"img": "lea-01-sauge-pierre-portrait-a-la-capuche",
+"title": "Portrait à la capuche",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa sous sa capuche vert sauge, taches de rousseur et boucles rousses au premier plan.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-larche-rouge",
+"img": "lea-01-sauge-pierre-larche-rouge",
+"title": "L’arche rouge",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Le vent soulève la cape de Léa devant une arche de roche rouge ouverte sur le canyon.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-courbes-de-beton",
+"img": "lea-01-sauge-pierre-courbes-de-beton",
+"title": "Courbes de béton",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Léa suit une rampe de béton tout en courbes, un hublot géant ouvert sur les dunes derrière elle.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-le-miroir-deau",
+"img": "lea-01-sauge-pierre-le-miroir-deau",
+"title": "Le miroir d’eau",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche au bord d’un miroir d’eau où se reflètent un pavillon de béton et un ciel mauve.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-la-spirale",
+"img": "lea-01-sauge-pierre-la-spirale",
+"title": "La spirale",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Sur un escalier en spirale ouvert sur le ciel, Léa s’arrête, sa longue jupe étalée sur les marches.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-les-marches-dorees",
+"img": "lea-01-sauge-pierre-les-marches-dorees",
+"title": "Les marches dorées",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Au soleil couchant, Léa avance sur de larges marches de pierre sous une couronne de béton.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-par-dessus-lepaule",
+"img": "lea-01-sauge-pierre-par-dessus-lepaule",
+"title": "Par-dessus l’épaule",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa se retourne vers l’objectif, une mèche rousse entre les doigts et une chaîne dorée sur la hanche.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-sur-la-balustrade",
+"img": "lea-01-sauge-pierre-sur-la-balustrade",
+"title": "Sur la balustrade",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur une balustrade de pierre, Léa fixe l’objectif, les vagues et les falaises derrière elle.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-eclat-de-rire",
+"img": "lea-01-sauge-pierre-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Grand sourire et cheveux au vent, Léa avance sous une galerie d’arcades baignée de soleil.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-au-pied-de-la-colonne",
+"img": "lea-01-sauge-pierre-au-pied-de-la-colonne",
+"title": "Au pied de la colonne",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Assise contre une colonne sculptée, Léa pose dans la cour d’un ancien puits à degrés.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-la-cour-du-desert",
+"img": "lea-01-sauge-pierre-la-cour-du-desert",
+"title": "La cour du désert",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur les dalles chaudes, Léa pose devant des arches ocre ouvertes sur les dunes.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-le-jardin-dhiver",
+"img": "lea-01-sauge-pierre-le-jardin-dhiver",
+"title": "Le jardin d’hiver",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Assise contre un pilier, le menton sur la main, Léa pose dans une serre envahie de palmiers.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-les-gradins",
+"img": "lea-01-sauge-pierre-les-gradins",
+"title": "Les gradins",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée aux gradins d’un théâtre antique, Léa penche la tête dans la lumière du soir.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-la-terrasse-au-couchant",
+"img": "lea-01-sauge-pierre-la-terrasse-au-couchant",
+"title": "La terrasse au couchant",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur une terrasse de béton, Léa pose face à une mer dorée par le coucher du soleil.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-la-galerie-des-colonnes",
+"img": "lea-01-sauge-pierre-la-galerie-des-colonnes",
+"title": "La galerie des colonnes",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche le long d’une galerie à colonnes, entre ombre et soleil.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-vue-sur-les-collines",
+"img": "lea-01-sauge-pierre-vue-sur-les-collines",
+"title": "Vue sur les collines",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à une balustrade de pierre, Léa pose devant un paysage de collines.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-le-menton-dans-les-mains",
+"img": "lea-01-sauge-pierre-le-menton-dans-les-mains",
+"title": "Le menton dans les mains",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée à plat ventre sur les dalles, Léa sourit, le visage entre les mains et les talons en l’air.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-chaine-doree",
+"img": "lea-01-sauge-pierre-chaine-doree",
+"title": "Chaîne dorée",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "En plan américain sur fond clair, Léa porte l’ensemble vert sauge souligné d’une chaîne dorée à la taille.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-pres-de-la-fenetre",
+"img": "lea-01-sauge-pierre-pres-de-la-fenetre",
+"title": "Près de la fenêtre",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un bloc de béton près d’une grande fenêtre d’atelier, Léa croise ses cuissardes noires.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-contre-le-pilier",
+"img": "lea-01-sauge-pierre-contre-le-pilier",
+"title": "Contre le pilier",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à un pilier rond couleur sable, Léa pose dans une lumière douce de studio.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-sauge-pierre-lumiere-datelier",
+"img": "lea-01-sauge-pierre-lumiere-datelier",
+"title": "Lumière d’atelier",
+"shoot": "Léa 01 — Sauge & Pierre",
+"shootSlug": "lea-01-sauge-pierre",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s’avance dans un atelier vide, les carreaux de la fenêtre dessinés au sol par le soleil.",
+"aff": "",
+"date": "2026-12-30T22:48:39.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-cour-champagne-contre-la-pierre-doree",
 "img": "lea-01-cour-champagne-contre-la-pierre-doree",
 "title": "Contre la pierre dorée",
@@ -45595,6 +46075,48 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-sauge-pierre",
+"name": "Léa 01 — Sauge & Pierre",
+"photos": [
+"lea-01-sauge-pierre-sous-laqueduc",
+"lea-01-sauge-pierre-la-maison-sur-la-falaise",
+"lea-01-sauge-pierre-au-dessus-du-theatre",
+"lea-01-sauge-pierre-le-puits-de-lumiere",
+"lea-01-sauge-pierre-la-rosace",
+"lea-01-sauge-pierre-le-canyon",
+"lea-01-sauge-pierre-lescalier-de-la-serre",
+"lea-01-sauge-pierre-avant-lorage",
+"lea-01-sauge-pierre-visage-au-soleil",
+"lea-01-sauge-pierre-portrait-a-la-capuche",
+"lea-01-sauge-pierre-larche-rouge",
+"lea-01-sauge-pierre-courbes-de-beton",
+"lea-01-sauge-pierre-le-miroir-deau",
+"lea-01-sauge-pierre-la-spirale",
+"lea-01-sauge-pierre-les-marches-dorees",
+"lea-01-sauge-pierre-par-dessus-lepaule",
+"lea-01-sauge-pierre-sur-la-balustrade",
+"lea-01-sauge-pierre-eclat-de-rire",
+"lea-01-sauge-pierre-au-pied-de-la-colonne",
+"lea-01-sauge-pierre-la-cour-du-desert",
+"lea-01-sauge-pierre-le-jardin-dhiver",
+"lea-01-sauge-pierre-les-gradins",
+"lea-01-sauge-pierre-la-terrasse-au-couchant",
+"lea-01-sauge-pierre-la-galerie-des-colonnes",
+"lea-01-sauge-pierre-vue-sur-les-collines",
+"lea-01-sauge-pierre-le-menton-dans-les-mains",
+"lea-01-sauge-pierre-chaine-doree",
+"lea-01-sauge-pierre-pres-de-la-fenetre",
+"lea-01-sauge-pierre-contre-le-pilier",
+"lea-01-sauge-pierre-lumiere-datelier"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T22:48:39.000Z",
+"count": 30,
+"cover": "lea-01-sauge-pierre-sous-laqueduc"
+},
+{
 "slug": "lea-01-cour-champagne",
 "name": "Léa 01 — Cour Champagne",
 "photos": [
@@ -50314,7 +50836,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2368
+"count": 2398
 },
 {
 "name": "Vénus",
