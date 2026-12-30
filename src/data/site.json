@@ -1,6 +1,630 @@
 {
 "photos": [
 {
+"slug": "lea-01-bunny-neon-double-victoire",
+"img": "lea-01-bunny-neon-double-victoire",
+"title": "Double victoire",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, deux signes de victoire levés près de sa capuche à oreilles de lapin.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-bras-croises-sur-les-genoux",
+"img": "lea-01-bunny-neon-bras-croises-sur-les-genoux",
+"title": "Bras croisés sur les genoux",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord d'une banquette rose, les bras posés sur ses genoux repliés.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-clin-d-il",
+"img": "lea-01-bunny-neon-clin-d-il",
+"title": "Clin d'œil",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa fait un clin d'œil en soulevant une oreille de sa capuche, néons lapin en arrière-plan.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-chut",
+"img": "lea-01-bunny-neon-chut",
+"title": "Chut",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise en tailleur, Léa pose un doigt sur ses lèvres et tient une oreille de lapin de l'autre main.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-tasse-rose",
+"img": "lea-01-bunny-neon-tasse-rose",
+"title": "Tasse rose",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise en tailleur sur le tapis, une tasse rose entre les mains.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-sur-le-coussin",
+"img": "lea-01-bunny-neon-sur-le-coussin",
+"title": "Sur le coussin",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée sur un coussin moelleux, le visage entre les mains, Léa sourit à l'objectif.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-oreilles-deployees",
+"img": "lea-01-bunny-neon-oreilles-deployees",
+"title": "Oreilles déployées",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Grand sourire, Léa écarte les deux oreilles de sa capuche dans la lumière des néons roses.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-coucou",
+"img": "lea-01-bunny-neon-coucou",
+"title": "Coucou",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au milieu des coussins, Léa salue de la main en riant.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-cache-cache",
+"img": "lea-01-bunny-neon-cache-cache",
+"title": "Cache-cache",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au bord du lit, Léa joue à cacher ses yeux derrière ses oreilles de lapin.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-le-saut",
+"img": "lea-01-bunny-neon-le-saut",
+"title": "Le saut",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa bondit devant le lit, oreilles tendues à bout de bras et rire aux lèvres.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-sur-un-pied",
+"img": "lea-01-bunny-neon-sur-un-pied",
+"title": "Sur un pied",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "En équilibre sur une jambe, Léa tend un bras vers le ciel et tient une oreille de l'autre main.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-une-oreille-en-lair",
+"img": "lea-01-bunny-neon-une-oreille-en-lair",
+"title": "Une oreille en l'air",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur le tapis, Léa lève une oreille de sa capuche au-dessus de sa tête.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-accoudee-au-meuble-blanc",
+"img": "lea-01-bunny-neon-accoudee-au-meuble-blanc",
+"title": "Accoudée au meuble blanc",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Debout, chevilles croisées, Léa s'appuie sur un meuble blanc et tient une oreille de lapin.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-debout-dans-les-neons",
+"img": "lea-01-bunny-neon-debout-dans-les-neons",
+"title": "Debout dans les néons",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa debout face à l'objectif, une oreille de lapin dans chaque main.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-au-bord-du-meuble-blanc",
+"img": "lea-01-bunny-neon-au-bord-du-meuble-blanc",
+"title": "Au bord du meuble blanc",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au bord d'un meuble blanc, une main en appui, le regard posé.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-assise-au-pied-du-lit",
+"img": "lea-01-bunny-neon-assise-au-pied-du-lit",
+"title": "Assise au pied du lit",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise au pied du lit, une jambe tendue, une oreille de lapin entre les doigts.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-la-banquette",
+"img": "lea-01-bunny-neon-la-banquette",
+"title": "La banquette",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une banquette blanche, Léa prend appui sur ses deux mains et sourit.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-premier-sourire",
+"img": "lea-01-bunny-neon-premier-sourire",
+"title": "Premier sourire",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le tapis moelleux, Léa sourit, les néons lapin allumés derrière elle.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-trois-quarts",
+"img": "lea-01-bunny-neon-trois-quarts",
+"title": "Trois quarts",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa de trois quarts sur le tapis, une oreille de la capuche entre les doigts.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-appuyee-sur-le-tapis",
+"img": "lea-01-bunny-neon-appuyee-sur-le-tapis",
+"title": "Appuyée sur le tapis",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa en appui sur un bras contre les coussins roses, une oreille de lapin à la main.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-en-tailleur",
+"img": "lea-01-bunny-neon-en-tailleur",
+"title": "En tailleur",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise en tailleur, Léa tient ses deux oreilles de lapin et sourit.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-tete-penchee",
+"img": "lea-01-bunny-neon-tete-penchee",
+"title": "Tête penchée",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa assise sur le côté, la tête légèrement inclinée, dans une lumière rose et douce.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-jambes-repliees",
+"img": "lea-01-bunny-neon-jambes-repliees",
+"title": "Jambes repliées",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise jambes repliées sur le tapis, Léa effleure l'oreille de sa capuche.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-regard-malicieux",
+"img": "lea-01-bunny-neon-regard-malicieux",
+"title": "Regard malicieux",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pince une oreille de sa capuche, le regard malicieux.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-clin-d-il-sur-les-coussins",
+"img": "lea-01-bunny-neon-clin-d-il-sur-les-coussins",
+"title": "Clin d'œil sur les coussins",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée sur un coussin rose, Léa fait un clin d'œil et tire sur une oreille.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-un-coussin-sur-les-genoux",
+"img": "lea-01-bunny-neon-un-coussin-sur-les-genoux",
+"title": "Un coussin sur les genoux",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa tient ses deux oreilles de lapin, un coussin en fausse fourrure devant elle.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-parmi-les-coussins",
+"img": "lea-01-bunny-neon-parmi-les-coussins",
+"title": "Parmi les coussins",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa adossée aux gros coussins roses, une oreille de lapin entre les doigts.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-eclat-de-rire",
+"img": "lea-01-bunny-neon-eclat-de-rire",
+"title": "Éclat de rire",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la joue, Léa éclate de rire au milieu des guirlandes lumineuses.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-accroupie",
+"img": "lea-01-bunny-neon-accroupie",
+"title": "Accroupie",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accroupie sur le tapis, une main au sol, l'autre posée sur le genou.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-contre-le-lit",
+"img": "lea-01-bunny-neon-contre-le-lit",
+"title": "Contre le lit",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée contre le lit, la joue posée sur la main, Léa regarde l'objectif.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-fou-rire-sur-le-lit",
+"img": "lea-01-bunny-neon-fou-rire-sur-le-lit",
+"title": "Fou rire sur le lit",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le lit, jambes repliées, Léa rit en jouant avec ses oreilles de lapin.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-accoudee-aux-oreillers",
+"img": "lea-01-bunny-neon-accoudee-aux-oreillers",
+"title": "Accoudée aux oreillers",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée aux oreillers du lit, la tempe posée contre la main.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-mains-dans-les-oreilles",
+"img": "lea-01-bunny-neon-mains-dans-les-oreilles",
+"title": "Mains dans les oreilles",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Installée sur le lit, Léa relève les oreilles de sa capuche des deux mains.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-le-pouf-moelleux",
+"img": "lea-01-bunny-neon-le-pouf-moelleux",
+"title": "Le pouf moelleux",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Pelotonnée sur un pouf en fausse fourrure, Léa pose la tête sur ses genoux.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-meche-entre-les-doigts",
+"img": "lea-01-bunny-neon-meche-entre-les-doigts",
+"title": "Mèche entre les doigts",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "À demi allongée sur les coussins, Léa enroule une mèche rousse autour de ses doigts.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-songeuse",
+"img": "lea-01-bunny-neon-songeuse",
+"title": "Songeuse",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Un bras posé sur le bord du lit, Léa se tient songeuse dans la lumière douce.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-lumiere-de-fenetre",
+"img": "lea-01-bunny-neon-lumiere-de-fenetre",
+"title": "Lumière de fenêtre",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur le lit devant la fenêtre, Léa tient une oreille de sa capuche.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-appuyee-sur-les-coussins",
+"img": "lea-01-bunny-neon-appuyee-sur-les-coussins",
+"title": "Appuyée sur les coussins",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "Léa accoudée à une pile de coussins roses, la main près du visage.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
+"slug": "lea-01-bunny-neon-clin-d-il-au-creux-des-oreillers",
+"img": "lea-01-bunny-neon-clin-d-il-au-creux-des-oreillers",
+"title": "Clin d'œil au creux des oreillers",
+"shoot": "Léa 01 — Bunny Neon",
+"shootSlug": "lea-01-bunny-neon",
+"models": [
+"Léa 01"
+],
+"desc": "La joue dans la main, Léa fait un clin d'œil au creux des oreillers.",
+"aff": "",
+"date": "2026-12-30T12:06:43.000Z",
+"w": 864,
+"h": 1152,
+"priv": "lea-01-bunny-neon-collection-privee"
+},
+{
 "slug": "lea-01-golden-garden-eclat-de-rire-dans-lallee",
 "img": "lea-01-golden-garden-eclat-de-rire-dans-lallee",
 "title": "Éclat de rire dans l'allée",
@@ -39723,6 +40347,57 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-bunny-neon",
+"name": "Léa 01 — Bunny Neon",
+"photos": [
+"lea-01-bunny-neon-double-victoire",
+"lea-01-bunny-neon-bras-croises-sur-les-genoux",
+"lea-01-bunny-neon-clin-d-il",
+"lea-01-bunny-neon-chut",
+"lea-01-bunny-neon-tasse-rose",
+"lea-01-bunny-neon-sur-le-coussin",
+"lea-01-bunny-neon-oreilles-deployees",
+"lea-01-bunny-neon-coucou",
+"lea-01-bunny-neon-cache-cache",
+"lea-01-bunny-neon-le-saut",
+"lea-01-bunny-neon-sur-un-pied",
+"lea-01-bunny-neon-une-oreille-en-lair",
+"lea-01-bunny-neon-accoudee-au-meuble-blanc",
+"lea-01-bunny-neon-debout-dans-les-neons",
+"lea-01-bunny-neon-au-bord-du-meuble-blanc",
+"lea-01-bunny-neon-assise-au-pied-du-lit",
+"lea-01-bunny-neon-la-banquette",
+"lea-01-bunny-neon-premier-sourire",
+"lea-01-bunny-neon-trois-quarts",
+"lea-01-bunny-neon-appuyee-sur-le-tapis",
+"lea-01-bunny-neon-en-tailleur",
+"lea-01-bunny-neon-tete-penchee",
+"lea-01-bunny-neon-jambes-repliees",
+"lea-01-bunny-neon-regard-malicieux",
+"lea-01-bunny-neon-clin-d-il-sur-les-coussins",
+"lea-01-bunny-neon-un-coussin-sur-les-genoux",
+"lea-01-bunny-neon-parmi-les-coussins",
+"lea-01-bunny-neon-eclat-de-rire",
+"lea-01-bunny-neon-accroupie",
+"lea-01-bunny-neon-contre-le-lit",
+"lea-01-bunny-neon-fou-rire-sur-le-lit",
+"lea-01-bunny-neon-accoudee-aux-oreillers",
+"lea-01-bunny-neon-mains-dans-les-oreilles",
+"lea-01-bunny-neon-le-pouf-moelleux",
+"lea-01-bunny-neon-meche-entre-les-doigts",
+"lea-01-bunny-neon-songeuse",
+"lea-01-bunny-neon-lumiere-de-fenetre",
+"lea-01-bunny-neon-appuyee-sur-les-coussins",
+"lea-01-bunny-neon-clin-d-il-au-creux-des-oreillers"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T12:06:43.000Z",
+"count": 39,
+"cover": "lea-01-bunny-neon-double-victoire"
+},
+{
 "slug": "lea-01-golden-garden",
 "name": "Léa 01 — Golden Garden",
 "photos": [
@@ -43931,7 +44606,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2001
+"count": 2040
 },
 {
 "name": "Vénus",
@@ -44319,6 +44994,10 @@
 {
 "slug": "lea-01-denim-crochet-collection-privee",
 "name": "Léa 01 — Denim & Crochet · Collection privée"
+},
+{
+"slug": "lea-01-bunny-neon-collection-privee",
+"name": "Léa 01 — Bunny Neon · Collection privée"
 }
 ],
 "tipeee": "https://fr.tipeee.com/lejournaldelea/",
