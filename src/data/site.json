@@ -1,6 +1,806 @@
 {
 "photos": [
 {
+"slug": "lea-01-desert-rouge-larche-de-gres",
+"img": "lea-01-desert-rouge-larche-de-gres",
+"title": "L’arche de grès",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sous une grande arche de pierre rouge, Léa se tient pieds nus, le soleil perçant juste derrière la roche.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-crepuscule-sur-les-dunes",
+"img": "lea-01-desert-rouge-crepuscule-sur-les-dunes",
+"title": "Crépuscule sur les dunes",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Perchée sur un rocher, Léa regarde l’horizon tandis que le ciel vire au rose au-dessus des dunes.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-danse-de-sable",
+"img": "lea-01-desert-rouge-danse-de-sable",
+"title": "Danse de sable",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Les bras ouverts, Léa avance sur la crête de la dune en soulevant un nuage de sable doré.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-de-dos-au-soleil-couchant",
+"img": "lea-01-desert-rouge-de-dos-au-soleil-couchant",
+"title": "De dos au soleil couchant",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "De dos face aux dunes, Léa se retourne par-dessus l’épaule, le lien bordeaux de son haut noué dans la nuque.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-le-ruban-bordeaux",
+"img": "lea-01-desert-rouge-le-ruban-bordeaux",
+"title": "Le ruban bordeaux",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait face à l’objectif, un ruban bordeaux noué au cou et un bijou en croissant de lune sous le corsage brodé.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-sur-la-crete",
+"img": "lea-01-desert-rouge-sur-la-crete",
+"title": "Sur la crête",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Vue d’en haut, Léa remonte la ligne de crête d’une dune, ses empreintes derrière elle.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-petite-silhouette-grand-desert",
+"img": "lea-01-desert-rouge-petite-silhouette-grand-desert",
+"title": "Petite silhouette, grand désert",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Minuscule au milieu des dunes rouges, Léa marche seule entre les falaises de grès.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-lalcove-de-pierre",
+"img": "lea-01-desert-rouge-lalcove-de-pierre",
+"title": "L’alcôve de pierre",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise dans une alcôve de roche rouge, une main posée sur la pierre, Léa profite du dernier rayon de soleil.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-le-soleil-dans-les-boucles",
+"img": "lea-01-desert-rouge-le-soleil-dans-les-boucles",
+"title": "Le soleil dans les boucles",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Le soleil se couche juste derrière Léa et allume le contour de ses boucles rousses.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-au-bord-du-canyon",
+"img": "lea-01-desert-rouge-au-bord-du-canyon",
+"title": "Au bord du canyon",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur une dalle de roche, Léa pose devant un canyon immense noyé dans la brume du soir.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-rayons-sur-la-vallee",
+"img": "lea-01-desert-rouge-rayons-sur-la-vallee",
+"title": "Rayons sur la vallée",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée aux rochers, Léa pose sous un ciel chargé d’où tombent de longs rayons de lumière.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-lheure-violette",
+"img": "lea-01-desert-rouge-lheure-violette",
+"title": "L’heure violette",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Le ciel passe du orange au violet derrière Léa, debout pieds nus dans le sable qui refroidit.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-sourire-dans-le-vent",
+"img": "lea-01-desert-rouge-sourire-dans-le-vent",
+"title": "Sourire dans le vent",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche dans le sable en souriant, les bras écartés et un pan de tissu au vent.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-sentinelle-des-sables",
+"img": "lea-01-desert-rouge-sentinelle-des-sables",
+"title": "Sentinelle des sables",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "En contre-plongée, Léa se tient bien campée dans le sable, une falaise ocre derrière elle.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-premiers-pas-dans-le-sable",
+"img": "lea-01-desert-rouge-premiers-pas-dans-le-sable",
+"title": "Premiers pas dans le sable",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Debout face à l’objectif, Léa porte un sarouel en lin brodé de bordeaux au milieu du désert rouge.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-poussiere-dor",
+"img": "lea-01-desert-rouge-poussiere-dor",
+"title": "Poussière d’or",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance sur la piste de sable, la poussière dorée en suspens au pied des grands rochers.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-contre-jour-du-matin",
+"img": "lea-01-desert-rouge-contre-jour-du-matin",
+"title": "Contre-jour du matin",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Le soleil passe entre deux falaises et baigne Léa d’une lumière pâle alors qu’elle marche vers nous.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-la-ligne-dombre",
+"img": "lea-01-desert-rouge-la-ligne-dombre",
+"title": "La ligne d’ombre",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Sur l’arête d’une dune, Léa pose entre le versant éclairé et le versant à l’ombre.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-lombre-sur-la-paroi",
+"img": "lea-01-desert-rouge-lombre-sur-la-paroi",
+"title": "L’ombre sur la paroi",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Dos à la roche chaude, Léa laisse son ombre se découper nettement sur la paroi rouge.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-la-main-sur-la-roche",
+"img": "lea-01-desert-rouge-la-main-sur-la-roche",
+"title": "La main sur la roche",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Une main contre la paroi sculptée par le vent, Léa regarde l’objectif, l’air calme.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-regard-au-loin",
+"img": "lea-01-desert-rouge-regard-au-loin",
+"title": "Regard au loin",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur un rocher, Léa tourne la tête vers la vallée, les boucles tombant dans le dos.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-assise-dans-les-rochers",
+"img": "lea-01-desert-rouge-assise-dans-les-rochers",
+"title": "Assise dans les rochers",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Vue de haut, Léa est assise entre les rochers roses et le sable ridé.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-marche-au-soleil",
+"img": "lea-01-desert-rouge-marche-au-soleil",
+"title": "Marche au soleil",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa marche droit vers l’objectif sur le sable clair, son ombre étirée à côté d’elle.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-au-pied-de-la-falaise",
+"img": "lea-01-desert-rouge-au-pied-de-la-falaise",
+"title": "Au pied de la falaise",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Au loin, Léa paraît toute petite au pied d’une immense falaise de grès rouge.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-le-cirque-de-pierre",
+"img": "lea-01-desert-rouge-le-cirque-de-pierre",
+"title": "Le cirque de pierre",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Debout au fond d’un cirque rocheux, Léa est entourée de parois rouges baignées de lumière.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-la-vallee-des-mesas",
+"img": "lea-01-desert-rouge-la-vallee-des-mesas",
+"title": "La vallée des mesas",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose devant les grands plateaux rouges, dans la lumière douce de la fin d’après-midi.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-lumiere-rouge",
+"img": "lea-01-desert-rouge-lumiere-rouge",
+"title": "Lumière rouge",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait baigné d’une lumière rouge intense, les taches de rousseur de Léa bien visibles.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-une-main-dans-les-boucles",
+"img": "lea-01-desert-rouge-une-main-dans-les-boucles",
+"title": "Une main dans les boucles",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa effleure sa joue du bout des doigts, les dunes floues derrière elle.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-par-dessus-lepaule",
+"img": "lea-01-desert-rouge-par-dessus-lepaule",
+"title": "Par-dessus l’épaule",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts dos, Léa tourne le visage vers l’objectif, ses boucles couvrant l’épaule.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-le-medaillon",
+"img": "lea-01-desert-rouge-le-medaillon",
+"title": "Le médaillon",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts, Léa porte un médaillon ancien en bronze sur sa peau claire.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-le-menton-leve",
+"img": "lea-01-desert-rouge-le-menton-leve",
+"title": "Le menton levé",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à la roche, le menton un peu relevé, Léa fixe l’objectif avec assurance.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-taches-de-rousseur",
+"img": "lea-01-desert-rouge-taches-de-rousseur",
+"title": "Taches de rousseur",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Gros plan sur le visage de Léa, ses taches de rousseur et ses yeux clairs dans le soleil du soir.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-regard-clair",
+"img": "lea-01-desert-rouge-regard-clair",
+"title": "Regard clair",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré, une mèche rousse sur le front et le regard droit dans l’objectif.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-halo-cuivre",
+"img": "lea-01-desert-rouge-halo-cuivre",
+"title": "Halo cuivré",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Le contre-jour dessine un halo cuivré autour des boucles de Léa, le visage dans une lumière douce.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-lumiere-pale",
+"img": "lea-01-desert-rouge-lumiere-pale",
+"title": "Lumière pâle",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait doux sur fond de dunes claires, presque blanches de soleil.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-a-lombre-des-rochers",
+"img": "lea-01-desert-rouge-a-lombre-des-rochers",
+"title": "À l’ombre des rochers",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "À l’abri des rochers sombres, Léa garde un regard tranquille, le bijou grenat au centre du corsage.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-la-brise-du-canyon",
+"img": "lea-01-desert-rouge-la-brise-du-canyon",
+"title": "La brise du canyon",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Quelques mèches s’échappent dans la brise, Léa pose devant les parois du canyon.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-les-bras-croises",
+"img": "lea-01-desert-rouge-les-bras-croises",
+"title": "Les bras croisés",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Un bras replié sur la taille, Léa se tient dans la plaine désertique en fin de journée.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-broderies-et-lacets",
+"img": "lea-01-desert-rouge-broderies-et-lacets",
+"title": "Broderies et lacets",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Un cadrage à la taille qui montre les broderies bordeaux et les lacets croisés du haut.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-avant-le-depart",
+"img": "lea-01-desert-rouge-avant-le-depart",
+"title": "Avant le départ",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Appuyée à une table en bois près de la fenêtre, Léa pose à l’atelier avant de partir pour le désert.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-premier-tour-sur-soi",
+"img": "lea-01-desert-rouge-premier-tour-sur-soi",
+"title": "Premier tour sur soi",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "En studio, Léa tourne sur elle-même en souriant, les cordons perlés du sarouel volent.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-le-sarouel-deploye",
+"img": "lea-01-desert-rouge-le-sarouel-deploye",
+"title": "Le sarouel déployé",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa écarte le tissu ample du sarouel d’une main et rit, pieds nus sur le parquet.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-contre-le-mur-clair",
+"img": "lea-01-desert-rouge-contre-le-mur-clair",
+"title": "Contre le mur clair",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée à un mur de plâtre, Léa sourit dans un rectangle de soleil.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-assise-sur-la-natte",
+"img": "lea-01-desert-rouge-assise-sur-la-natte",
+"title": "Assise sur la natte",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une natte tressée, un bras posé sur le genou, Léa pose devant une toile de lin.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-sur-le-tabouret",
+"img": "lea-01-desert-rouge-sur-le-tabouret",
+"title": "Sur le tabouret",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Penchée en avant sur un tabouret de bois, les mains jointes, Léa regarde l’objectif.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-au-sol-du-studio",
+"img": "lea-01-desert-rouge-au-sol-du-studio",
+"title": "Au sol du studio",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au sol, appuyée sur une main, Léa pose sur un fond gris très simple.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-les-mains-a-la-ceinture",
+"img": "lea-01-desert-rouge-les-mains-a-la-ceinture",
+"title": "Les mains à la ceinture",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Les doigts sur la ceinture tressée, Léa montre les perles et les médaillons de la tenue.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-le-dos-lace",
+"img": "lea-01-desert-rouge-le-dos-lace",
+"title": "Le dos lacé",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "De dos en studio, Léa se retourne et laisse voir les lacets croisés et le nœud de la nuque.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-la-tenue-pieds-nus",
+"img": "lea-01-desert-rouge-la-tenue-pieds-nus",
+"title": "La tenue, pieds nus",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Pose simple en pied devant une toile beige, pour voir la tenue en entier.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-desert-rouge-la-tenue-en-sandales",
+"img": "lea-01-desert-rouge-la-tenue-en-sandales",
+"title": "La tenue, en sandales",
+"shoot": "Léa 01 — Désert Rouge",
+"shootSlug": "lea-01-desert-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "La même tenue avec des sandales de cuir, dans une lumière de fin de journée.",
+"aff": "",
+"date": "2026-12-30T20:58:03.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
 "slug": "lea-01-portraits-cuivres-le-pull-creme",
 "img": "lea-01-portraits-cuivres-le-pull-creme",
 "title": "Le pull crème",
@@ -41275,6 +42075,68 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-desert-rouge",
+"name": "Léa 01 — Désert Rouge",
+"photos": [
+"lea-01-desert-rouge-larche-de-gres",
+"lea-01-desert-rouge-crepuscule-sur-les-dunes",
+"lea-01-desert-rouge-danse-de-sable",
+"lea-01-desert-rouge-de-dos-au-soleil-couchant",
+"lea-01-desert-rouge-le-ruban-bordeaux",
+"lea-01-desert-rouge-sur-la-crete",
+"lea-01-desert-rouge-petite-silhouette-grand-desert",
+"lea-01-desert-rouge-lalcove-de-pierre",
+"lea-01-desert-rouge-le-soleil-dans-les-boucles",
+"lea-01-desert-rouge-au-bord-du-canyon",
+"lea-01-desert-rouge-rayons-sur-la-vallee",
+"lea-01-desert-rouge-lheure-violette",
+"lea-01-desert-rouge-sourire-dans-le-vent",
+"lea-01-desert-rouge-sentinelle-des-sables",
+"lea-01-desert-rouge-premiers-pas-dans-le-sable",
+"lea-01-desert-rouge-poussiere-dor",
+"lea-01-desert-rouge-contre-jour-du-matin",
+"lea-01-desert-rouge-la-ligne-dombre",
+"lea-01-desert-rouge-lombre-sur-la-paroi",
+"lea-01-desert-rouge-la-main-sur-la-roche",
+"lea-01-desert-rouge-regard-au-loin",
+"lea-01-desert-rouge-assise-dans-les-rochers",
+"lea-01-desert-rouge-marche-au-soleil",
+"lea-01-desert-rouge-au-pied-de-la-falaise",
+"lea-01-desert-rouge-le-cirque-de-pierre",
+"lea-01-desert-rouge-la-vallee-des-mesas",
+"lea-01-desert-rouge-lumiere-rouge",
+"lea-01-desert-rouge-une-main-dans-les-boucles",
+"lea-01-desert-rouge-par-dessus-lepaule",
+"lea-01-desert-rouge-le-medaillon",
+"lea-01-desert-rouge-le-menton-leve",
+"lea-01-desert-rouge-taches-de-rousseur",
+"lea-01-desert-rouge-regard-clair",
+"lea-01-desert-rouge-halo-cuivre",
+"lea-01-desert-rouge-lumiere-pale",
+"lea-01-desert-rouge-a-lombre-des-rochers",
+"lea-01-desert-rouge-la-brise-du-canyon",
+"lea-01-desert-rouge-les-bras-croises",
+"lea-01-desert-rouge-broderies-et-lacets",
+"lea-01-desert-rouge-avant-le-depart",
+"lea-01-desert-rouge-premier-tour-sur-soi",
+"lea-01-desert-rouge-le-sarouel-deploye",
+"lea-01-desert-rouge-contre-le-mur-clair",
+"lea-01-desert-rouge-assise-sur-la-natte",
+"lea-01-desert-rouge-sur-le-tabouret",
+"lea-01-desert-rouge-au-sol-du-studio",
+"lea-01-desert-rouge-les-mains-a-la-ceinture",
+"lea-01-desert-rouge-le-dos-lace",
+"lea-01-desert-rouge-la-tenue-pieds-nus",
+"lea-01-desert-rouge-la-tenue-en-sandales"
+],
+"models": [
+"Léa 01"
+],
+"date": "2026-12-30T20:58:03.000Z",
+"count": 50,
+"cover": "lea-01-desert-rouge-larche-de-gres"
+},
+{
 "slug": "lea-01-portraits-cuivres",
 "name": "Léa 01 — Portraits Cuivrés",
 "photos": [
@@ -45652,7 +46514,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2098
+"count": 2148
 },
 {
 "name": "Vénus",
