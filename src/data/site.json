@@ -1,6 +1,678 @@
 {
 "photos": [
 {
+"slug": "lea-01-escalier-rouge-sourire-sur-les-marches",
+"img": "lea-01-escalier-rouge-sourire-sur-les-marches",
+"title": "Sourire sur les marches",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur l’escalier, les mains jointes sous le menton, Léa sourit dans la lumière rouge, son sac noir posé à côté d’elle.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-portrait-au-sac-noir",
+"img": "lea-01-escalier-rouge-portrait-au-sac-noir",
+"title": "Portrait au sac noir",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "De profil contre le mur de béton, Léa tourne le regard vers l’objectif, chemise blanche retroussée et sac noir au creux du bras.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-la-descente",
+"img": "lea-01-escalier-rouge-la-descente",
+"title": "La descente",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend les marches lumineuses une main sur la rampe, chemise blanche et jupe plissée noire.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-le-sac-a-lepaule",
+"img": "lea-01-escalier-rouge-le-sac-a-lepaule",
+"title": "Le sac à l’épaule",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Le sac glissé à l’épaule et la main sur la rampe, Léa incline la tête au milieu de l’escalier rouge.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-contre-le-mur-de-beton",
+"img": "lea-01-escalier-rouge-contre-le-mur-de-beton",
+"title": "Contre le mur de béton",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Adossée au mur de béton, une main sur la hanche, Léa pose le long des marches soulignées de néons.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-accroupie-songeuse",
+"img": "lea-01-escalier-rouge-accroupie-songeuse",
+"title": "Accroupie, songeuse",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie au bas de l’escalier, le menton posé sur la main, Léa fixe l’objectif sous le néon rouge.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-un-genou-au-sol",
+"img": "lea-01-escalier-rouge-un-genou-au-sol",
+"title": "Un genou au sol",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou à terre et la main dans les cheveux, Léa prend appui sur la marche, son sac noir à ses pieds.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-une-main-sur-la-rampe",
+"img": "lea-01-escalier-rouge-une-main-sur-la-rampe",
+"title": "Une main sur la rampe",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Debout sur les marches, Léa s’appuie d’une main à la rampe et laisse pendre son sac noir de l’autre.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-jambes-croisees",
+"img": "lea-01-escalier-rouge-jambes-croisees",
+"title": "Jambes croisées",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise de trois quarts, jambes croisées, Léa replace une boucle rousse derrière son oreille.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-assise-de-cote",
+"img": "lea-01-escalier-rouge-assise-de-cote",
+"title": "Assise de côté",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Installée de côté sur une marche, une main posée derrière elle, Léa étend une jambe vers le bas de l’escalier.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-au-coeur-de-lescalier",
+"img": "lea-01-escalier-rouge-au-coeur-de-lescalier",
+"title": "Au cœur de l’escalier",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise au milieu des lignes de néon, Léa pose une main sur le genou, escarpins noirs et sac à côté d’elle.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-profil-en-rouge",
+"img": "lea-01-escalier-rouge-profil-en-rouge",
+"title": "Profil en rouge",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "De profil, la main sur la rampe, Léa regarde au loin dans le halo rouge de la cage d’escalier.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-une-boucle-entre-les-doigts",
+"img": "lea-01-escalier-rouge-une-boucle-entre-les-doigts",
+"title": "Une boucle entre les doigts",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans ses boucles rousses, l’autre tenant le sac noir, Léa s’avance vers le bas des marches.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-penchee-vers-lobjectif",
+"img": "lea-01-escalier-rouge-penchee-vers-lobjectif",
+"title": "Penchée vers l’objectif",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une marche, les bras croisés sur les genoux, Léa se penche vers l’objectif, le regard posé.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-la-jambe-tendue",
+"img": "lea-01-escalier-rouge-la-jambe-tendue",
+"title": "La jambe tendue",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise près de la rampe, Léa étend une longue jambe sur les marches, l’autre repliée, le bras appuyé au mur.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-la-main-sur-la-hanche",
+"img": "lea-01-escalier-rouge-la-main-sur-la-hanche",
+"title": "La main sur la hanche",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la hanche, l’autre sur la rampe, Léa marque l’arrêt sur la dernière marche.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-les-bras-sur-les-genoux",
+"img": "lea-01-escalier-rouge-les-bras-sur-les-genoux",
+"title": "Les bras sur les genoux",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa se repose sur les marches, les avant-bras posés sur les genoux, le visage éclairé de face.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-face-au-neon",
+"img": "lea-01-escalier-rouge-face-au-neon",
+"title": "Face au néon",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Campée sur ses talons au bas de l’escalier, Léa fait face à l’objectif sous une barre de néon rouge.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-la-main-dans-les-cheveux",
+"img": "lea-01-escalier-rouge-la-main-dans-les-cheveux",
+"title": "La main dans les cheveux",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Une main dans les cheveux et l’autre sur la rampe, Léa croise les jambes au milieu des marches.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-sur-le-bloc-de-beton",
+"img": "lea-01-escalier-rouge-sur-le-bloc-de-beton",
+"title": "Sur le bloc de béton",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Perchée sur un bloc de béton brut, Léa laisse pendre une jambe devant l’escalier illuminé.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-le-sac-a-ses-pieds",
+"img": "lea-01-escalier-rouge-le-sac-a-ses-pieds",
+"title": "Le sac à ses pieds",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur les marches, le sac noir devant elle, Léa incline la tête, une main posée sur le genou.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-arret-sur-la-derniere-marche",
+"img": "lea-01-escalier-rouge-arret-sur-la-derniere-marche",
+"title": "Arrêt sur la dernière marche",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "La main relevée dans ses boucles, Léa s’arrête au bas de l’escalier, son sac noir à bout de bras.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-un-pas-suspendu",
+"img": "lea-01-escalier-rouge-un-pas-suspendu",
+"title": "Un pas suspendu",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Un genou relevé et la main sur la rampe, Léa suspend son pas au-dessus des marches rouges.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-pause-sur-les-marches",
+"img": "lea-01-escalier-rouge-pause-sur-les-marches",
+"title": "Pause sur les marches",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Mains jointes sur le genou et jambes allongées, Léa fait une pause au bas de l’escalier.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-la-main-au-col",
+"img": "lea-01-escalier-rouge-la-main-au-col",
+"title": "La main au col",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Les doigts posés sur le col de sa chemise blanche, Léa avance, le sac noir à la main.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-une-meche-au-passage",
+"img": "lea-01-escalier-rouge-une-meche-au-passage",
+"title": "Une mèche au passage",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa joue avec une mèche rousse, le sac au pli du coude et une jambe fléchie.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-la-nuque-degagee",
+"img": "lea-01-escalier-rouge-la-nuque-degagee",
+"title": "La nuque dégagée",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Une main derrière la nuque, Léa pose bien droite sur les marches, jupe plissée noire et escarpins.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-le-sac-pose",
+"img": "lea-01-escalier-rouge-le-sac-pose",
+"title": "Le sac posé",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Jambes croisées et bras légèrement ouverts, Léa a laissé son sac noir sur la marche.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-le-bras-leve",
+"img": "lea-01-escalier-rouge-le-bras-leve",
+"title": "Le bras levé",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Accroupie sur un palier de béton, Léa lève un bras vers le néon rouge, dans une pose très graphique.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-a-genoux-au-bas-des-marches",
+"img": "lea-01-escalier-rouge-a-genoux-au-bas-des-marches",
+"title": "À genoux au bas des marches",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "À genoux, le dos droit et les mains sur les cuisses, Léa fixe l’objectif dans l’axe de l’escalier.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-sandales-a-bride",
+"img": "lea-01-escalier-rouge-sandales-a-bride",
+"title": "Sandales à bride",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Changement de chaussures : Léa pose assise, bras croisés sur le genou, en sandales noires à bride.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-regard-droit",
+"img": "lea-01-escalier-rouge-regard-droit",
+"title": "Regard droit",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa descend une marche, la main sur la rampe, le regard planté dans l’objectif.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-entre-les-deux-rampes",
+"img": "lea-01-escalier-rouge-entre-les-deux-rampes",
+"title": "Entre les deux rampes",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Centrée entre les murs rouges, Léa descend l’escalier, une main sur la rampe et le sac dans l’autre.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-le-talon-sur-la-rampe",
+"img": "lea-01-escalier-rouge-le-talon-sur-la-rampe",
+"title": "Le talon sur la rampe",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa pose un talon sur la rampe, le coude sur le genou, dans une pose d’équilibre.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-a-fleur-de-marche",
+"img": "lea-01-escalier-rouge-a-fleur-de-marche",
+"title": "À fleur de marche",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa s’étire de profil sur une marche, les bras tendus devant elle, au milieu des lignes de néon.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-par-dessus-lepaule",
+"img": "lea-01-escalier-rouge-par-dessus-lepaule",
+"title": "Par-dessus l’épaule",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "En remontant l’escalier, Léa se retourne et lance un regard par-dessus l’épaule.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-trois-quarts-dos",
+"img": "lea-01-escalier-rouge-trois-quarts-dos",
+"title": "Trois quarts dos",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "De trois quarts dos, la main sur la rampe, Léa marque un temps d’arrêt et tourne la tête.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-elle-se-retourne",
+"img": "lea-01-escalier-rouge-elle-se-retourne",
+"title": "Elle se retourne",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Un talon levé sur la marche suivante, Léa se retourne vers l’objectif.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-en-remontant",
+"img": "lea-01-escalier-rouge-en-remontant",
+"title": "En remontant",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "Léa remonte les marches lumineuses, le sac noir à la main, et jette un dernier regard en arrière.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-a-mi-hauteur",
+"img": "lea-01-escalier-rouge-a-mi-hauteur",
+"title": "À mi-hauteur",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "À mi-hauteur de l’escalier, Léa se tient de profil, la main sur la rampe, le visage tourné vers nous.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 864,
+"h": 1152,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-un-dernier-regard",
+"img": "lea-01-escalier-rouge-un-dernier-regard",
+"title": "Un dernier regard",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "La main sur la rampe et le pas déjà engagé, Léa se retourne une dernière fois.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
+"slug": "lea-01-escalier-rouge-vers-la-sortie",
+"img": "lea-01-escalier-rouge-vers-la-sortie",
+"title": "Vers la sortie",
+"shoot": "Léa 01 — Escalier Rouge",
+"shootSlug": "lea-01-escalier-rouge",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, ses longues boucles rousses sur la chemise blanche, Léa remonte vers la sortie.",
+"aff": "",
+"date": "2027-01-01T23:50:25.000Z",
+"w": 756,
+"h": 1344,
+"priv": ""
+},
+{
 "slug": "lea-01-sauge-pierre-sous-laqueduc",
 "img": "lea-01-sauge-pierre-sous-laqueduc",
 "title": "Sous l’aqueduc",
@@ -46075,6 +46747,60 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-escalier-rouge",
+"name": "Léa 01 — Escalier Rouge",
+"photos": [
+"lea-01-escalier-rouge-sourire-sur-les-marches",
+"lea-01-escalier-rouge-portrait-au-sac-noir",
+"lea-01-escalier-rouge-la-descente",
+"lea-01-escalier-rouge-le-sac-a-lepaule",
+"lea-01-escalier-rouge-contre-le-mur-de-beton",
+"lea-01-escalier-rouge-accroupie-songeuse",
+"lea-01-escalier-rouge-un-genou-au-sol",
+"lea-01-escalier-rouge-une-main-sur-la-rampe",
+"lea-01-escalier-rouge-jambes-croisees",
+"lea-01-escalier-rouge-assise-de-cote",
+"lea-01-escalier-rouge-au-coeur-de-lescalier",
+"lea-01-escalier-rouge-profil-en-rouge",
+"lea-01-escalier-rouge-une-boucle-entre-les-doigts",
+"lea-01-escalier-rouge-penchee-vers-lobjectif",
+"lea-01-escalier-rouge-la-jambe-tendue",
+"lea-01-escalier-rouge-la-main-sur-la-hanche",
+"lea-01-escalier-rouge-les-bras-sur-les-genoux",
+"lea-01-escalier-rouge-face-au-neon",
+"lea-01-escalier-rouge-la-main-dans-les-cheveux",
+"lea-01-escalier-rouge-sur-le-bloc-de-beton",
+"lea-01-escalier-rouge-le-sac-a-ses-pieds",
+"lea-01-escalier-rouge-arret-sur-la-derniere-marche",
+"lea-01-escalier-rouge-un-pas-suspendu",
+"lea-01-escalier-rouge-pause-sur-les-marches",
+"lea-01-escalier-rouge-la-main-au-col",
+"lea-01-escalier-rouge-une-meche-au-passage",
+"lea-01-escalier-rouge-la-nuque-degagee",
+"lea-01-escalier-rouge-le-sac-pose",
+"lea-01-escalier-rouge-le-bras-leve",
+"lea-01-escalier-rouge-a-genoux-au-bas-des-marches",
+"lea-01-escalier-rouge-sandales-a-bride",
+"lea-01-escalier-rouge-regard-droit",
+"lea-01-escalier-rouge-entre-les-deux-rampes",
+"lea-01-escalier-rouge-le-talon-sur-la-rampe",
+"lea-01-escalier-rouge-a-fleur-de-marche",
+"lea-01-escalier-rouge-par-dessus-lepaule",
+"lea-01-escalier-rouge-trois-quarts-dos",
+"lea-01-escalier-rouge-elle-se-retourne",
+"lea-01-escalier-rouge-en-remontant",
+"lea-01-escalier-rouge-a-mi-hauteur",
+"lea-01-escalier-rouge-un-dernier-regard",
+"lea-01-escalier-rouge-vers-la-sortie"
+],
+"models": [
+"Léa 01"
+],
+"date": "2027-01-01T23:50:25.000Z",
+"count": 42,
+"cover": "lea-01-escalier-rouge-sourire-sur-les-marches"
+},
+{
 "slug": "lea-01-sauge-pierre",
 "name": "Léa 01 — Sauge & Pierre",
 "photos": [
@@ -50836,7 +51562,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2398
+"count": 2440
 },
 {
 "name": "Vénus",
