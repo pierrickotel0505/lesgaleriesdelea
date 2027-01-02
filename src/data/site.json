@@ -1,6 +1,358 @@
 {
 "photos": [
 {
+"slug": "lea-01-rubans-sculpturaux-rubans-au-vent",
+"img": "lea-01-rubans-sculpturaux-rubans-au-vent",
+"title": "Rubans au vent",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Un pied en avant sous la voûte ajourée, Léa déploie les longs rubans ivoire de sa robe dans le soleil.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-la-cambrure",
+"img": "lea-01-rubans-sculpturaux-la-cambrure",
+"title": "La cambrure",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Accrochée à la paroi sculptée, Léa se penche en arrière, ses boucles rousses tombant dans la lumière dorée.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-sous-la-grande-voute",
+"img": "lea-01-rubans-sculpturaux-sous-la-grande-voute",
+"title": "Sous la grande voûte",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Silhouette au centre d’une immense voûte alvéolée, Léa laisse sa robe de rubans s’étaler sur le sol.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-dans-le-cercle",
+"img": "lea-01-rubans-sculpturaux-dans-le-cercle",
+"title": "Dans le cercle",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Assise dans une ouverture ronde de la structure blanche, Léa tend un voile léger à bout de bras.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-en-apesanteur",
+"img": "lea-01-rubans-sculpturaux-en-apesanteur",
+"title": "En apesanteur",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus, les bras ouverts, Léa semble flotter au-dessus du sol dans le tunnel de dentelle minérale.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-taches-de-rousseur-et-rubans",
+"img": "lea-01-rubans-sculpturaux-taches-de-rousseur-et-rubans",
+"title": "Taches de rousseur et rubans",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait serré de Léa, la main posée sur la paroi, le regard clair au-dessus de son col en rubans tressés.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-suspendue",
+"img": "lea-01-rubans-sculpturaux-suspendue",
+"title": "Suspendue",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Un bras accroché à la structure, une jambe repliée, Léa se laisse porter par le mur sculpté.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-au-creux-de-la-spirale",
+"img": "lea-01-rubans-sculpturaux-au-creux-de-la-spirale",
+"title": "Au creux de la spirale",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Allongée au creux d’une spirale de béton clair, un bras au-dessus de la tête, Léa se repose dans la lumière.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-larche-au-couchant",
+"img": "lea-01-rubans-sculpturaux-larche-au-couchant",
+"title": "L’arche au couchant",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Devant une arche ouverte sur un ciel doré, le vent emporte les boucles et les rubans de Léa.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-regard-dans-la-dentelle",
+"img": "lea-01-rubans-sculpturaux-regard-dans-la-dentelle",
+"title": "Regard dans la dentelle",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa fixe l’objectif, les rubans de sa jupe déployés devant le mur ajouré baigné de lumière.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-la-traversee",
+"img": "lea-01-rubans-sculpturaux-la-traversee",
+"title": "La traversée",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Léa avance sous l’arche alvéolée, les rubans de sa robe flottant autour de ses jambes.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-lescalade",
+"img": "lea-01-rubans-sculpturaux-lescalade",
+"title": "L’escalade",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Pieds nus dans les alvéoles, Léa grimpe sur la paroi blanche tandis que le soleil perce derrière elle.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-les-bras-en-croix",
+"img": "lea-01-rubans-sculpturaux-les-bras-en-croix",
+"title": "Les bras en croix",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Debout dans une alvéole géante, les bras appuyés de chaque côté, Léa domine la cascade de rubans.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-le-ruban-tendu",
+"img": "lea-01-rubans-sculpturaux-le-ruban-tendu",
+"title": "Le ruban tendu",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Une main sur la structure, l’autre retenant une poignée de rubans, Léa pose face à la lumière.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-par-dessus-lepaule",
+"img": "lea-01-rubans-sculpturaux-par-dessus-lepaule",
+"title": "Par-dessus l’épaule",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "De dos, Léa se retourne vers l’objectif et laisse filer les rubans entre ses doigts.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-ombres-et-lumiere",
+"img": "lea-01-rubans-sculpturaux-ombres-et-lumiere",
+"title": "Ombres et lumière",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Portrait de Léa en lumière naturelle, les ombres de la structure dessinées sur ses épaules.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-les-yeux-baisses",
+"img": "lea-01-rubans-sculpturaux-les-yeux-baisses",
+"title": "Les yeux baissés",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Le visage incliné, Léa soulève quelques rubans de sa robe devant la paroi aux reflets dorés.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-assise-sur-la-courbe",
+"img": "lea-01-rubans-sculpturaux-assise-sur-la-courbe",
+"title": "Assise sur la courbe",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Assise sur une banquette aux lignes organiques, Léa laisse les rubans glisser le long de ses jambes.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-profil-reveur",
+"img": "lea-01-rubans-sculpturaux-profil-reveur",
+"title": "Profil rêveur",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "La main sur le mur ajouré, Léa tourne la tête et laisse son regard se perdre dans la lumière.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-pause-dans-lalcove",
+"img": "lea-01-rubans-sculpturaux-pause-dans-lalcove",
+"title": "Pause dans l’alcôve",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Installée sur un banc sculpté, Léa fait une pause au milieu des taches de soleil.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-accoudee",
+"img": "lea-01-rubans-sculpturaux-accoudee",
+"title": "Accoudée",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "Accoudée à la structure blanche, Léa esquisse un léger sourire, ses boucles rousses sur l’épaule.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
+"slug": "lea-01-rubans-sculpturaux-face-au-mur-de-lumiere",
+"img": "lea-01-rubans-sculpturaux-face-au-mur-de-lumiere",
+"title": "Face au mur de lumière",
+"shoot": "Léa 01 — Rubans Sculpturaux",
+"shootSlug": "lea-01-rubans-sculpturaux",
+"models": [
+"Léa 01"
+],
+"desc": "De face, une main posée sur la paroi, Léa dévoile le tressage sculptural de sa robe ivoire.",
+"aff": "",
+"date": "2027-01-02T08:48:22.000Z",
+"w": 831,
+"h": 1248,
+"priv": ""
+},
+{
 "slug": "lea-01-escalier-rouge-sourire-sur-les-marches",
 "img": "lea-01-escalier-rouge-sourire-sur-les-marches",
 "title": "Sourire sur les marches",
@@ -46747,6 +47099,40 @@
 ],
 "shoots": [
 {
+"slug": "lea-01-rubans-sculpturaux",
+"name": "Léa 01 — Rubans Sculpturaux",
+"photos": [
+"lea-01-rubans-sculpturaux-rubans-au-vent",
+"lea-01-rubans-sculpturaux-la-cambrure",
+"lea-01-rubans-sculpturaux-sous-la-grande-voute",
+"lea-01-rubans-sculpturaux-dans-le-cercle",
+"lea-01-rubans-sculpturaux-en-apesanteur",
+"lea-01-rubans-sculpturaux-taches-de-rousseur-et-rubans",
+"lea-01-rubans-sculpturaux-suspendue",
+"lea-01-rubans-sculpturaux-au-creux-de-la-spirale",
+"lea-01-rubans-sculpturaux-larche-au-couchant",
+"lea-01-rubans-sculpturaux-regard-dans-la-dentelle",
+"lea-01-rubans-sculpturaux-la-traversee",
+"lea-01-rubans-sculpturaux-lescalade",
+"lea-01-rubans-sculpturaux-les-bras-en-croix",
+"lea-01-rubans-sculpturaux-le-ruban-tendu",
+"lea-01-rubans-sculpturaux-par-dessus-lepaule",
+"lea-01-rubans-sculpturaux-ombres-et-lumiere",
+"lea-01-rubans-sculpturaux-les-yeux-baisses",
+"lea-01-rubans-sculpturaux-assise-sur-la-courbe",
+"lea-01-rubans-sculpturaux-profil-reveur",
+"lea-01-rubans-sculpturaux-pause-dans-lalcove",
+"lea-01-rubans-sculpturaux-accoudee",
+"lea-01-rubans-sculpturaux-face-au-mur-de-lumiere"
+],
+"models": [
+"Léa 01"
+],
+"date": "2027-01-02T08:48:22.000Z",
+"count": 22,
+"cover": "lea-01-rubans-sculpturaux-rubans-au-vent"
+},
+{
 "slug": "lea-01-escalier-rouge",
 "name": "Léa 01 — Escalier Rouge",
 "photos": [
@@ -51562,7 +51948,7 @@
 {
 "name": "Léa 01",
 "slug": "lea-01",
-"count": 2440
+"count": 2462
 },
 {
 "name": "Vénus",
